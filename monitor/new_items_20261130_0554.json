@@ -1,0 +1,64 @@
+{
+ "run_at": "2026-11-30 05:54:25",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 8,
+   "new_count": 7
+  }
+ ],
+ "new_items": [
+  {
+   "title": "徽商银行关于微信银行系统3.0采购项目评标结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202611/29143011.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "广西北部湾银行大模型应用场景项目采购结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202611/28132458.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "建设银行安徽省分行关于宣城市住房公积金管理中心建设服务大模型（智能助报场景）项目供应商征集公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202611/28131905.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "邮储银行河南省分行2026年收单业务外包采购项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202611/27202828.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "鲲鹏支付再发公告：逾期未完成登记申报，将影响资金结算",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202611/27200517.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "1鲲鹏支付再发公告：逾期未完成登记申报，将影响资金结算",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202611/27200517.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "1010月银行AI项目动态：完成超40笔采购，基础设施“拿走”近一半的钱",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202611/25085339.html",
+   "source": "移动支付网"
+  }
+ ]
+}

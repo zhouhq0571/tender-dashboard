@@ -1,0 +1,52 @@
+{
+ "run_at": "20261130_0553",
+ "sources": [
+  {
+   "name": "龙集采-供应商征集",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 2
+  },
+  {
+   "name": "龙集采-招标专区",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 1
+  },
+  {
+   "name": "龙集采-采购动态",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 2,
+   "new_count": 0
+  }
+ ],
+ "new_items": [
+  {
+   "title": "建设银行福建省分行关于2027年1-2月分期辅助服务外包（2026年到期部分）采购项目的供应商征集公告",
+   "deadline": "2026-12-02",
+   "channel": "供应商征集",
+   "url": "https://ibuy.ccb.com/cms/index.html#/ccbgyszj",
+   "source": "建设银行集采平台",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "中国建设银行珠海市妇幼保健院“银医通”金融科技创新应用项目市场调研公告（第二次）",
+   "deadline": "2026-12-04",
+   "channel": "供应商征集",
+   "url": "https://ibuy.ccb.com/cms/index.html#/ccbgyszj",
+   "source": "建设银行集采平台",
+   "date": "2026-11-27"
+  },
+  {
+   "title": "建信信托有限责任公司 财富管理、债务重组及其他服务信托运营外包服务采购项目 招标公告",
+   "deadline": "",
+   "channel": "招标专区",
+   "url": "https://ibuy.ccb.com/cms/index.html#/ccbbidzbzq",
+   "source": "建设银行集采平台",
+   "date": "2026-11-27"
+  }
+ ]
+}

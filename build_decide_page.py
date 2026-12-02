@@ -102,10 +102,6 @@ APP_CSS = r'''
   .msg { font-size:13px; margin-top:8px; line-height:1.6; }
   .msg.ok { color:#2e9e5b; } .msg.err { color:#d5483f; }
   textarea { width:100%; height:90px; margin-top:10px; padding:8px; font-size:13px; border:1px solid #ddd; border-radius:8px; box-sizing:border-box; }
-  /* 2026-11-27 手工横屏：优先真横屏锁定（Android Chrome），iOS/桌面回落 CSS 旋转整页 */
-  .rotbtn { width:100%; margin-bottom:8px; padding:9px 0; font-size:13.5px; font-weight:600; border:1px solid #b8c4d6; border-radius:10px; background:#fff; color:#3d4c63; cursor:pointer; font-family:inherit; }
-  body.rot90 { overflow:hidden; }
-  body.rot90 #app { position:fixed; top:0; left:100vw; width:100vh; height:100vw; max-width:none; transform:rotate(90deg); transform-origin:top left; overflow-y:auto; overflow-x:hidden; background:#f6f7f9; padding:12px; box-sizing:border-box; }
 '''
 
 APP_HTML = r'''
@@ -122,7 +118,6 @@ APP_HTML = r'''
 <div class="tbl-wrap"><table class="dl">__HEAD__<tbody id="body"></tbody></table></div>
 <div class="empty" id="empty" style="display:none">本批次暂无待确认候选</div>
 <div class="foot">
-  <button class="rotbtn" id="rot">🔄 横屏决策（显示更多字段）</button>
   <button class="gen" id="gen">生成决策指令并复制</button>
   <div class="stat" id="stat"></div>
   <div class="msg" id="msg"></div>
@@ -179,31 +174,6 @@ function start(DATA){
       },function(){$('msg').className='msg ok';$('msg').textContent='复制失败，请长按上方文本框手动复制'});
     }else{$('msg').className='msg ok';$('msg').textContent='请长按上方文本框手动复制后发送到 Kimi 对话'}
   });
-  // 2026-11-27 手工横屏：Android Chrome 走全屏+方向锁（真横屏）；2026-12-02 周老师定调：原生横屏为默认，
-  // iOS Safari 无 Fullscreen API → 直接不出按钮（工具栏下滑自动收起 + 主屏幕全屏已覆盖），rot90 保留为
-  // 安卓 lock 失败兜底（div#app 旋转，iOS 手势层不可滚动坑已在看板侧用 #rotWrap 方案规避，此页 #app 即容器）。
-  (function(){
-    var rotated=false;
-    if(!document.documentElement.requestFullscreen){ $('rot').style.display='none'; return }
-    $('rot').addEventListener('click',function(){
-      if(!rotated){
-        rotated=true; $('rot').textContent='↩ 返回竖屏';
-        var el=document.documentElement, req=(el.requestFullscreen||el.webkitRequestFullscreen);
-        var p=req?req.call(el):Promise.reject(new Error('no-fs'));
-        if(p&&p.then){ p.then(function(){
-            if(screen.orientation&&screen.orientation.lock) return screen.orientation.lock('landscape');
-            throw new Error('no-lock');
-          }).catch(function(){ document.body.classList.add('rot90'); }); }
-        else{ document.body.classList.add('rot90'); }
-      }else{
-        rotated=false; $('rot').textContent='🔄 横屏决策（显示更多字段）';
-        document.body.classList.remove('rot90');
-        var ex=document.exitFullscreen||document.webkitExitFullscreen;
-        if(ex&&(document.fullscreenElement||document.webkitFullscreenElement)){ try{ ex.call(document); }catch(e){} }
-        if(screen.orientation&&screen.orientation.unlock){ try{ screen.orientation.unlock(); }catch(e){} }
-      }
-    });
-  })();
   $('copybtn').addEventListener('click',function(){
     var txt=$('out').value;
     if(!txt){$('msg').className='msg err';$('msg').textContent='请先生成决策指令';return}

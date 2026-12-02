@@ -51,12 +51,10 @@ with sync_playwright() as p:
         assert cont and cont["sw"] > cont["cw"], f"② 滚动容器无横向溢出：{cont}"
         print(f"② 横向滚动可用：容器 scrollWidth={cont['sw']}px > clientWidth={cont['cw']}px ✓")
 
-    # ③ 横屏决策按钮存在且点击不报错（headless 下 fullscreen/orientation.lock 可能不可用，代码应静默回落）
-    btn = page.locator("#rot")
-    assert btn.count() > 0, "③ 未找到「横屏决策」按钮"
-    btn.click()
-    page.wait_for_timeout(800)
-    print("③ 「🔄 横屏决策」按钮点击无异常 ✓（headless 下 fullscreen/lock 回落属预期）")
+    # ③ 横屏按钮已按 2026-12-02 定调移除（原生横屏静默适配）——验证决策页无按钮残留、核心控件在
+    assert page.locator("#rot").count() == 0, "③ 横屏按钮应已移除"
+    assert page.locator("#gen").count() > 0
+    print("③ 横屏按钮已移除、决策控件完整 ✓（原生横屏静默适配）")
 
     # ④ 竖屏下页面无坏溢出：文档宽度不超视口（容器内滚动，文档不横向滚动）
     doc_w = page.evaluate("document.documentElement.scrollWidth")

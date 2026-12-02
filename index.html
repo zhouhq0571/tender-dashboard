@@ -4,10 +4,13 @@
 <!-- build-trigger 2026-07-19-2259 -->
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="mobile-web-app-capable" content="yes"/>
 <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0"/>
 <meta content="no-cache" http-equiv="Pragma"/>
 <meta content="0" http-equiv="Expires"/>
-<title>恒生银信招标资讯每日速递 | 2026年12月02日（更新）v479</title>
+<title>恒生银信招标资讯每日速递 | 2026年12月02日（更新）v480</title>
 <meta content="适合恒生银信LBO关注和参与的银行及理财子公司、信托公司近期公开发布的最新有效招标资讯信息/每日看板，可供行业销售/解决方案/产品售前人员日常工作参考了解。" name="description"/>
 <meta property="og:title" content="恒生银信招标资讯速递"/>
 <meta property="og:description" content="适合恒生银信LBO关注和参与的银行及理财子公司、信托公司近期公开发布的最新有效招标资讯信息/每日看板，可供行业销售/解决方案/产品售前人员日常工作参考了解。"/>
@@ -298,7 +301,7 @@ body.rot-on #rotWrap{display:block}
 </div>
 
 <script type="application/json" id="tender-data">{
-  "version": "v479",
+  "version": "v480",
   "date": "2026年12月02日",
   "timePeriod": "上午",
   "projects": [
@@ -2816,6 +2819,8 @@ document.addEventListener('DOMContentLoaded', function() {
   }
   var btn=document.createElement('button');
   btn.id='rotBtn'; btn.type='button'; btn.textContent='🔄 横屏全屏';
+  /* 2026-12-02 周老师定调：原生横屏为默认；iOS 无 Fullscreen API 不出按钮（工具栏下滑自动收起+主屏幕全屏已覆盖），仅安卓显示 */
+  if(!document.documentElement.requestFullscreen) return;
   document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(btn);});
   btn.addEventListener('click',function(){
     if(!rotated){
@@ -2842,5 +2847,5 @@ document.addEventListener('DOMContentLoaded', function() {
 </body>
 </html>
 
-<!-- Deployed v479 at 2026-12-02 09:42:48 -->
+<!-- Deployed v480 at 2026-12-02 09:55:22 -->
 <!-- rebuild trigger 1784509489 -->

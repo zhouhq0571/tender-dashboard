@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="mobile-web-app-capable" content="yes"/>
 <meta name="robots" content="noindex,nofollow,noarchive"/>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
 <meta http-equiv="Pragma" content="no-cache"/>
@@ -98,7 +101,7 @@
 根因：GitHub Pages/Fastly max-age=600 + 手机浏览器标签页复用渲染快照，隔夜打开不发起网络请求。
 对策：页面内嵌构建令牌，打开即 no-store 拉一次当前页面比对令牌，不一致则整页换新（URL 加 ts 防回流）。
 file:// 本地测试与带 ts 参数的页面跳过；失败静默（不影响使用）。 */
-window.__DECIDE_BUILD__ = "v476@2026-12-02T09:05:49";
+window.__DECIDE_BUILD__ = "v479@2026-12-02T09:53:22";
 (function(){
   try{
     if(location.protocol !== 'http:' && location.protocol !== 'https:') return;
@@ -140,7 +143,7 @@ window.__DECIDE_BUILD__ = "v476@2026-12-02T09:05:49";
 </div>
 
 </div>
-<script type="application/json" id="blob">{"v": 2, "iter": 310000, "salt": "7920052535a8282ab806274a09747310", "iv": "d33256cda8993ac59a59e185", "ct": "10359725a6484f4403118dd89142555c7e4c146fb7d55aaf2ebb554b65e92d7f89775b01c8c9fcf4a94e19684f165adfad6cd67a2cf5bda4c293ecb0669c983eed1007abc22480e2e9577f6a135cbba47313ae602c79d7d979b9dce8a1c5f014032c723b89cf728802fc9c3bdc2cdb1f1532d86bb4c34af51f9277d4d9b2176a83d612a6c0eeb4cec85abcd5d7bf55993c01eb13df0dc972b3a8f578504cc7ffae28391a994ac3dd54c17eae90f1da6cb88431f0f68d457b26a63a122283f5ef22b325b28ef92bb9931113c1d4464415d8e719c9c370736b1a5a1216e6172a18a004ab4d7bebf1d7d2024ce52f36d60f0aaad5edbd6ff8e4259ed7937d88f1157d550603c0af2956c560796e5a8683e3621fa3024509246ccaa5d1558ec9a4324e8fa84e4e6f5ffc0c45d82c9aff9d7f219a290ae67d06bdce196fdec6bb006e28b45ff55062c71e5dd446e2608d3c961023396df60b090e3dca5e11cae6f91f2b1f8023b5c8bbe8f9cae104ed7b82d213c7e035767497f67ce7bf42c09fb8266ba428ee6a8402e220761be160f5be2a0e4f26953f5ea0b58cc00919fbdce200d397155559500817e788ac8d114e5484529f9cafd71c119dd44d3646593ec1c6b5dc0b355e7558cd0cdfd0acd871f442fe85f0e324246f7b5a08f700f33873471c2fa5fb22b6abe7a7cb468b289edf2218bd54a8eda0a81d991dce9c9f659f1e55c9bf9655728f35dab2a4cad3207c1088047add3d8d5cce339fb7e50aab3a2d5cfa5810111f78ffe944052393b650d7b0ecc2e05d8859e7689d72b79dc2c92c7a0e9b692b193a56e745c5a43e4299d3a293691ac8c06d7de370be9f87ba82af1ca23dd1c86eb5a64471e9b7c27d5185b2c5c91500736d7644d4dba8a0e90f1f9a4697815b1cfceddaf65fc19154542a11e263574383a4db3a195c17fdd210faf6b8d69c934a6413fcfba09233144252b5b429ce74c82c96ba0225df64ed2ffff2158f573863df"}</script>
+<script type="application/json" id="blob">{"v": 2, "iter": 310000, "salt": "7920052535a8282ab806274a09747310", "iv": "368580cdc178e7adb51a4572", "ct": "b354385c9717b77fbd60c4222af0572467bbbc9ddd4a4a640d450750b5c69ae6e7be68a517bf63f32686b2bec7b894eea820ae39617331230e6bde3c8d80c23cfe13730f9ca8d0c1650a93aa1c14d4f90f83bff2cbc54521f022d632a21361cf432932b5b9c82f05a1416e4c7fb4c8314a2074673d2bd443bd4724b10d9dc09757d9cab405e3cf57738c7e738f2b3bf1fea36fb4654857009f4654e6a576b03c3c9f9bc758f3626ccd7ac3e2c8e4b7374c763759ff04d6943748d10251cc16d2ec1cbf194de2b4cb6f5ff976c63c29b740a8b9d8561c365c4ffd082756b7eaac66d23d7b0732bede05e6c290b3b74ec51aa16eecd28bd0545cae4fe8fd284c5203ad69d47aa8075471289c0ad0294b67c1a84d275f5e7576bc949216a10f94701c7bc1444ad944e9ca006a23710049161736404f2bef318cf3314d54658420efffcb4d5402de6006f1d9b5e76b19fd8e4b267f7d2231483e55bd6bbb28d565cfbc0cc674bba6646eba1e3d8db6e6936b133a28fe89c4fd7b2586c142570b0805528c5823de888b908f07bb1981fa7ebfdb49521d09ec9afc170df9adfca1a90343c730ad256966912fe5115fd593c5d345bec64f6070fcc3ed07f14647b9fe1cb79bad997da3aa9ec1f63a778e0fa59c095b1486f804e6a15e5ea1e4bc32156d830fb416c64a8a01b1d79c38f346bdd38ca07a456d10009af240801b0f0ebdaa14c465df552d042e54dbbce96c60f58d18f79ef49e1fa446ef9678ca32ed3cc540668c1a98d758ad3269536a320035f09c9720f812a3f14e67468be6feba0f1aeb7cb2ca7ad9830941f5fc34e5eea01665e9b383135a47d8d0e5182544eb4f8f743dccd197f582f334494a4a5ead2cdfc782bc0b2f4ddd2a420e9acb0359bacb0a640fa55a2769328979f54d9a5030273f1cda1f2fc16dbf2f8f9c4428f3cc32803131c835d5aa959ac3a09b7fabd73191c00219d0abb16a882ccaf98382f66efcba6664b10d9c"}</script>
 <script>
 
 window.DecisionCore = {
@@ -411,10 +414,12 @@ function start(DATA){
       },function(){$('msg').className='msg ok';$('msg').textContent='复制失败，请长按上方文本框手动复制'});
     }else{$('msg').className='msg ok';$('msg').textContent='请长按上方文本框手动复制后发送到 Kimi 对话'}
   });
-  // 2026-11-27 手工横屏：Android Chrome 走全屏+方向锁（真横屏）；iOS Safari/桌面不支持 lock，
-  // 回落 CSS 整页旋转 90°（视觉横屏，字段全展开）；再点返回竖屏
+  // 2026-11-27 手工横屏：Android Chrome 走全屏+方向锁（真横屏）；2026-12-02 周老师定调：原生横屏为默认，
+  // iOS Safari 无 Fullscreen API → 直接不出按钮（工具栏下滑自动收起 + 主屏幕全屏已覆盖），rot90 保留为
+  // 安卓 lock 失败兜底（div#app 旋转，iOS 手势层不可滚动坑已在看板侧用 #rotWrap 方案规避，此页 #app 即容器）。
   (function(){
     var rotated=false;
+    if(!document.documentElement.requestFullscreen){ $('rot').style.display='none'; return }
     $('rot').addEventListener('click',function(){
       if(!rotated){
         rotated=true; $('rot').textContent='↩ 返回竖屏';

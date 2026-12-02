@@ -383,6 +383,9 @@ OPEN_HTML = r'''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta name="robots" content="noindex,nofollow,noarchive"/>
 <title>标讯候选决策 · 银信标讯看板</title>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+<meta http-equiv="Pragma" content="no-cache"/>
+<meta http-equiv="Expires" content="0"/>
 <style>__APP_CSS__</style>
 </head>
 <body>
@@ -405,10 +408,34 @@ GATED_HTML = r'''<!DOCTYPE html>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta name="robots" content="noindex,nofollow,noarchive"/>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+<meta http-equiv="Pragma" content="no-cache"/>
+<meta http-equiv="Expires" content="0"/>
 <title>标讯候选决策 · 银信标讯看板</title>
 <style>__GATE_CSS____APP_CSS__</style>
 </head>
 <body>
+<script>
+/* ===== 2026-12-02 隔夜缓存自愈（周老师 09:03 报告：手机打开总显示上一天候选，需手动刷新）=====
+根因：GitHub Pages/Fastly max-age=600 + 手机浏览器标签页复用渲染快照，隔夜打开不发起网络请求。
+对策：页面内嵌构建令牌，打开即 no-store 拉一次当前页面比对令牌，不一致则整页换新（URL 加 ts 防回流）。
+file:// 本地测试与带 ts 参数的页面跳过；失败静默（不影响使用）。 */
+window.__DECIDE_BUILD__ = "__BUILD_TOKEN__";
+(function(){
+  try{
+    if(location.protocol !== 'http:' && location.protocol !== 'https:') return;
+    if(/[?&]ts=\d/.test(location.search)) return;
+    fetch(location.pathname + '?ts=' + Date.now(), {cache:'no-store'})
+      .then(function(r){ return r.text(); })
+      .then(function(t){
+        var m = t.match(/__DECIDE_BUILD__\s*=\s*"([^"]+)"/);
+        if(m && m[1] && m[1] !== window.__DECIDE_BUILD__){
+          location.replace(location.pathname + '?ts=' + Date.now());
+        }
+      }).catch(function(){});
+  }catch(e){}
+})();
+</script>
 __GATE_HTML__
 </body>
 </html>'''
@@ -470,6 +497,8 @@ def main():
         blob = {"v": 2, "iter": ITER, "salt": salt.hex(), "iv": iv.hex(), "ct": ct.hex()}
         payload = json.dumps(blob, ensure_ascii=False)
         seal_uri = "data:image/gif;base64," + base64.b64encode(SEAL.read_bytes()).decode() if SEAL.exists() else ""
+        import datetime as _dt
+        build_token = f"{data.get('loop', {}).get('board_version') or ''}@{_dt.datetime.now().isoformat(timespec='seconds')}"
         page = (GATED_HTML.replace("__GATE_CSS__", GATE_CSS)
                           .replace("__APP_CSS__", APP_CSS)
                           .replace("__GATE_HTML__", GATE_HTML)
@@ -478,6 +507,7 @@ def main():
                           .replace("__APP_JS__", APP_JS)
                           .replace("__CORE_JS__", decision_core.CORE_JS)
                           .replace("__BLOB__", payload)
+                          .replace("__BUILD_TOKEN__", build_token)
                           .replace("/*__SEAL__*/''", "/*__SEAL__*/'" + seal_uri + "'"))
         OUT.write_text(page, encoding="utf-8")
         print(f"decide.html written (GATED): {len(items)} items, batch {batch}")

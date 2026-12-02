@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="robots" content="noindex,nofollow,noarchive"/>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+<meta http-equiv="Pragma" content="no-cache"/>
+<meta http-equiv="Expires" content="0"/>
+<title>标讯候选决策 · 银信标讯看板</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body { font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; background:#f6f7f9; color:#1a1a1a; }
+  /* ===== 11-19 登录门禁：抄金融IT厂商中标看板登录作业（周老师钦定模板） ===== */
+  :root { --accent:#0b5cad; --ink:#1b2433; --ink2:#46536a; --ink3:#8a94a6; --line:#dfe5ee; }
+  #gate { position:fixed; inset:0; z-index:100; background:radial-gradient(1200px 600px at 20% -10%,#16345e 0%,#0d1f3a 55%,#0a1830 100%); display:flex; align-items:center; justify-content:center; padding:20px; }
+  #gate.hide { opacity:0; transition:opacity .25s; }
+  .gate-card { position:relative; background:rgba(255,255,255,.97); border-radius:18px; box-shadow:0 24px 80px rgba(0,0,0,.45); width:400px; max-width:100%; padding:34px 30px 28px; text-align:center; }
+  .gate-card .gseal { position:absolute; top:14px; right:14px; width:56px; transform:rotate(-8deg); opacity:.92; pointer-events:none; filter:drop-shadow(0 1px 3px rgba(160,30,30,.22)); }
+  .gate-card .gico { width:56px; height:56px; margin:0 auto 16px; border-radius:16px; background:linear-gradient(135deg,#0b5cad,#123a6d); display:flex; align-items:center; justify-content:center; font-size:26px; }
+  .gate-card h2 { font-size:17px; font-weight:700; }
+  .gate-card .gsub { font-size:12px; color:var(--ink3); margin-top:6px; }
+  .gate-card .gfield { margin-top:14px; text-align:left; }
+  .gate-card .gfield label { display:block; font-size:11.5px; color:var(--ink3); margin-bottom:5px; letter-spacing:.05em; }
+  .gate-card .gfield input { width:100%; box-sizing:border-box; padding:10px 12px; border:1px solid var(--line); border-radius:9px; font-size:14px; background:#fbfcfe; color:var(--ink); outline:none; transition:border-color .15s, box-shadow .15s; text-align:center; }
+  .gate-card .gfield input:focus { border-color:var(--accent); box-shadow:0 0 0 3px rgba(11,92,173,.12); background:#fff; }
+  .gate-card .gfield input:disabled { opacity:.6; }
+  .gate-card .gbtn { width:100%; margin-top:18px; padding:11px; border:none; border-radius:10px; background:var(--accent); color:#fff; font-size:14px; font-weight:700; cursor:pointer; }
+  .gate-card .gbtn:disabled { opacity:.6; cursor:wait; }
+  .gate-card .gerr { color:#c0392b; font-size:12px; margin-top:8px; min-height:16px; }
+  .gate-card .ghint { margin-top:10px; font-size:12px; color:#8a6d1a; background:#fff8e6; border:1px solid #ecd9a0; border-radius:8px; padding:7px 10px; text-align:left; line-height:1.6; }
+  .gate-card .greset { margin-top:8px; width:100%; padding:8px; border:1px solid var(--line); border-radius:9px; background:#fff; font-size:12.5px; color:var(--ink2); cursor:pointer; }
+  .gate-card .greset:hover { border-color:var(--accent); color:var(--accent); }
+  .gate-card .gprog { display:flex; align-items:center; justify-content:center; gap:7px; margin-top:14px; font-size:12.5px; color:var(--ink2); }
+  .gate-card .gprog .spinner { width:14px; height:14px; border:2px solid var(--line); border-top-color:var(--accent); border-radius:50%; animation:gspin .7s linear infinite; }
+  @keyframes gspin { to { transform:rotate(360deg); } }
+  .shake { animation:shake .4s; }
+  @keyframes shake { 0%,100% { transform:translateX(0); } 25% { transform:translateX(-7px); } 75% { transform:translateX(7px); } }
+
+  /* ===== 决策应用本体（11-20 对齐侧栏组件表格交互） ===== */
+  #app { display:none; padding:16px; max-width:1120px; margin:0 auto; }
+  .head { display:flex; justify-content:space-between; align-items:baseline; margin:4px 2px 12px; flex-wrap:wrap; gap:4px; }
+  h1.a { font-size:18px; }
+  .meta { font-size:12px; color:#888; }
+  .meta2 { font-size:11.5px; color:#a0a8b5; margin:-6px 2px 10px; }
+  /* 与晨报组件同款 KPI 条（卡片样式本地适配，数字口径同源） */
+  .kpi-strip { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin:0 2px 10px; }
+  .kpi { background:#fff; border:1px solid #eceff3; border-radius:10px; padding:10px 6px; text-align:center; }
+  .kpi b { display:block; font-size:19px; font-weight:700; color:#1b2433; font-variant-numeric:tabular-nums; }
+  .kpi span { font-size:11px; color:#8a94a6; }
+  .kpi.ok b { color:#2e9e5b; }
+  .kpi.warn b { color:#d5883f; }
+  @media (max-width:640px){ .kpi-strip{grid-template-columns:repeat(2,1fr)} }
+  .tip { font-size:12px; color:#999; margin:0 2px 12px; line-height:1.7; }
+  .tbl-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+  /* 2026-11-27 手机端三修：表格设最小总宽防挤压；前两列冻结（横滑不丢项目）；表头吸顶 */
+  table.dl { width:100%; min-width:880px; border-collapse:separate; border-spacing:0; font-size:13px; background:#fff; }
+  table.dl th, table.dl td { text-align:left; padding:8px 10px; border-bottom:1px solid #eceff3; vertical-align:top; }
+  table.dl th { font-size:11.5px; color:#8a94a6; font-weight:500; white-space:nowrap; background:#fafbfc; position:sticky; top:0; z-index:4; }
+  table.dl th:nth-child(1), table.dl td:nth-child(1) { position:sticky; left:0; z-index:3; }
+  table.dl th:nth-child(2), table.dl td:nth-child(2) { position:sticky; left:44px; z-index:3; box-shadow:5px 0 6px -5px rgba(27,36,51,.18); }
+  table.dl th:nth-child(1), table.dl th:nth-child(2) { z-index:5; }
+  table.dl td:nth-child(1), table.dl td:nth-child(2) { background:#fff; }
+  table.dl th:nth-child(1) { width:44px; min-width:44px; }
+  table.dl td:nth-child(2), table.dl th:nth-child(2) { min-width:200px; max-width:240px; }
+  table.dl th:nth-child(3), table.dl th:nth-child(4) { min-width:86px; }
+  table.dl td.num { color:#8a94a6; text-align:center; white-space:nowrap; font-variant-numeric:tabular-nums; }
+  table.dl td.kv { white-space:nowrap; font-variant-numeric:tabular-nums; }
+  .co { font-weight:600; font-size:13px; }
+  .pj { font-size:12px; color:#666; margin-top:3px; line-height:1.5; }
+  .tag-slot { width:100%; box-sizing:border-box; padding:5px 4px; font-size:12px; border:1px solid #dfe5ee; border-radius:6px; background:#fbfcfe; color:#1b2433; outline:none; font-family:inherit; margin-bottom:3px; white-space:nowrap; }
+  .tag-slot:last-child { margin-bottom:0; }
+  .tag-slot:focus { border-color:#0b5cad; background:#fff; }
+  .rec-sel { width:100%; box-sizing:border-box; padding:6px 8px; font-size:12.5px; border:1px solid #dfe5ee; border-radius:7px; background:#fbfcfe; color:#1b2433; outline:none; font-family:inherit; min-width:90px; }
+  .rec-sel:focus { border-color:#0b5cad; background:#fff; }
+  .rec-seg { display:flex; gap:6px; }
+  .chip { flex:1; padding:6px 0; font-size:12.5px; border-radius:7px; border:1px solid #dfe5ee; background:#fafafa; color:#666; cursor:pointer; white-space:nowrap; font-family:inherit; min-width:56px; }
+  .chip.pos[aria-pressed="true"] { background:#2f6fed; color:#fff; border-color:#2f6fed; }
+  .chip.neg[aria-pressed="true"] { background:#d5483f; color:#fff; border-color:#d5483f; }
+  .empty { text-align:center; color:#888; padding:40px 0; font-size:14px; }
+  .foot { position:sticky; bottom:0; background:#f6f7f9; padding:10px 0 16px; }
+  .gen { width:100%; padding:14px 0; font-size:16px; font-weight:600; border:none; border-radius:10px; background:#2f6fed; color:#fff; cursor:pointer; }
+  .gen:disabled { opacity:.5; }
+  .copybtn { width:100%; margin-top:8px; padding:10px 0; font-size:14px; font-weight:600; border:1px solid #2f6fed; border-radius:10px; background:#fff; color:#2f6fed; cursor:pointer; }
+  .stat { text-align:center; font-size:12px; color:#888; margin-top:8px; }
+  .msg { font-size:13px; margin-top:8px; line-height:1.6; }
+  .msg.ok { color:#2e9e5b; } .msg.err { color:#d5483f; }
+  textarea { width:100%; height:90px; margin-top:10px; padding:8px; font-size:13px; border:1px solid #ddd; border-radius:8px; box-sizing:border-box; }
+  /* 2026-11-27 手工横屏：优先真横屏锁定（Android Chrome），iOS/桌面回落 CSS 旋转整页 */
+  .rotbtn { width:100%; margin-bottom:8px; padding:9px 0; font-size:13.5px; font-weight:600; border:1px solid #b8c4d6; border-radius:10px; background:#fff; color:#3d4c63; cursor:pointer; font-family:inherit; }
+  body.rot90 { overflow:hidden; }
+  body.rot90 #app { position:fixed; top:0; left:100vw; width:100vh; height:100vw; max-width:none; transform:rotate(90deg); transform-origin:top left; overflow-y:auto; overflow-x:hidden; background:#f6f7f9; padding:12px; box-sizing:border-box; }
+</style>
+</head>
+<body>
+<script>
+/* ===== 2026-12-02 隔夜缓存自愈（周老师 09:03 报告：手机打开总显示上一天候选，需手动刷新）=====
+根因：GitHub Pages/Fastly max-age=600 + 手机浏览器标签页复用渲染快照，隔夜打开不发起网络请求。
+对策：页面内嵌构建令牌，打开即 no-store 拉一次当前页面比对令牌，不一致则整页换新（URL 加 ts 防回流）。
+file:// 本地测试与带 ts 参数的页面跳过；失败静默（不影响使用）。 */
+window.__DECIDE_BUILD__ = "v475@2026-12-01T06:00:00";
+(function(){
+  try{
+    if(location.protocol !== 'http:' && location.protocol !== 'https:') return;
+    if(/[?&]ts=\d/.test(location.search)) return;
+    fetch(location.pathname + '?ts=' + Date.now(), {cache:'no-store'})
+      .then(function(r){ return r.text(); })
+      .then(function(t){
+        var m = t.match(/__DECIDE_BUILD__\s*=\s*"([^"]+)"/);
+        if(m && m[1] && m[1] !== window.__DECIDE_BUILD__){
+          location.replace(location.pathname + '?ts=' + Date.now());
+        }
+      }).catch(function(){});
+  }catch(e){}
+})();
+</script>
+
+<div id="gate"></div>
+<div id="app">
+
+<div class="head"><h1 class="a">标讯候选决策</h1><span class="meta" id="batch"></span></div>
+<!-- 2026-11-21 与「标讯晨报」侧栏看板同口径状态条：数字一律由 build 时从台账/晨报元数据动态取，杜绝两份 UI 各自演进 -->
+<div class="kpi-strip" id="kpiStrip">
+  <div class="kpi"><b id="kpiProposed">–</b><span>初选候选</span></div>
+  <div class="kpi ok"><b id="kpiAdopted">–</b><span>已采纳上板</span></div>
+  <div class="kpi warn"><b id="kpiPending">–</b><span>待决策</span></div>
+  <div class="kpi"><b id="kpiBoard">–</b><span>看板项目</span></div>
+</div>
+<div class="meta2" id="boardMeta"></div>
+<div class="tip">编号为台账全局递增编号（非本批序号），历史上已闭环的编号不再显示。点选「纳入 / 不纳入」（本机自动保存，刷新不丢）→ 底部生成决策指令 → 一键复制 → 粘贴到 Kimi「银信标讯」项目对话发送即执行。</div>
+<div class="tbl-wrap"><table class="dl"><thead><tr><th style="width:44px">编号</th><th>招标单位 / 项目</th><th style="width:76px">预算</th><th style="width:96px">投标截止</th><th style="width:118px">业务标签</th><th style="width:118px">投标建议</th><th style="width:132px">决策</th></tr></thead><tbody id="body"></tbody></table></div>
+<div class="empty" id="empty" style="display:none">本批次暂无待确认候选</div>
+<div class="foot">
+  <button class="rotbtn" id="rot">🔄 横屏决策（显示更多字段）</button>
+  <button class="gen" id="gen">生成决策指令并复制</button>
+  <div class="stat" id="stat"></div>
+  <div class="msg" id="msg"></div>
+  <textarea id="out" readonly style="display:none"></textarea>
+  <button class="copybtn" id="copybtn" style="display:none">📋 复制指令</button>
+</div>
+
+</div>
+<script type="application/json" id="blob">{"v": 2, "iter": 310000, "salt": "7920052535a8282ab806274a09747310", "iv": "d33256cda8993ac59a59e185", "ct": "10359725a6484f4403118dd89142555c7e4c146fb7d55aaf2ebb554b65e92d7f89775b01c8c9fcf4a94e19684f165adfad6cd67a2cf5bda4c293ecb0669c983eed1007abc22480e2e9577f6a135cbba47313ae602c79d7d979b9dce8a1c5f014032c723b89cf728802fc9c3bdc2cdb1f1532d86bb4c34af51f9277d4d9b2176a83d612a6c0eeb4cec85abcd5d7bf55993c01eb13df0dc972b3a8f578504cc7ffae28391a994ac3dd54c17eae90f1da6cb88431f0f68d457b26a63a122283f5ef22b325b28ef92bb9931113c1d4464415d8e719c9c370736b1a5a1216e6172a18a004ab4d7bebf1d7d2024ce52f36d60f0aaad5edbd6ff8e4259ed7937d88f1157d550603c0af2956c560796e5a8683e3621fa3024509246ccaa5d1558ec9a4324e8fa84e4e6f5ffc0c45d82c9aff9d7f219a290ae67d06bdce196fdec6bb006e28b45ff55062c71e5dd446e2608d3c961023396df60b090e3dca5e11cae6f91f2b1f8023b5c8bbe8f9cae104ed7b82d213c7e035767497f67ce7bf42c09fb8266ba428ee6a8402e220761be160f5be2a0e4f26953f5ea0b58cc00919fbdce200d397155559500817e788ac8d114e5484529f9cafd71c119dd44d3646593ec1c6b5dc0b355e7558cd0cdfd0acd871f442fe85f0e324246f7b5a08f700f33873471c2fa5fb22b6abe7a7cb468b289edf2218bd54a8eda0a81d991dce9c9f659f1e55c9bf9655728f35dab2a4cad3207c1088047add3d8d5cce339fb7e50aab3a2d5cfa5810111f78ffe944052393b650d7b0ecc2e05d8859e7689d72b79dc2c92c7a0e9b692b193a56e745c5a43e4299d3a293691ac8c06d7de370be9f87ba82af1ca23dd1c86eb5a64471e9b7c27d5185b2c5c91500736d7644d4dba8a0e90f1f9a4697815b1cfceddaf65fc19154542a11e263574383a4db3a195c17fdd210faf6b8d69c934a6413fcfba09233144252b5b429ce74c82c96ba0225df64ed2ffff2158f573863df"}</script>
+<script>
+
+window.DecisionCore = {
+  create: function(opts){
+    var DATA = opts.data, VALID = DATA.valid_tags || [];
+    // 2026-11-26 改版：标签下拉按板上最近使用频度排序（tag_options），非常用标签垫后
+    var TAGOPTS = (DATA.tag_options && DATA.tag_options.length) ? DATA.tag_options : VALID;
+    var decisions = {}, persistFn = opts.persist || function(){}, onStat = opts.onStat || function(){};
+    var bodyEl = typeof opts.body === 'string' ? document.getElementById(opts.body) : opts.body;
+    function esc(x){ return String(x==null?'':x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]}); }
+    function defaults(){ var d={}; DATA.items.forEach(function(it){ d[it.push_no]={decision:null,tags:splitTags(it.tags).join(','),rec:it.rec}; }); return d; }
+    function splitTags(s){ return String(s||'').split(/[,，、;；\s]+/).map(function(t){return t.trim()}).filter(Boolean); }
+    function tagError(s){
+      var ts = splitTags(s);
+      if (ts.length > 3) return '最多 3 个标签';
+      for (var i=0;i<ts.length;i++){ if (VALID.length && VALID.indexOf(ts[i])<0) return '「'+ts[i]+'」不在标签库'; }
+      return '';
+    }
+    function get(){ return decisions; }
+    function updateStat(){ var n=Object.keys(decisions).filter(function(k){return decisions[k].decision}).length; onStat(n, DATA.items.length); }
+    // 2026-11-26 周老师手机端体验改版：三槽下拉替代手填输入框。
+    // 槽1预填判定标签（无判定时给"请选择"空项），槽2/3预填其余判定、带"（可空）"空项；
+    // 变更时三槽去重归并（保序）写回状态并重渲染，手机端用原生选择器零打字。
+    function tagCell(it, d){
+      var cur = splitTags(d.tags);
+      var h = '<div class="tag-slots">';
+      for (var si=0; si<3; si++){
+        var v = cur[si] || '';
+        h += '<select class="tag-slot" data-no="'+it.push_no+'" data-slot="'+si+'" aria-label="业务标签'+(si+1)+'">';
+        if (si>0) h += '<option value="">（可空）</option>';
+        else if (!cur.length) h += '<option value="">请选择标签</option>';
+        TAGOPTS.forEach(function(t){ h += '<option value="'+esc(t)+'"'+(t===v?' selected':'')+'>'+esc(t)+'</option>'; });
+        h += '</select>';
+      }
+      return h + '</div>';
+    }
+    function render(){
+      if (!DATA.items.length){ bodyEl.innerHTML=''; updateStat(); return; }
+      var h = '';
+      DATA.items.forEach(function(it){
+        var d = decisions[it.push_no] || (decisions[it.push_no]={decision:null,tags:splitTags(it.tags).join(','),rec:it.rec});
+        h += '<tr data-no="'+it.push_no+'">'
+          + '<td class="num">'+esc(it.push_no)+'</td>'
+          + '<td><div class="co">'+esc(it.company)+'</div><div class="pj">'+esc(it.project)+'</div></td>'
+          + '<td class="num">'+esc(it.budget)+'</td>'
+          + '<td class="num">'+esc(it.deadline)+'</td>'
+          + '<td>'+tagCell(it,d)+'</td>'
+          + '<td><select class="rec-sel" data-no="'+it.push_no+'">'
+          + ["强烈建议投标", "建议投标", "可关注"].map(function(r){return '<option'+(r===d.rec?' selected':'')+'>'+r+'</option>'}).join('')
+          + '</select></td>'
+          + '<td><div class="rec-seg">'
+          + '<button type="button" class="chip pos" data-no="'+it.push_no+'" data-v="纳入" aria-pressed="'+(d.decision==='纳入')+'">纳入</button>'
+          + '<button type="button" class="chip neg" data-no="'+it.push_no+'" data-v="不纳入" aria-pressed="'+(d.decision==='不纳入')+'">不纳入</button>'
+          + '</div></td></tr>';
+      });
+      bodyEl.innerHTML = h;
+      bodyEl.querySelectorAll('.chip').forEach(function(c){
+        c.addEventListener('click', function(){
+          var no = +c.dataset.no;
+          decisions[no].decision = (decisions[no].decision===c.dataset.v) ? null : c.dataset.v;
+          persistFn(decisions); updateStat();
+          c.closest('tr').querySelectorAll('.chip').forEach(function(x){
+            x.setAttribute('aria-pressed', decisions[no].decision===x.dataset.v ? 'true':'false');
+          });
+        });
+      });
+      bodyEl.querySelectorAll('.tag-slot').forEach(function(sel){
+        sel.addEventListener('change', function(){
+          var no = +sel.dataset.no, vals = [];
+          sel.closest('tr').querySelectorAll('.tag-slot').forEach(function(s){
+            var v = s.value.trim(); if (v && vals.indexOf(v)<0) vals.push(v);
+          });
+          decisions[no].tags = vals.join(',');
+          persistFn(decisions); render();
+        });
+      });
+      bodyEl.querySelectorAll('.rec-sel').forEach(function(sel){
+        sel.addEventListener('change', function(){ decisions[+sel.dataset.no].rec=sel.value; persistFn(decisions); updateStat(); });
+      });
+      updateStat();
+    }
+    // 收集提交载荷；errors 非空时禁止提交
+    function collect(){
+      var ds=[], errs=[];
+      DATA.items.forEach(function(it){
+        var d = decisions[it.push_no]; if (!d || !d.decision) return;
+        var te = tagError(d.tags);
+        if (te){ errs.push('第'+it.push_no+'行：'+te); return; }
+        ds.push({push_no:it.push_no, decision:d.decision, tags:splitTags(d.tags).join(','), rec:d.rec});
+      });
+      return {list:ds, errors:errs};
+    }
+    return {
+      render: render, collect: collect, get: get,
+      snapshot: function(){ return JSON.parse(JSON.stringify(decisions)); },
+      restore: function(saved){
+        decisions = (saved && typeof saved==='object') ? saved : defaults();
+        // 旧版手填草稿归一化：非法/超3个标签在 restore 时即收敛为槽位可选的合法值
+        Object.keys(decisions).forEach(function(k){ decisions[k].tags = splitTags(decisions[k].tags).slice(0,3).join(','); });
+        render(); persistFn(decisions);
+      },
+      reset: function(){ decisions = defaults(); render(); persistFn(decisions); }
+    };
+  }
+};
+
+
+(function(){
+  var BLOB=JSON.parse(document.getElementById('blob').textContent);
+  /* ===== 11-19 登录门禁（厂商看板同款作业；11-20 修复免密：dek 统一 hex 编解码） ===== */
+  var SEAL_URI = /*__SEAL__*/'data:image/gif;base64,R0lGODdhhACEAOMAAP8AAP////8fH/+fn/+/v//f3/8/P/9fX/9/fwAAAAAAAAAAAAAAAAAAAAAAAAAAACwAAAAAhACEAAAE/jDIKYG9OOvNu/9gKHoBQJ3UqK5s66ro9M50bZPnre/8mvbAoNAiGxqPtEpPQDAgn7NS7xAgcAwGAXQjGAi0Wx1CmRFMwGELoWpNh5gEBGcszVAlTjegUNR77gFoGHRfGXQBeW5rZH4cgImDEoUYi3WKfR0GBQWQRwYTAxuEgmYSbTsHXiGVIHwBclubkhqjlBOwOp9Vq5gbuq9hCHQFggC1FgMUnTWAxRusfxMHbq4BA1haowYI1ZtAE8sa0B2H02mlMekBxM42i7gd4xzJeHpM6icF8D10oR/yG+ghaiQAwYABBGSxGXAgHA9dp+LhS+dQzzEkpQqAqDSRQjs//heR9HoWY5NJFB8tSkoJxNUkDgA1/Nhy4ACBhApPssGpcF0THotekmSkAZ0lJL86TvSngx4WD9U8ZNS4xeg6kz1LmlS1w2nFPVelSvDm5uMdbFDo1IQaNtNYqo3srNyi9sCXu1+waJpQjYLOm3FpzYUCSKlhNoENDX5S+LBWV4ATXwh5pDFfrK42CcVQKrKQLweEHTx4k2dWx2P3rbhzc/OFt2IRC7GMujbLD7oOsiXLoXPEHgKVYi1NvFsB4qVVq8jNdAMfz1xM/ebRBeEABA31SlAe8AwQ5jigF5XuR0JzDwKD3NHNGS/5Dr79PBdxSP1bnLVRiN+yBi6XvOkB/kFbfifsBwU9pemEj334bMKRUgY+EZxjQfTDUBbOROVWW25MiBlyCY10Ax3CsEWUILrwlgY99IloQ10X2JUBHyomsxYAU/nBYggBAifBjcn8RqN/sOFYZIdEddAjD15ZQOOMHJrA4ZErzlLUXci4WMMiT4HlH1jQaShlkgdKggVCfY0FwJI7cJnHfBcIwAd7RPQxU5WBnHZCF1rS4BIYlx12gZhpLGIMNzeNdhACTrCpw5911jZon0YYyqN3PWCSjp4zVXObEJaCINCnLKCDwVho/SdmJaS2tI4IAn3lQkan7tIKh5XIKkRmmPV6UzXm7AARBk+C8N6a0uhBIDA8/rBmy1G+mMeUQMGG4Vhf59mwXiSIfAWjBYdwZ0RGWHrwy3Q1kIhBisT0BqkFgGSLlHkioPOlDfTsU0kBMuIowDa3ZPCLvJVtN8KdNyxSLQBJ4TMdOugeoa4IrPLgyjKHqIOuvUgGsDB64PCAqcAGoOnXNR3wdclALRqsg6k7EArFyCAMLKyabdJ8xBc416uyGKYwGTJh26qgUKuXMgu0yxLS8/EHB/34qNQ7HEJwEEevVjQNPFuZy88YgT1C1/e2gAWlLRhFGCguBMWMsz0oVGY9Ldwh7ghnK131GGVjjTZbEbMQ2hBZzEzvC1QELpkeA2hGQ+GLRy755JRXbnm9/khfbs9dWNRk0K9Ma25PKr+mqdTVog9h04O1FcDVQ5oobjnr6phUSXaZsyAMmZpzRMB1od1SDK1IRA2t5news27AMr2KxO7HX67weEGL43UQBWWdeqTtaM/t3Y/T/lPqF4tCx8Nn5B5CwyjcKP3hzsE/2Vu6ruAKAmgURGV76gt4i3Lxsh7z3kY1uViJGxPpFepiRgECOEMgm4BEcDiRLjr0BlMEeloPGkbBDEyoOdDjnQqi1jeYASA0wkghAqWFEJyMzxNp+lhjFsanBYYAeowCA2jWQCeY6OwcxtNbnITBh/rNSk4Nck0GKpaYkr3OD3yKgQN5cT3JcE4vWMQQ/lLihTQm6mEbpDFdAm+CPyEMkIrRe4IYl2VDF5xxI39j0LJi0Ea8IWQCBOgXHEXoibEcBHd4QWK34vQvYXiRBhOiQBtlFgYlLhEPFXEavvC4qMZJ6wOMnFyTrhC6tJVCXo6CEh8lQ4cuRUeIgrtDO0zIgUxK7lvRsgYNoLfKKMVvlInZpCg6mUpeGsMaCxyS6C6GoUAK4BFcQ8eFOucmTNrSDU5c47VuMCD5dUCYjaAdgTpoAwPQro7Y1APrjgOicpomDkD4F9sO9kwo/EIY/RNJAUOwvy3kS3PJYqeKwsAly5UMj0irJxTKN7l7oKCOAn3CIurIT43Rs50S+l8W/jrnORXWBHKqMwUgDLId8CUUCdXsSB6HwAc5oGMaydhn81TKnzlOEXbOOynD8smBjzKmcWLETDoc6YKo+UOmYJFlyiC6uQ8UklfxdA4fzAHURfTNSFdJalwqAT4Y0A2o9TmANLUyUs0JMhA2QEcegNqMOWowcuHqJqaA+ovQOKicWEFBu7wqNsStNZ/oqOqVpMpPt82yD0AdE0O3FxBJ/pUMgcUjYRFntxr0KK+DKtZiWZC3wc4DsAOUxVMnK5XOOBazTLsJLjl7pZ69gB5wgawaQkVaq6ZxBKiN0zoBIFqwtta1fI2tBZR5AePx1QfKqiILdAtVoa7JKVt47RCGP3bankGst8g1nBuY21PTKhZchDCccoNA3bqF7rr+Ykhy47gDmr5gM5ptBAqsRTeLSTYN6tCuEVcg2s2akQIRAAA7';
+  var GRACE_KEY = 'decide_gate_grace_v1', GRACE_MS = 30 * 60 * 1000;   // 同一设备 30 分钟免密会话
+  var NAME_KEY = 'decide_gate_name_v1';
+  var ALIAS = {'周红青':'周老师'};          // 姓名别名（与厂商看板口径一致）
+  var ALLOWED = ['周老师'];
+  /* 11-27 blob v2：DEK=PBKDF2(密码, SHA-256('decide-dek-v1'‖salt)) 确定性派生（与构建端同式），
+     免密钥匙（GRACE_KEY 存 DEK hex）跨部署持续有效。 */
+  var __fails = 0, __busy = false;
+  function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function ab(h){var a=new Uint8Array(h.length/2);for(var i=0;i<a.length;i++)a[i]=parseInt(h.substr(i*2,2),16);return a;}
+  function hexE(buf){var u8=new Uint8Array(buf),s='';for(var i=0;i<u8.length;i++){s+=('0'+u8[i].toString(16)).slice(-2);}return s;}
+  function dekSaltBuf(){
+    var pre=new TextEncoder().encode('decide-dek-v1'), s=ab(BLOB.salt);   // 与构建端 b'decide-dek-v1'+原始盐字节 同式
+    var buf=new Uint8Array(pre.length+s.length); buf.set(pre); buf.set(s,pre.length);
+    return buf;
+  }
+  function pbkdf2(pwd,saltBuf,iter){
+    var enc=new TextEncoder();
+    return crypto.subtle.importKey('raw',enc.encode(pwd),'PBKDF2',false,['deriveKey']).then(function(k){
+      return crypto.subtle.deriveKey({name:'PBKDF2',salt:saltBuf,iterations:iter,hash:'SHA-256'},k,{name:'AES-GCM',length:256},true,['decrypt']);
+    });
+  }
+  function gateShow(html){var g=document.getElementById('gate');g.innerHTML=html;g.classList.remove('hide');g.style.display='flex';}
+  function gateHide(){var g=document.getElementById('gate');g.classList.add('hide');setTimeout(function(){g.style.display='none'},250);}
+  function decryptWithKey(key){
+    return crypto.subtle.decrypt({name:'AES-GCM',iv:ab(BLOB.iv)},key,ab(BLOB.ct))
+      .then(function(pt){return JSON.parse(new TextDecoder().decode(pt));});
+  }
+  /* 30 分钟免密：本机会话记忆（DEK+时间戳，过期/解密失败即回落密码常态） */
+  function gateBoot(){
+    try{
+      var g=JSON.parse(localStorage.getItem(GRACE_KEY)||'null');
+      if(g&&g.dek&&(Date.now()-g.t)<GRACE_MS){
+        crypto.subtle.importKey('raw',ab(g.dek),'AES-GCM',false,['decrypt']).then(function(key){
+          return decryptWithKey(key);
+        }).then(function(DATA){gateHide();start(DATA);}).catch(function(){
+          localStorage.removeItem(GRACE_KEY);gateLock();
+        });
+        return;
+      }
+      localStorage.removeItem(GRACE_KEY);
+    }catch(e){}
+    gateLock();
+  }
+  function gateLock(){
+    var lastName='';
+    try{lastName=localStorage.getItem(NAME_KEY)||'';}catch(e){}
+    gateShow('<div class="gate-card" id="gCard">'
+      +(SEAL_URI?'<img class="gseal" src="'+SEAL_URI+'" alt="" aria-hidden="true">':'')
+      +'<div class="gico">🔐</div>'
+      +'<h2>标讯候选决策</h2>'
+      +'<div class="gsub">授权访问 · 银信标讯看板</div>'
+      +'<div class="gfield"><label>姓名</label><input id="gName" type="text" placeholder="请输入姓名" autocomplete="username" value="'+esc(lastName)+'"></div>'
+      +'<div class="gfield"><label>访问密码</label><input id="gPwd" type="password" placeholder="请输入访问密码" autocomplete="current-password"></div>'
+      +'<button type="button" id="gLogin" class="gbtn">登 录</button>'
+      +'<div class="gerr" id="gErr"></div>'
+      +'<div id="gExtra"></div>'
+      +'<div class="gprog" id="gProg" style="display:none"><span class="spinner"></span>验证中…</div>'
+      +'</div>');
+    var nameEl=document.getElementById('gName'),pwdEl=document.getElementById('gPwd');
+    var go=function(){
+      if(__busy)return;
+      if(!nameEl.value.trim()){nameEl.focus();return;}
+      if(!pwdEl.value){pwdEl.focus();return;}
+      tryUnlock(nameEl.value.trim(),pwdEl.value);
+    };
+    [nameEl,pwdEl].forEach(function(el){el.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();go();}});});
+    document.getElementById('gLogin').addEventListener('click',go);
+    [nameEl,pwdEl].forEach(function(el){el.addEventListener('input',function(){
+      var e2=document.getElementById('gErr');if(e2)e2.textContent='';
+    });});
+    pwdEl.focus();
+  }
+  function failUnlock(msg){
+    __fails++;__busy=false;
+    document.getElementById('gProg').style.display='none';
+    document.getElementById('gName').disabled=false;
+    var pe=document.getElementById('gPwd');pe.disabled=false;
+    document.getElementById('gErr').textContent=msg;
+    var card=document.getElementById('gCard');card.classList.remove('shake');void card.offsetWidth;card.classList.add('shake');
+    if(__fails>=3){
+      document.getElementById('gExtra').innerHTML='<div class="ghint">已连续输错 '+__fails
+        +' 次，请核对姓名与密码（注意大小写）。<br/>如遗忘密码，点下方「重置密码」。</div>'
+        +'<button type="button" class="greset" id="gReset">重置密码</button>';
+      document.getElementById('gReset').addEventListener('click',function(){
+        document.getElementById('gExtra').innerHTML='<div class="ghint">密码重置请联系看板管理员（在 Kimi 会话中说一句话即可重置）；重置后重新打开本页，使用新密码登录。</div>';
+      });
+    }
+    pe.focus();pe.setSelectionRange(pe.value.length,pe.value.length);
+  }
+  function tryUnlock(name,pwd){
+    __busy=true;
+    document.getElementById('gErr').textContent='';
+    document.getElementById('gProg').style.display='';
+    document.getElementById('gName').disabled=true;
+    document.getElementById('gPwd').disabled=true;
+    var realName=ALIAS[name]||name;
+    if(ALLOWED.indexOf(realName)<0){failUnlock('姓名未授权');return;}
+    pbkdf2(pwd,dekSaltBuf(),BLOB.iter).then(function(key){
+      return crypto.subtle.exportKey('raw',key).then(function(raw){
+        try{localStorage.setItem(NAME_KEY,name);}catch(e){}
+        try{localStorage.setItem(GRACE_KEY,JSON.stringify({t:Date.now(),dek:hexE(raw)}));}catch(e){}  // 免密会话起算（hex，与 ab 解析一致）
+        return decryptWithKey(key);
+      });
+    }).then(function(DATA){
+      gateHide();start(DATA);
+    }).catch(function(){
+      failUnlock('姓名或密码不正确');
+    });
+  }
+  document.addEventListener('DOMContentLoaded',gateBoot);
+
+
+function start(DATA){
+  var appEl=document.getElementById('app'); if(appEl) appEl.style.display='block';
+  var $=function(id){return document.getElementById(id)};
+  $('batch').textContent=DATA.batch+' 批次 · '+DATA.items.length+' 条候选';
+  (function(){ /* 与晨报同口径 KPI 状态条 */
+    var L=DATA.loop; if(!L){document.getElementById('kpiStrip').style.display='none';return}
+    var set=function(id,v){document.getElementById(id).textContent=(v==null?'–':v)};
+    set('kpiProposed',L.proposed);set('kpiAdopted',L.adopted);set('kpiPending',L.pending);set('kpiBoard',L.board_total);
+    var bm=document.getElementById('boardMeta');
+    if(L.board_version){bm.textContent='看板 '+L.board_version+(L.board_total!=null?' · '+L.board_total+' 个项目':'')+(L.board_date?' · '+L.board_date+' 更新':'')}
+    else{bm.style.display='none'}
+  })();
+  var KEY='decide-'+DATA.batch;
+  var core=window.DecisionCore.create({
+    data:DATA, body:'body',
+    persist:function(d){ try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){} },
+    onStat:function(n,t){ $('stat').textContent='已决 '+n+' / '+t+' 条（本机自动保存）' }
+  });
+  (function(){ try{ var v=localStorage.getItem(KEY); if(v){ core.restore(JSON.parse(v)); return } }catch(e){} core.reset(); })();
+  if(!DATA.items.length){
+    document.querySelector('.tbl-wrap').style.display='none';
+    $('empty').style.display='block';
+    $('gen').disabled=true;
+    $('stat').textContent='本批次无需决策';
+  }
+  $('gen').addEventListener('click',function(){
+    var r=core.collect();
+    if(r.errors.length){ $('msg').className='msg err'; $('msg').innerHTML=r.errors.join('<br/>'); return }
+    if(!r.list.length){ $('msg').className='msg err'; $('msg').textContent='请先点选至少一条'; return }
+    var byNo={}; DATA.items.forEach(function(it){ byNo[it.push_no]=it });
+    var parts=r.list.map(function(d){
+      var it=byNo[d.push_no];
+      var s=d.push_no+(d.decision==='纳入'?'纳入':'不纳入');
+      var ts=String(d.tags||'').split(',').filter(Boolean);
+      var orig=String(it.tags||'').split(/[,，、;；\s]+/).map(function(t){return t.trim()}).filter(Boolean);
+      if(ts.join()!==orig.join())s+='（标签：'+ts.join('、')+'）';
+      if(d.rec!==it.rec)s+='（建议：'+d.rec+'）';
+      return s;
+    });
+    var txt='【候选决策 '+DATA.batch+'】'+parts.join('；');
+    $('out').style.display='block';$('out').value=txt;$('copybtn').style.display='block';
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){
+        $('msg').className='msg ok';$('msg').textContent='已复制 '+parts.length+' 条决策指令，请到 Kimi「银信标讯」项目对话粘贴发送';
+      },function(){$('msg').className='msg ok';$('msg').textContent='复制失败，请长按上方文本框手动复制'});
+    }else{$('msg').className='msg ok';$('msg').textContent='请长按上方文本框手动复制后发送到 Kimi 对话'}
+  });
+  // 2026-11-27 手工横屏：Android Chrome 走全屏+方向锁（真横屏）；iOS Safari/桌面不支持 lock，
+  // 回落 CSS 整页旋转 90°（视觉横屏，字段全展开）；再点返回竖屏
+  (function(){
+    var rotated=false;
+    $('rot').addEventListener('click',function(){
+      if(!rotated){
+        rotated=true; $('rot').textContent='↩ 返回竖屏';
+        var el=document.documentElement, req=(el.requestFullscreen||el.webkitRequestFullscreen);
+        var p=req?req.call(el):Promise.reject(new Error('no-fs'));
+        if(p&&p.then){ p.then(function(){
+            if(screen.orientation&&screen.orientation.lock) return screen.orientation.lock('landscape');
+            throw new Error('no-lock');
+          }).catch(function(){ document.body.classList.add('rot90'); }); }
+        else{ document.body.classList.add('rot90'); }
+      }else{
+        rotated=false; $('rot').textContent='🔄 横屏决策（显示更多字段）';
+        document.body.classList.remove('rot90');
+        var ex=document.exitFullscreen||document.webkitExitFullscreen;
+        if(ex&&(document.fullscreenElement||document.webkitFullscreenElement)){ try{ ex.call(document); }catch(e){} }
+        if(screen.orientation&&screen.orientation.unlock){ try{ screen.orientation.unlock(); }catch(e){} }
+      }
+    });
+  })();
+  $('copybtn').addEventListener('click',function(){
+    var txt=$('out').value;
+    if(!txt){$('msg').className='msg err';$('msg').textContent='请先生成决策指令';return}
+    function okMsg(m){$('msg').className='msg ok';$('msg').textContent=m}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(function(){okMsg('已复制，请到 Kimi「银信标讯」项目对话粘贴发送')},function(){
+        $('out').select();document.execCommand&&document.execCommand('copy');okMsg('已复制（兼容模式），请到 Kimi 对话粘贴发送');
+      });
+    }else{$('out').select();document.execCommand&&document.execCommand('copy');okMsg('已复制（兼容模式），请到 Kimi 对话粘贴发送')}
+  });
+}
+
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "恒生银信招标资讯每日速递",
+  "short_name": "银信标讯",
+  "description": "覆盖银行/信托行业IT系统建设、信创、大模型应用等招标信息每日看板",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a2540",
+  "theme_color": "#0a2540",
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

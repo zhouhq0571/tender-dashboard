@@ -7,7 +7,7 @@
 <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0"/>
 <meta content="no-cache" http-equiv="Pragma"/>
 <meta content="0" http-equiv="Expires"/>
-<title>恒生银信招标资讯每日速递 | 2026年12月02日（更新）v477</title>
+<title>恒生银信招标资讯每日速递 | 2026年12月02日（更新）v478</title>
 <meta content="适合恒生银信LBO关注和参与的银行及理财子公司、信托公司近期公开发布的最新有效招标资讯信息/每日看板，可供行业销售/解决方案/产品售前人员日常工作参考了解。" name="description"/>
 <meta property="og:title" content="恒生银信招标资讯速递"/>
 <meta property="og:description" content="适合恒生银信LBO关注和参与的银行及理财子公司、信托公司近期公开发布的最新有效招标资讯信息/每日看板，可供行业销售/解决方案/产品售前人员日常工作参考了解。"/>
@@ -142,6 +142,29 @@ th.col-project,td.col-project{border-right:2px solid var(--primary-light)}
 @media(max-width:1024px){.cover h1{font-size:30px}.stats-bar{gap:10px}.stat-card{min-width:130px;padding:16px 20px}.filter-row{flex-wrap:wrap}}
 @media(max-width:768px){.cover{min-height:280px;padding:30px 20px 40px}.cover h1{font-size:26px}.stats-bar{gap:8px}.stat-card{min-width:100px;padding:14px 16px}.stat-card .number{font-size:24px}.filter-panel{padding:16px}.filter-row{flex-direction:column;align-items:stretch;gap:8px}.filter-row select,.filter-row input{width:100%}.group-tab{padding:10px 14px;font-size:12px}th,td{padding:8px 6px;font-size:11px}.col-overview{max-width:200px}th.col-seq,td.col-seq,th.col-region,td.col-region,th.col-province,td.col-province,th.col-company,td.col-company,th.col-project,td.col-project{position:static;left:auto;z-index:auto}th.col-project,td.col-project{border-right:none}}
 @media(max-width:480px){.cover h1{font-size:20px}.cover-subtitle{font-size:13px}.biz-tag-filter{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.filter-tag-btn{flex-shrink:0}.table-wrap{max-height:500px}}
+/* ===== 2026-12-02 手机横屏阅读支持（周老师 09:21）===== */
+/* ① 真横屏（用户旋转手机）自动紧凑模式：封面/筛选/表格压缩，一屏露更多列 */
+@media (orientation:landscape) and (max-height:560px){
+.cover{min-height:130px;padding:14px 20px 18px}
+.cover-brand div:first-child{font-size:30px !important;margin-bottom:8px !important}
+.cover h1{font-size:20px;margin-bottom:6px}
+.cover h1::after{bottom:-4px;height:2px}
+.cover-subtitle{font-size:11px;margin-bottom:4px;letter-spacing:1px}
+.cover-meta{font-size:10px}
+.stats-bar{gap:6px;padding:0 10px}
+.stat-card{min-width:76px;padding:6px 8px}
+.stat-card .number{font-size:16px}
+.filter-panel{padding:8px 10px}
+.filter-row{gap:6px}
+.group-tab{padding:5px 9px;font-size:11px}
+th,td{padding:4px 4px;font-size:10px}
+.table-wrap{max-height:none}
+.footer-section{padding:16px 20px}
+}
+/* ② 手工横屏全屏按钮（手机触屏设备显示；Android 走真全屏+方向锁，iOS 回落 CSS 整页旋转） */
+#rotBtn{position:fixed;right:14px;bottom:56px;z-index:999;display:none;align-items:center;gap:6px;padding:10px 14px;border:none;border-radius:22px;background:linear-gradient(135deg,#0b5cad,#16345e);color:#fff;font-size:13px;font-weight:600;box-shadow:0 4px 14px rgba(11,92,173,.4);cursor:pointer;-webkit-tap-highlight-color:transparent}
+@media (pointer:coarse){#rotBtn{display:flex}}
+body.rot90{position:fixed;top:0;left:100vw;width:100vh;height:100vw;transform:rotate(90deg);transform-origin:top left;overflow-y:auto;overflow-x:hidden;background:#f0f2f5;z-index:9999}
 </style>
 </head>
 <body>
@@ -271,7 +294,7 @@ th.col-project,td.col-project{border-right:2px solid var(--primary-light)}
 </div>
 
 <script type="application/json" id="tender-data">{
-  "version": "v477",
+  "version": "v478",
   "date": "2026年12月02日",
   "timePeriod": "上午",
   "projects": [
@@ -2764,8 +2787,36 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+<script>
+/* ===== 2026-12-02 手机横屏阅读：手工横屏全屏（与 decide.html 同款作业）===== */
+(function(){
+  var rotated=false, locked=false;
+  function $(id){return document.getElementById(id);}
+  var btn=document.createElement('button');
+  btn.id='rotBtn'; btn.type='button'; btn.textContent='🔄 横屏全屏';
+  document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(btn);});
+  btn.addEventListener('click',function(){
+    if(!rotated){
+      var p=document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();
+      if(p&&p.then){p.then(function(){
+        if(screen.orientation&&screen.orientation.lock) return screen.orientation.lock('landscape');
+      }).catch(function(){ document.body.classList.add('rot90'); }).then(function(){locked=true;btn.textContent='↩︎ 返回竖屏';});}
+      else{ document.body.classList.add('rot90'); }
+      rotated=true; btn.textContent='↩︎ 返回竖屏';
+    }else{
+      rotated=false;
+      btn.textContent='🔄 横屏全屏';
+      document.body.classList.remove('rot90');
+      if(document.exitFullscreen&&document.fullscreenElement) document.exitFullscreen().catch(function(){});
+      if(screen.orientation&&screen.orientation.unlock) try{screen.orientation.unlock();}catch(e){}
+      locked=false;
+    }
+  });
+})();
+</script>
+
 </body>
 </html>
 
-<!-- Deployed v477 at 2026-12-02 09:06:47 -->
+<!-- Deployed v478 at 2026-12-02 09:23:57 -->
 <!-- rebuild trigger 1784509489 -->

@@ -4,6 +4,9 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta name="robots" content="noindex,nofollow,noarchive"/>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
+<meta http-equiv="Pragma" content="no-cache"/>
+<meta http-equiv="Expires" content="0"/>
 <title>标讯候选决策 · 银信标讯看板</title>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
@@ -90,6 +93,27 @@
 </style>
 </head>
 <body>
+<script>
+/* ===== 2026-12-02 隔夜缓存自愈（周老师 09:03 报告：手机打开总显示上一天候选，需手动刷新）=====
+根因：GitHub Pages/Fastly max-age=600 + 手机浏览器标签页复用渲染快照，隔夜打开不发起网络请求。
+对策：页面内嵌构建令牌，打开即 no-store 拉一次当前页面比对令牌，不一致则整页换新（URL 加 ts 防回流）。
+file:// 本地测试与带 ts 参数的页面跳过；失败静默（不影响使用）。 */
+window.__DECIDE_BUILD__ = "v476@2026-12-02T09:05:49";
+(function(){
+  try{
+    if(location.protocol !== 'http:' && location.protocol !== 'https:') return;
+    if(/[?&]ts=\d/.test(location.search)) return;
+    fetch(location.pathname + '?ts=' + Date.now(), {cache:'no-store'})
+      .then(function(r){ return r.text(); })
+      .then(function(t){
+        var m = t.match(/__DECIDE_BUILD__\s*=\s*"([^"]+)"/);
+        if(m && m[1] && m[1] !== window.__DECIDE_BUILD__){
+          location.replace(location.pathname + '?ts=' + Date.now());
+        }
+      }).catch(function(){});
+  }catch(e){}
+})();
+</script>
 
 <div id="gate"></div>
 <div id="app">
@@ -116,7 +140,7 @@
 </div>
 
 </div>
-<script type="application/json" id="blob">{"v": 2, "iter": 310000, "salt": "7920052535a8282ab806274a09747310", "iv": "9d3dc981622acd704ae018dc", "ct": "64bb66658df177407483d016ae2fa5eca5f50fabffb06260164783d40014b2e0d3bf804f7aa77d880ea66d9b14245f37d776ae5b5ec41610d42f01b4d7f473778ab199641edd42a6d60a537113ca31ad1b99d6a40c0915f41f1cf33deb347354c9e505704bd586b89a6a0c184e1abaa8c5da1396a0ef8e5a96163bf4cc4618e37c59cd612d78b427eb51340deae1f715ded85a75328df4763e3ba83cda4fb0364be4a25839be681ff9b499cc0264b6626fad17cb3a757f7edc3b557e158c1b3677f0b3c619f28f60476fb2822e604c670bfbc3fdd7f492f333624a5bd982f636f1d2504fc3edcba3a2d29076c4add63b9695853e7b1b08b096aaf983132ece27bde332633e8b3108fc4e67ab62f66e2964e66c1f4e3d7c77d546528508d00c7f7b50a79025ebfd0869526371f9d4b46538b9e97f62a3102b530aad132b307535a43ffdab811c9fb22cf27acd5e0b90318ec96a298fbe5fd76a065f734b7ff9c120be116eeefa9e8e867fb13ef33d64ac7cca3c76b86cf9df31eab7405b8c175c7e3fa213a31f79938cea01d505b18cb8990c71f22e9258f58679f10719779c98e0319d5bb175d5a6924f86cdfe582d7e1e90e3b8d75827816a6066b16d297fce094a8c8c1c3d3a07fbd182ef7199ef0682d19b52bfe35042e0f23560ba6f5f98040736563ecdb935123c52b7fbf6f43fcbff98c4781bc41b6a361efff5eb82533217fc16c0f38df36b89f68b1a032b5b84ae6dfd234d355eaf166e0cef0f3f42481dd3b1c9702fd68a5b44aceab4a3b3089608c4900e3abe194a27cd57c0d79e2cf7dff79ab7b38c8adf40fcf1ccf34f6a9e5f917c6be356b4c8020905132c6b1547ef093d2590eca58ddf0addf7aebcbb7af1e8a2fa655572d362e1d4e2085e5963577e201ce03a78f0680e0c945117634046328dc48db42e3203b74634c74be31eb587c77f882e539769e308978d6fd55c3a0ea0d456983e522198420c7572e5a1856cffaa13"}</script>
+<script type="application/json" id="blob">{"v": 2, "iter": 310000, "salt": "7920052535a8282ab806274a09747310", "iv": "d33256cda8993ac59a59e185", "ct": "10359725a6484f4403118dd89142555c7e4c146fb7d55aaf2ebb554b65e92d7f89775b01c8c9fcf4a94e19684f165adfad6cd67a2cf5bda4c293ecb0669c983eed1007abc22480e2e9577f6a135cbba47313ae602c79d7d979b9dce8a1c5f014032c723b89cf728802fc9c3bdc2cdb1f1532d86bb4c34af51f9277d4d9b2176a83d612a6c0eeb4cec85abcd5d7bf55993c01eb13df0dc972b3a8f578504cc7ffae28391a994ac3dd54c17eae90f1da6cb88431f0f68d457b26a63a122283f5ef22b325b28ef92bb9931113c1d4464415d8e719c9c370736b1a5a1216e6172a18a004ab4d7bebf1d7d2024ce52f36d60f0aaad5edbd6ff8e4259ed7937d88f1157d550603c0af2956c560796e5a8683e3621fa3024509246ccaa5d1558ec9a4324e8fa84e4e6f5ffc0c45d82c9aff9d7f219a290ae67d06bdce196fdec6bb006e28b45ff55062c71e5dd446e2608d3c961023396df60b090e3dca5e11cae6f91f2b1f8023b5c8bbe8f9cae104ed7b82d213c7e035767497f67ce7bf42c09fb8266ba428ee6a8402e220761be160f5be2a0e4f26953f5ea0b58cc00919fbdce200d397155559500817e788ac8d114e5484529f9cafd71c119dd44d3646593ec1c6b5dc0b355e7558cd0cdfd0acd871f442fe85f0e324246f7b5a08f700f33873471c2fa5fb22b6abe7a7cb468b289edf2218bd54a8eda0a81d991dce9c9f659f1e55c9bf9655728f35dab2a4cad3207c1088047add3d8d5cce339fb7e50aab3a2d5cfa5810111f78ffe944052393b650d7b0ecc2e05d8859e7689d72b79dc2c92c7a0e9b692b193a56e745c5a43e4299d3a293691ac8c06d7de370be9f87ba82af1ca23dd1c86eb5a64471e9b7c27d5185b2c5c91500736d7644d4dba8a0e90f1f9a4697815b1cfceddaf65fc19154542a11e263574383a4db3a195c17fdd210faf6b8d69c934a6413fcfba09233144252b5b429ce74c82c96ba0225df64ed2ffff2158f573863df"}</script>
 <script>
 
 window.DecisionCore = {

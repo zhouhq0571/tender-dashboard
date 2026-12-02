@@ -1,0 +1,1 @@
+{"sweep": {"vip_tb": ["ok", 4], "kc": ["ok", 20], "qlsub": ["ok", 4], "l1bank": ["ok", 11], "ccb": ["ok", 4], "lcy": ["ok", 0], "lecaiyun": ["ok", 11], "sdicc": ["ok", 15], "sm": ["ok", 3], "qlsearch": ["ok", 2], "_scope_gate": ["ok", 32]}, "merged": 74, "fresh": 32, "shortlist": "sweep_shortlist_20261201_0549.json"}

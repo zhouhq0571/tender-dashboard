@@ -1,0 +1,52 @@
+{
+ "run_at": "2026-12-02 05:54:01",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 7,
+   "new_count": 5
+  }
+ ],
+ "new_items": [
+  {
+   "title": "广西北部湾银行“AI+支付场景”联合收单入围项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/01201139.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "农行山西省分行2026-2029年商户收单业务外包采购项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/01200415.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "泸州农商银行惠支付云喇叭采购项目（入围供应商第二阶段采购） 询价采购",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/01183601.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "兴业银行南宁分行信用卡中心自收单业务专业化服务外包项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/01183248.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "510月银行AI项目动态：完成超40笔采购，基础设施“拿走”近一半的钱",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202611/25085339.html",
+   "source": "移动支付网"
+  }
+ ]
+}

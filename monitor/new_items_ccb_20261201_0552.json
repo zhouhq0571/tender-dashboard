@@ -1,0 +1,60 @@
+{
+ "run_at": "20261201_0552",
+ "sources": [
+  {
+   "name": "龙集采-供应商征集",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 4
+  },
+  {
+   "name": "龙集采-招标专区",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 0
+  },
+  {
+   "name": "龙集采-采购动态",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 2,
+   "new_count": 0
+  }
+ ],
+ "new_items": [
+  {
+   "title": "建行广西区分行自治区医学科学信息研究所智能财务系统采购项目供应商征集公告",
+   "deadline": "2026-12-08",
+   "channel": "供应商征集",
+   "url": "https://ibuy.ccb.com/cms/index.html#/ccbgyszj",
+   "source": "建设银行集采平台",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "建行运城分行公积金外包业务采购项目供应商第二次征集公告",
+   "deadline": "2026-12-03",
+   "channel": "供应商征集",
+   "url": "https://ibuy.ccb.com/cms/index.html#/ccbgyszj",
+   "source": "建设银行集采平台",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "中国建设银行股份有限公司江西省分行景德镇市住房公积金管理中心金融科技社会化平台国产信创项目企业报表综合管理系统V1.0和数据分析系统V1.0项目供应商征集公告",
+   "deadline": "2026-12-05",
+   "channel": "供应商征集",
+   "url": "https://ibuy.ccb.com/cms/index.html#/ccbgyszj",
+   "source": "建设银行集采平台",
+   "date": "2026-11-30"
+  },
+  {
+   "title": "【建信金科】2026年房改金融系统运维业务外包项目采购事项（第二轮）供应商征集公告",
+   "deadline": "2026-12-05",
+   "channel": "供应商征集",
+   "url": "https://ibuy.ccb.com/cms/index.html#/ccbgyszj",
+   "source": "建设银行集采平台",
+   "date": "2026-11-30"
+  }
+ ]
+}

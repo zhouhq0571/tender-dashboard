@@ -179,10 +179,12 @@ function start(DATA){
       },function(){$('msg').className='msg ok';$('msg').textContent='复制失败，请长按上方文本框手动复制'});
     }else{$('msg').className='msg ok';$('msg').textContent='请长按上方文本框手动复制后发送到 Kimi 对话'}
   });
-  // 2026-11-27 手工横屏：Android Chrome 走全屏+方向锁（真横屏）；iOS Safari/桌面不支持 lock，
-  // 回落 CSS 整页旋转 90°（视觉横屏，字段全展开）；再点返回竖屏
+  // 2026-11-27 手工横屏：Android Chrome 走全屏+方向锁（真横屏）；2026-12-02 周老师定调：原生横屏为默认，
+  // iOS Safari 无 Fullscreen API → 直接不出按钮（工具栏下滑自动收起 + 主屏幕全屏已覆盖），rot90 保留为
+  // 安卓 lock 失败兜底（div#app 旋转，iOS 手势层不可滚动坑已在看板侧用 #rotWrap 方案规避，此页 #app 即容器）。
   (function(){
     var rotated=false;
+    if(!document.documentElement.requestFullscreen){ $('rot').style.display='none'; return }
     $('rot').addEventListener('click',function(){
       if(!rotated){
         rotated=true; $('rot').textContent='↩ 返回竖屏';
@@ -381,6 +383,9 @@ OPEN_HTML = r'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="mobile-web-app-capable" content="yes"/>
 <meta name="robots" content="noindex,nofollow,noarchive"/>
 <title>标讯候选决策 · 银信标讯看板</title>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
@@ -407,6 +412,9 @@ GATED_HTML = r'''<!DOCTYPE html>
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="mobile-web-app-capable" content="yes"/>
 <meta name="robots" content="noindex,nofollow,noarchive"/>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
 <meta http-equiv="Pragma" content="no-cache"/>

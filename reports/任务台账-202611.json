@@ -1,0 +1,178 @@
+{
+ "automation_id": "automation_0565c6f6-885b-4c81-9190-5b552a3eb9ab",
+ "schedule": "47 5 * * * (每日 05:47 本地; UTC 前一日 21:47Z)",
+ "retention_note": "listRuns 仅保留最近 20 条；本文件为 2026-12-03 复盘拉取落盘（11/6 之前的 run 已淘汰，11/1-11/5 以 git 提交佐证）",
+ "pulled_at": "2026-12-03 06:0x CST",
+ "runs": [
+  {
+   "runId": "run_c8605b9b-f562-4e8f-b30f-7ecad9632b5b",
+   "status": "running",
+   "startedAt": "2026-12-02T21:47:09.800Z",
+   "completedAt": null,
+   "durationMs": null,
+   "local_date": "2026-12-03"
+  },
+  {
+   "runId": "run_243f3ad6-1e98-4c7b-a7ee-ee6d3b6caf3c",
+   "status": "succeeded",
+   "startedAt": "2026-12-01T21:47:11.612Z",
+   "completedAt": "2026-12-01T22:06:04.982Z",
+   "durationMs": 1133173,
+   "local_date": "2026-12-02"
+  },
+  {
+   "runId": "run_d63fd2df-b4ca-44bf-8659-5fefe582be62",
+   "status": "succeeded",
+   "startedAt": "2026-11-30T21:47:22.558Z",
+   "completedAt": "2026-11-30T22:05:06.625Z",
+   "durationMs": 1063910,
+   "local_date": "2026-12-01"
+  },
+  {
+   "runId": "run_3e45dce7-64bd-435f-bb63-3a1124bcaee9",
+   "status": "succeeded",
+   "startedAt": "2026-11-29T21:47:20.242Z",
+   "completedAt": "2026-11-29T22:06:24.602Z",
+   "durationMs": 1144242,
+   "local_date": "2026-11-30"
+  },
+  {
+   "runId": "run_30274181-05b4-48e5-ae65-f417fa43fb45",
+   "status": "succeeded",
+   "startedAt": "2026-11-26T21:47:01.632Z",
+   "completedAt": "2026-11-26T22:03:09.854Z",
+   "durationMs": 968106,
+   "local_date": "2026-11-27"
+  },
+  {
+   "runId": "run_d74b4a8f-d864-44ec-a3c1-54f9edf8dc44",
+   "status": "succeeded",
+   "startedAt": "2026-11-25T21:47:22.531Z",
+   "completedAt": "2026-11-25T22:04:03.419Z",
+   "durationMs": 1000775,
+   "local_date": "2026-11-26"
+  },
+  {
+   "runId": "run_fe992968-e672-4e37-bde6-4210001950fa",
+   "status": "succeeded",
+   "startedAt": "2026-11-24T21:47:03.266Z",
+   "completedAt": "2026-11-24T22:05:22.169Z",
+   "durationMs": 1098788,
+   "local_date": "2026-11-25"
+  },
+  {
+   "runId": "run_df23f609-16b8-4fe8-b5f7-ac7a1ad728c1",
+   "status": "succeeded",
+   "startedAt": "2026-11-23T21:47:12.642Z",
+   "completedAt": "2026-11-23T22:03:52.656Z",
+   "durationMs": 999874,
+   "local_date": "2026-11-24"
+  },
+  {
+   "runId": "run_c28617b1-1cef-43d3-8a63-1996b3bb706d",
+   "status": "succeeded",
+   "startedAt": "2026-11-22T21:47:22.633Z",
+   "completedAt": "2026-11-22T22:01:01.112Z",
+   "durationMs": 818358,
+   "local_date": "2026-11-23"
+  },
+  {
+   "runId": "run_b29df1c1-a842-4a2b-883c-5b2f361461f9",
+   "status": "succeeded",
+   "startedAt": "2026-11-19T21:47:28.396Z",
+   "completedAt": "2026-11-19T22:01:32.743Z",
+   "durationMs": 844248,
+   "local_date": "2026-11-20"
+  },
+  {
+   "runId": "run_be4575a0-0457-4317-bcc9-30bcf21a7ffa",
+   "status": "succeeded",
+   "startedAt": "2026-11-18T21:47:14.376Z",
+   "completedAt": "2026-11-18T22:00:13.669Z",
+   "durationMs": 778797,
+   "local_date": "2026-11-19"
+  },
+  {
+   "runId": "run_67424e0b-1eb4-44d2-a932-7c0bf0939292",
+   "status": "succeeded",
+   "startedAt": "2026-11-17T21:47:09.651Z",
+   "completedAt": "2026-11-17T22:08:54.655Z",
+   "durationMs": 1304914,
+   "local_date": "2026-11-18"
+  },
+  {
+   "runId": "run_0e778fcf-ee61-4f18-9b8c-d8d27afd1625",
+   "status": "succeeded",
+   "startedAt": "2026-11-16T21:47:15.429Z",
+   "completedAt": "2026-11-16T22:09:19.202Z",
+   "durationMs": 1323677,
+   "local_date": "2026-11-17"
+  },
+  {
+   "runId": "run_ccdca8e3-2007-42e9-9d09-28c936854379",
+   "status": "timeout",
+   "startedAt": "2026-11-15T21:47:04.874Z",
+   "completedAt": "2026-11-15T23:17:04.744Z",
+   "durationMs": 5399776,
+   "local_date": "2026-11-16"
+  },
+  {
+   "runId": "run_aae8319d-1cb2-46d4-a4d5-b1586bd118b9",
+   "status": "succeeded",
+   "startedAt": "2026-11-12T21:47:13.066Z",
+   "completedAt": "2026-11-12T22:10:22.039Z",
+   "durationMs": 1388829,
+   "local_date": "2026-11-13"
+  },
+  {
+   "runId": "run_91543bb2-ecd3-4d91-9a97-c12655e2024e",
+   "status": "succeeded",
+   "startedAt": "2026-11-11T21:47:04.577Z",
+   "completedAt": "2026-11-11T22:09:12.267Z",
+   "durationMs": 1327596,
+   "local_date": "2026-11-12"
+  },
+  {
+   "runId": "run_aacf7f7a-afb1-4244-9436-6834e8649616",
+   "status": "succeeded",
+   "startedAt": "2026-11-10T21:47:17.642Z",
+   "completedAt": "2026-11-10T22:08:43.602Z",
+   "durationMs": 1285847,
+   "local_date": "2026-11-11"
+  },
+  {
+   "runId": "run_1b5dce5c-420f-49e6-a8fe-cf61a32d1d57",
+   "status": "succeeded",
+   "startedAt": "2026-11-09T21:47:16.747Z",
+   "completedAt": "2026-11-09T22:33:46.403Z",
+   "durationMs": 2789551,
+   "local_date": "2026-11-10"
+  },
+  {
+   "runId": "run_79b91b64-f426-49d5-8753-7d74ca0ac77e",
+   "status": "succeeded",
+   "startedAt": "2026-11-08T21:47:15.012Z",
+   "completedAt": "2026-11-08T22:02:47.692Z",
+   "durationMs": 932558,
+   "local_date": "2026-11-09"
+  },
+  {
+   "runId": "run_462d5214-5f90-4a71-bfe5-d6d462ce0dba",
+   "status": "succeeded",
+   "startedAt": "2026-11-05T21:47:04.087Z",
+   "completedAt": "2026-11-05T22:01:28.210Z",
+   "durationMs": 863995,
+   "local_date": "2026-11-06"
+  }
+ ],
+ "summary": {
+  "succeeded": 18,
+  "failed": 0,
+  "timeout": 1,
+  "cancelled": 0,
+  "running": 1,
+  "measurable_window_local": "2026-11-06 ~ 2026-11-30（11/1-11/5 无 run 级证据，git 佐证每日有 index.html 提交）",
+  "morning_coverage_workdays": "16/17 = 94.1%（11/16 本地 run 90 分钟超时；当日 git 有提交，产出未完全中断）",
+  "total_duration_ms_completed": 26467014
+ }
+}

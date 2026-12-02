@@ -91,10 +91,6 @@
   .msg { font-size:13px; margin-top:8px; line-height:1.6; }
   .msg.ok { color:#2e9e5b; } .msg.err { color:#d5483f; }
   textarea { width:100%; height:90px; margin-top:10px; padding:8px; font-size:13px; border:1px solid #ddd; border-radius:8px; box-sizing:border-box; }
-  /* 2026-11-27 手工横屏：优先真横屏锁定（Android Chrome），iOS/桌面回落 CSS 旋转整页 */
-  .rotbtn { width:100%; margin-bottom:8px; padding:9px 0; font-size:13.5px; font-weight:600; border:1px solid #b8c4d6; border-radius:10px; background:#fff; color:#3d4c63; cursor:pointer; font-family:inherit; }
-  body.rot90 { overflow:hidden; }
-  body.rot90 #app { position:fixed; top:0; left:100vw; width:100vh; height:100vw; max-width:none; transform:rotate(90deg); transform-origin:top left; overflow-y:auto; overflow-x:hidden; background:#f6f7f9; padding:12px; box-sizing:border-box; }
 </style>
 </head>
 <body>
@@ -103,7 +99,7 @@
 根因：GitHub Pages/Fastly max-age=600 + 手机浏览器标签页复用渲染快照，隔夜打开不发起网络请求。
 对策：页面内嵌构建令牌，打开即 no-store 拉一次当前页面比对令牌，不一致则整页换新（URL 加 ts 防回流）。
 file:// 本地测试与带 ts 参数的页面跳过；失败静默（不影响使用）。 */
-window.__DECIDE_BUILD__ = "v480@2026-12-02T09:58:53";
+window.__DECIDE_BUILD__ = "v481@2026-12-02T10:23:02";
 (function(){
   try{
     if(location.protocol !== 'http:' && location.protocol !== 'https:') return;
@@ -136,7 +132,6 @@ window.__DECIDE_BUILD__ = "v480@2026-12-02T09:58:53";
 <div class="tbl-wrap"><table class="dl"><thead><tr><th style="width:44px">编号</th><th>招标单位 / 项目</th><th style="width:76px">预算</th><th style="width:96px">投标截止</th><th style="width:118px">业务标签</th><th style="width:118px">投标建议</th><th style="width:132px">决策</th></tr></thead><tbody id="body"></tbody></table></div>
 <div class="empty" id="empty" style="display:none">本批次暂无待确认候选</div>
 <div class="foot">
-  <button class="rotbtn" id="rot">🔄 横屏决策（显示更多字段）</button>
   <button class="gen" id="gen">生成决策指令并复制</button>
   <div class="stat" id="stat"></div>
   <div class="msg" id="msg"></div>
@@ -145,7 +140,7 @@ window.__DECIDE_BUILD__ = "v480@2026-12-02T09:58:53";
 </div>
 
 </div>
-<script type="application/json" id="blob">{"v": 2, "iter": 310000, "salt": "7920052535a8282ab806274a09747310", "iv": "e9466d57f581b00551fa2443", "ct": "c06c9877a019f58059601fdf3ab88139e3b1a5271c5227ebfa2001d9949fbaf651a1a2a5e83a468b9cb1d3d3bf22496326390e1bbe450f83652de702157554f7343da2ce17aecfab037bd67683e7ffd0e14b5fc0b754a91a75106603b1ef12628136fe1aa5dec497e9e619344cb2524108b36d9fe7072921e4b0969e38b50071e0a681d04ff03ad6c1eb9d22057efd06eb3b67c753485e3257e0509e4268b6c4b15f924c0fb569281278fafb5d4cbfbbf5d5c01631d0fde9ccd063ff2068d0f140c0851e803efe5cfc751762218fdf4f08ae3ad1a1e2a2f5bdc6f654264158bf39916ed57fbcc9a0206b33ab54445cc5890f73d91e5a83ec7f85945141fb8eaa963decf8f5d03eb7fdadfab49a664bd04a8d944800e25f110b9702da7914889de2e13391df49f9406f0590fcf518b04ffb55e2bf39653c53632558f840d8baf50e67d3ffd5233659a6443e105685538aa3d373b72e40c5d1475c08bbed6575dd082cdc34ab45382a3807b8a2b1b51c6e1d6a44d9e3f33eede7ff42827b5b1a39d80627159a1078eef7a929b30b65bd1f06146b37169305dd301195caa422c1f323db95f0b24d608e95853950d41d1f8686b0ff9cf38722aece754aa291fd65d2eccfbe2b18c0b40957f040b0669e1ea7fb91a1c31ee3010c2c37ff63ea16301a4c2ff14bb66f0ccccca491971b35c143e1dd23e4c84817b8c35876c12af4e3849be16efd1d7127da3d20ae43614cfc6a875738276292a303624ce5a349c3738465a7cf61b70590323f3ae12c3eaabe69385380ab13b43d38bedaa8e10312ede508a59eccb93d828dcfc6d387aee264fe868264ae6eff61c824eb62783b9eb937ec2c27b2338ac7bbe92e21d00f9584e9e4978ec85b9f86a78052cdeaaa4295438bd2f7ff7364bec6631a7d89e08d34da3dc681e638e9324f8262993f2f96a767eee1458b0db27e6b8a7b5556211664679c6858616576b7383cb7b7ece3c7b9c303cb9ccc3e347a"}</script>
+<script type="application/json" id="blob">{"v": 2, "iter": 310000, "salt": "7920052535a8282ab806274a09747310", "iv": "0734f11fc7a24d6f85c7399c", "ct": "35554469ffdd6da872a02cb42c934a53db03d381d35d760fe82808a60c342d5437879ff8f7ae821f1930e71d4f81a637b0f98c6d4c5efe10ae17d86ccd8029ebf889ba4c71c14a1fae989bdce76db9b6cf8547062b1d0786b53049f63f68ddbd2933ca5a3461225cf0e25e72f94d41df8baca32853517691e35fa107c8fae600a6063a0fec98b2085d9de2137c3672b9f2a92cdf3a21ea51929fa42a31a8efe44c3f1c5e7e0664b4ead417ce357fa86b9a7592bfae76c41c741e1abba4f779b470d9b42d0f4974f337bd423f99efe6ba68241a2856f7616e12a62faa85da8ac4e85ef2601c7192aaa8b2b85de3921eaa39eac335172e11f7140912b37236320c1cac298dfa5bed9f162113747d80786f9cfbbc148b1b255445b41c17ef64393f57fa0fc802ebc5a7c7dfbfe812d10e4de99161eeb40ef4ba6399d422e25348180e539c60887fe025be224aff9230df6a23272cfdbade892f3ea5537f306f2d33a0370da7308c630353072645c7e9c6e0fe966a9b25dc9601cdafd73c8f77f0286c14e7cfee3db4f929aedb8045e0018d171a206d8d9535289d8d825ea61768863f822e14d93d5acbf2cb2105dffb0fcb71e97de9e5ffd95e4fb6ce157d862e54293a28704dbf328a9d88dab7cf5aa10fc326ff93501124c068cf349abc937a87f5eb6207e832683d79a50ba9f1eb26a21153400cbf303e4731e2306a28629f4d8375ced6737453e783061143864a970572de6b654d6d0b78f57283c936d6b468d9564baa79a3dbbaa922e887222bda2acef7d55961f4539f6e5044256d10bb2dabe1f20ad971c761aa171dd183e4595bc3e26c6e115350b8a72c8b30222501787f622e3951f230439c7ad65a71edf60ddde7827ac537bdbe64c9fce21f2a9c117f6b04413a2ed5f083064deaa2c89c41163aa15d6943467389b077839a182ca5a85f3bdf90b9b3b462e4956155bd01917f8f2665af7978ee1f51455ad88e1b21db4ff6dfbaebce"}</script>
 <script>
 
 window.DecisionCore = {
@@ -416,31 +411,6 @@ function start(DATA){
       },function(){$('msg').className='msg ok';$('msg').textContent='复制失败，请长按上方文本框手动复制'});
     }else{$('msg').className='msg ok';$('msg').textContent='请长按上方文本框手动复制后发送到 Kimi 对话'}
   });
-  // 2026-11-27 手工横屏：Android Chrome 走全屏+方向锁（真横屏）；2026-12-02 周老师定调：原生横屏为默认，
-  // iOS Safari 无 Fullscreen API → 直接不出按钮（工具栏下滑自动收起 + 主屏幕全屏已覆盖），rot90 保留为
-  // 安卓 lock 失败兜底（div#app 旋转，iOS 手势层不可滚动坑已在看板侧用 #rotWrap 方案规避，此页 #app 即容器）。
-  (function(){
-    var rotated=false;
-    if(!document.documentElement.requestFullscreen){ $('rot').style.display='none'; return }
-    $('rot').addEventListener('click',function(){
-      if(!rotated){
-        rotated=true; $('rot').textContent='↩ 返回竖屏';
-        var el=document.documentElement, req=(el.requestFullscreen||el.webkitRequestFullscreen);
-        var p=req?req.call(el):Promise.reject(new Error('no-fs'));
-        if(p&&p.then){ p.then(function(){
-            if(screen.orientation&&screen.orientation.lock) return screen.orientation.lock('landscape');
-            throw new Error('no-lock');
-          }).catch(function(){ document.body.classList.add('rot90'); }); }
-        else{ document.body.classList.add('rot90'); }
-      }else{
-        rotated=false; $('rot').textContent='🔄 横屏决策（显示更多字段）';
-        document.body.classList.remove('rot90');
-        var ex=document.exitFullscreen||document.webkitExitFullscreen;
-        if(ex&&(document.fullscreenElement||document.webkitFullscreenElement)){ try{ ex.call(document); }catch(e){} }
-        if(screen.orientation&&screen.orientation.unlock){ try{ screen.orientation.unlock(); }catch(e){} }
-      }
-    });
-  })();
   $('copybtn').addEventListener('click',function(){
     var txt=$('out').value;
     if(!txt){$('msg').className='msg err';$('msg').textContent='请先生成决策指令';return}

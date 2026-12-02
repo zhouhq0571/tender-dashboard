@@ -12,7 +12,7 @@
 <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0"/>
 <meta content="no-cache" http-equiv="Pragma"/>
 <meta content="0" http-equiv="Expires"/>
-<title>恒生银信招标资讯每日速递 | 2026年12月02日（更新）v481</title>
+<title>恒生银信招标资讯每日速递 | 2026年12月02日（更新）v482</title>
 <meta content="适合恒生银信LBO关注和参与的银行及理财子公司、信托公司近期公开发布的最新有效招标资讯信息/每日看板，可供行业销售/解决方案/产品售前人员日常工作参考了解。" name="description"/>
 <meta property="og:title" content="恒生银信招标资讯速递"/>
 <meta property="og:description" content="适合恒生银信LBO关注和参与的银行及理财子公司、信托公司近期公开发布的最新有效招标资讯信息/每日看板，可供行业销售/解决方案/产品售前人员日常工作参考了解。"/>
@@ -147,8 +147,7 @@ th.col-project,td.col-project{border-right:2px solid var(--primary-light)}
 @media(max-width:1024px){.cover h1{font-size:30px}.stats-bar{gap:10px}.stat-card{min-width:130px;padding:16px 20px}.filter-row{flex-wrap:wrap}}
 @media(max-width:768px){.cover{min-height:280px;padding:30px 20px 40px}.cover h1{font-size:26px}.stats-bar{gap:8px}.stat-card{min-width:100px;padding:14px 16px}.stat-card .number{font-size:24px}.filter-panel{padding:16px}.filter-row{flex-direction:column;align-items:stretch;gap:8px}.filter-row select,.filter-row input{width:100%}.group-tab{padding:10px 14px;font-size:12px}th,td{padding:8px 6px;font-size:11px}.col-overview{max-width:200px}th.col-seq,td.col-seq,th.col-region,td.col-region,th.col-province,td.col-province,th.col-company,td.col-company,th.col-project,td.col-project{position:static;left:auto;z-index:auto}th.col-project,td.col-project{border-right:none}}
 @media(max-width:480px){.cover h1{font-size:20px}.cover-subtitle{font-size:13px}.biz-tag-filter{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.filter-tag-btn{flex-shrink:0}.table-wrap{max-height:500px}}
-/* ===== 2026-12-02 手机横屏阅读支持（周老师 09:21）===== */
-/* ① 真横屏（用户旋转手机）自动紧凑模式：封面/筛选/表格压缩，一屏露更多列 */
+/* ===== 2026-12-02 手机横屏阅读支持：原生横屏自动紧凑模式（周老师 12-02 定调：静默自动，无按钮）===== */
 @media (orientation:landscape) and (max-height:560px){
 .cover{min-height:130px;padding:14px 20px 18px}
 .cover-brand div:first-child{font-size:30px !important;margin-bottom:8px !important}
@@ -166,14 +165,6 @@ th,td{padding:4px 4px;font-size:10px}
 .table-wrap{max-height:none}
 .footer-section{padding:16px 20px}
 }
-/* ② 手工横屏全屏按钮（手机触屏设备显示；Android 走真全屏+方向锁，iOS 回落 CSS 整页旋转。
-   iOS 关键坑：scrollable 必须是普通 div——body 设 fixed+overflow 在 iOS 手势层不滚动（12-02 周老师
-   实测"冻结"实证）；故把全部内容包进 #rotWrap 旋转，body 只负责禁滚 */
-#rotBtn{position:fixed;right:14px;bottom:56px;z-index:10000;display:none;align-items:center;gap:6px;padding:10px 14px;border:none;border-radius:22px;background:linear-gradient(135deg,#0b5cad,#16345e);color:#fff;font-size:13px;font-weight:600;box-shadow:0 4px 14px rgba(11,92,173,.4);cursor:pointer;-webkit-tap-highlight-color:transparent}
-@media (pointer:coarse){#rotBtn{display:flex}}
-body.rot-on{overflow:hidden}
-#rotWrap{display:none;position:fixed;top:0;left:100vw;width:100vh;height:100vw;transform:rotate(90deg);transform-origin:top left;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;background:#f0f2f5;z-index:9998}
-body.rot-on #rotWrap{display:block}
 </style>
 </head>
 <body>
@@ -303,7 +294,7 @@ body.rot-on #rotWrap{display:block}
 </div>
 
 <script type="application/json" id="tender-data">{
-  "version": "v481",
+  "version": "v482",
   "date": "2026年12月02日",
   "timePeriod": "上午",
   "projects": [
@@ -2796,58 +2787,9 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
-<script>
-/* ===== 2026-12-02 手机横屏阅读：手工横屏全屏（与 decide.html 同款作业；iOS 用 #rotWrap 包裹旋转）===== */
-(function(){
-  var rotated=false, wrap=null;
-  function $(id){return document.getElementById(id);}
-  function moveChildrenExceptBtn(dst){
-    var nodes=Array.prototype.slice.call(document.body.children);
-    for(var i=0;i<nodes.length;i++){ if(nodes[i]!==btn&&nodes[i]!==wrap) dst.appendChild(nodes[i]); }
-  }
-  function enterRot90(){
-    if(!wrap){wrap=document.createElement('div');wrap.id='rotWrap';}
-    document.body.appendChild(wrap);
-    moveChildrenExceptBtn(wrap);
-    document.body.classList.add('rot-on');
-  }
-  function exitRot90(){
-    if(wrap&&wrap.parentNode){
-      var nodes=Array.prototype.slice.call(wrap.children);
-      for(var i=0;i<nodes.length;i++){ document.body.insertBefore(nodes[i],btn); }
-      document.body.removeChild(wrap);
-      document.body.classList.remove('rot-on');
-    }
-  }
-  var btn=document.createElement('button');
-  btn.id='rotBtn'; btn.type='button'; btn.textContent='🔄 横屏全屏';
-  /* 2026-12-02 周老师定调：原生横屏为默认；iOS 无 Fullscreen API 不出按钮（工具栏下滑自动收起+主屏幕全屏已覆盖），仅安卓显示 */
-  if(!document.documentElement.requestFullscreen) return;
-  document.addEventListener('DOMContentLoaded',function(){document.body.appendChild(btn);});
-  btn.addEventListener('click',function(){
-    if(!rotated){
-      var p=document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();
-      if(p&&p.then){p.then(function(){
-        if(screen.orientation&&screen.orientation.lock) return screen.orientation.lock('landscape');
-      }).catch(function(){
-        /* iOS/不支持方向锁：包裹旋转（div 可滚动，body 不可——iOS 手势层特性） */
-        enterRot90();
-      }); }
-      else{ enterRot90(); }
-      rotated=true; btn.textContent='↩︎ 返回竖屏';
-    }else{
-      rotated=false;
-      btn.textContent='🔄 横屏全屏';
-      exitRot90();
-      if(document.exitFullscreen&&document.fullscreenElement) document.exitFullscreen().catch(function(){});
-      if(screen.orientation&&screen.orientation.unlock) try{screen.orientation.unlock();}catch(e){}
-    }
-  });
-})();
-</script>
 
 </body>
 </html>
 
-<!-- Deployed v481 at 2026-12-02 09:59:12 -->
+<!-- Deployed v482 at 2026-12-02 10:23:44 -->
 <!-- rebuild trigger 1784509489 -->

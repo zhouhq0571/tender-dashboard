@@ -386,6 +386,8 @@ OPEN_HTML = r'''<!DOCTYPE html>
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
 <meta name="mobile-web-app-capable" content="yes"/>
+<link rel="manifest" href="/manifest.webmanifest"/>
+<meta name="theme-color" content="#0a2540"/>
 <meta name="robots" content="noindex,nofollow,noarchive"/>
 <title>标讯候选决策 · 银信标讯看板</title>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
@@ -415,6 +417,8 @@ GATED_HTML = r'''<!DOCTYPE html>
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
 <meta name="mobile-web-app-capable" content="yes"/>
+<link rel="manifest" href="/manifest.webmanifest"/>
+<meta name="theme-color" content="#0a2540"/>
 <meta name="robots" content="noindex,nofollow,noarchive"/>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"/>
 <meta http-equiv="Pragma" content="no-cache"/>

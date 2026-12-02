@@ -99,7 +99,7 @@
 根因：GitHub Pages/Fastly max-age=600 + 手机浏览器标签页复用渲染快照，隔夜打开不发起网络请求。
 对策：页面内嵌构建令牌，打开即 no-store 拉一次当前页面比对令牌，不一致则整页换新（URL 加 ts 防回流）。
 file:// 本地测试与带 ts 参数的页面跳过；失败静默（不影响使用）。 */
-window.__DECIDE_BUILD__ = "v482@2026-12-02T11:41:27";
+window.__DECIDE_BUILD__ = "v483@2026-12-02T20:41:52";
 (function(){
   try{
     if(location.protocol !== 'http:' && location.protocol !== 'https:') return;
@@ -140,7 +140,7 @@ window.__DECIDE_BUILD__ = "v482@2026-12-02T11:41:27";
 </div>
 
 </div>
-<script type="application/json" id="blob">{"v": 2, "iter": 310000, "salt": "7920052535a8282ab806274a09747310", "iv": "40525152d76b1f67ce3b2b6b", "ct": "77bea038f17b23436d3cb8d6ce742a8b885fa00379e705fd9e33c17043320a60fd994b37c5e434b0f7884819645263ec0bc1a036168bbf51ee0bef83c26b595b174b93f2e601378c0bddb78d54781d3bb2436a9fe6a23f6754d17cd5824974b5f2603ac084481b2124c30503bff5ad66e66fd585ca3a98d3a34b8d7a6c21efbf2ae1bf720b17e9ff5838b8943ac47ae3eb50af67abfe70ab0cf9a407e4a49da8c72ab7385ef3ac5d1edad4c02dc776d730ea19324b39b607e839835ec26d00c852cf5a6470f27adb96911a1d127f6ae371fd8cf47c528e64eacdf90bafbb31fedfd8a1732ec9b5180fc129f74e24ee724e8ece1fdbe2ec2d641d2ba40f2de2137721ebe917b136bc7bfa1d1392ceee41b37b3def5461ac3a0f19e5bbffade1213719a7296c9bdf6fa4c9574c720dc6ec917e720244d10cd26ad6039d70769d2dbb99fe754b3ffde873199af6a8ceba9d42594dd21d14aaf62a94a56b5f126d2653fdb8549e5be141c4830c57a450aa8cb70899f3511cb35707271f836de1bea01261c2b5499b8e8f1173427d471d9f1cbc69dff2cf1c9cdace53e94750bea7199149c316da6baae160330c7d24821f3ebe097d15bccd55f1d885b12d6b1282542108d28cdc993020a99f3f9b49a8c192000a6c2d09681ca2e1a25c1eb521d213e9f776021a4b4fc63ac50346e9fcf54810e73697fc4b0d268ebd8fc2ca67ef9bc2bc2e4f89bc30b2189499fd3ac1b5da482f70230ff115e306f28ca5ce17022a96e3afbc8d39102a3279839aa013a069fc3ed4c33ca210c58c059d4f061e6249016dc460f15d0631cae5f2bc85a3219195c82fbaecc9d6dbd1db5f6362d841f8f7b9cd8aa3e5002daf47ee49c9b851a1e1679430a5919640bbb9cb9a61726eee5ee93d591e8ccdeec3805e064c77f123a90079c270517c7e9f60d72e4e21c46a2b79e21b1f11a4b085e40128154fdd7585fbd049338803302b4d89244f06ae44f8c17cbbba81fe"}</script>
+<script type="application/json" id="blob">{"v": 2, "iter": 310000, "salt": "7920052535a8282ab806274a09747310", "iv": "88eea87571fbc8bfeca21a07", "ct": "19447730042ae5c65e66621df4c5b408d1c592c2f608d3c7d0b810e3483edd201cf21bb0b2d5021e23d55aa93f7ef4b03bfc0d53a24217d2d89a814af885b6b44ed32da66f04be93bd52f112778457af93fd808db59058b17713d3d4c17cdc157ccc385f651545180e736ff0c5412e1f9773f7ecdef21cb0d03da1a688c21a81453bf1e21eba5e345bcbbb476a220e329c0c4933647141e6a3bf784db14f7e694e3d64ffae7f49024584d709d422acbb55896f0e418c6649bc59682928f4de1ba536bcf37c701c0f55824a56ff6c25eca02e8c2875b3eeec32d23cb0317918bba4c2c4c8d66a846d79d5815f34c1c8862579e00e85188b51c86800ff80179469e14f7eafc3a5408f2130ba25c2165eece0810dc0cd8b30c7d501a9290658a67f0fec9d15b29d3fd7f1c7c4733ff463f2cd868a22fe7c4f50e5c31df014d906fbf91ca8903f1cf6c736a20110848b2c7d2b3c325d7e0419ee683f6f25333d3b10c92f49e67394cc7099636c4bff1ee9feea878f33ee3fb5771e25ec3649d97cabee834880aae95a5b534c24aeb071bb253be1968d2a936aeb63b7ed98d29db0e57933e22c97dda8563d69b77eccbbecce133ccfd39d54b7a65ed6f435c413448222fe783da609fa75e5a5043d61cc7f0c12bd95cadfa09027bace4e2e6fe8a1918d1a558637f833cf9c9b1d4040ca0f4ba51b5ccd575a9a08ec2a75162d0c28a701148bba96acc036db63350175b54ba7b395e629743205caa282835a052584a928060dac81a9c0a3215505b1f78ebe900213ee68f78ce03e735b7c5f212a93e8faca385e5f4501c6472faaa67dfd20307bfb469ba9d688bfb03b7fe1d3c49071ffddd3408350b94cf6a51adbfb07e3751165578779a145c0218bf2c8e50298b0a99987b737bd8f81d2356b1eb4ccb3bbcf7b19a12ee702741da327c7d49099b480d9e1a2b01428d9f60cd9061626609ab1884f46588d1af7c47a0f16df61b5097c5c4ba51a10e8"}</script>
 <script>
 
 window.DecisionCore = {
@@ -304,7 +304,10 @@ window.DecisionCore = {
       +'<h2>标讯候选决策</h2>'
       +'<div class="gsub">授权访问 · 银信标讯看板</div>'
       +'<div class="gfield"><label>姓名</label><input id="gName" type="text" placeholder="请输入姓名" autocomplete="username" value="'+esc(lastName)+'"></div>'
-      +'<div class="gfield"><label>访问密码</label><input id="gPwd" type="password" placeholder="请输入访问密码" autocomplete="current-password"></div>'
+      +'<div class="gfield" style="position:relative"><label>访问密码</label><input id="gPwd" type="password" placeholder="请输入访问密码" autocomplete="current-password" style="padding-right:42px">'
+      +'<span id="gPwdEye" role="button" tabindex="0" aria-label="显示密码" title="显示密码" style="position:absolute;right:2px;bottom:0;cursor:pointer;user-select:none;width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;color:#8a94a3">'
+      +'<svg id="gEyeOpen" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:block"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>'
+      +'<svg id="gEyeShut" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M2 12s3.5-7 10-7c2.2 0 4.1.8 5.7 2M22 12s-3.5 7-10 7c-2.2 0-4.1-.8-5.7-2"/><path d="M3 3l18 18"/></svg></span></div>'
       +'<button type="button" id="gLogin" class="gbtn">登 录</button>'
       +'<div class="gerr" id="gErr"></div>'
       +'<div id="gExtra"></div>'
@@ -341,7 +344,21 @@ window.DecisionCore = {
     }
     pe.focus();pe.setSelectionRange(pe.value.length,pe.value.length);
   }
-  function tryUnlock(name,pwd){
+  // 2026-12-02 周老师钦定通用规则：密码可见性切换（事件委托防重绘冲掉；SVG 双图标；键盘可达）
+function __togglePwdEye(){
+  var pe=document.getElementById('gPwd'),eye=document.getElementById('gPwdEye');
+  if(!pe||!eye)return;
+  var show=pe.type==='password';
+  pe.type=show?'text':'password';
+  var o=document.getElementById('gEyeOpen'),c=document.getElementById('gEyeShut');
+  if(o)o.style.display=show?'none':'block';
+  if(c)c.style.display=show?'block':'none';
+  eye.title=show?'隐藏密码':'显示密码';
+  eye.setAttribute('aria-label',eye.title);
+}
+document.addEventListener('click',function(e){var t=e.target;if(t&&t.closest&&t.closest('#gPwdEye'))__togglePwdEye();});
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target&&e.target.id==='gPwdEye'){e.preventDefault();__togglePwdEye();}});
+function tryUnlock(name,pwd){
     __busy=true;
     document.getElementById('gErr').textContent='';
     document.getElementById('gProg').style.display='';

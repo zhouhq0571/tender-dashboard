@@ -244,7 +244,10 @@ GATE_JS = r'''
       +'<h2>标讯候选决策</h2>'
       +'<div class="gsub">授权访问 · 银信标讯看板</div>'
       +'<div class="gfield"><label>姓名</label><input id="gName" type="text" placeholder="请输入姓名" autocomplete="username" value="'+esc(lastName)+'"></div>'
-      +'<div class="gfield"><label>访问密码</label><input id="gPwd" type="password" placeholder="请输入访问密码" autocomplete="current-password"></div>'
+      +'<div class="gfield" style="position:relative"><label>访问密码</label><input id="gPwd" type="password" placeholder="请输入访问密码" autocomplete="current-password" style="padding-right:42px">'
+      +'<span id="gPwdEye" role="button" tabindex="0" aria-label="显示密码" title="显示密码" style="position:absolute;right:2px;bottom:0;cursor:pointer;user-select:none;width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;color:#8a94a3">'
+      +'<svg id="gEyeOpen" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:block"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>'
+      +'<svg id="gEyeShut" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M2 12s3.5-7 10-7c2.2 0 4.1.8 5.7 2M22 12s-3.5 7-10 7c-2.2 0-4.1-.8-5.7-2"/><path d="M3 3l18 18"/></svg></span></div>'
       +'<button type="button" id="gLogin" class="gbtn">登 录</button>'
       +'<div class="gerr" id="gErr"></div>'
       +'<div id="gExtra"></div>'
@@ -281,7 +284,21 @@ GATE_JS = r'''
     }
     pe.focus();pe.setSelectionRange(pe.value.length,pe.value.length);
   }
-  function tryUnlock(name,pwd){
+  // 2026-12-02 周老师钦定通用规则：密码可见性切换（事件委托防重绘冲掉；SVG 双图标；键盘可达）
+function __togglePwdEye(){
+  var pe=document.getElementById('gPwd'),eye=document.getElementById('gPwdEye');
+  if(!pe||!eye)return;
+  var show=pe.type==='password';
+  pe.type=show?'text':'password';
+  var o=document.getElementById('gEyeOpen'),c=document.getElementById('gEyeShut');
+  if(o)o.style.display=show?'none':'block';
+  if(c)c.style.display=show?'block':'none';
+  eye.title=show?'隐藏密码':'显示密码';
+  eye.setAttribute('aria-label',eye.title);
+}
+document.addEventListener('click',function(e){var t=e.target;if(t&&t.closest&&t.closest('#gPwdEye'))__togglePwdEye();});
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target&&e.target.id==='gPwdEye'){e.preventDefault();__togglePwdEye();}});
+function tryUnlock(name,pwd){
     __busy=true;
     document.getElementById('gErr').textContent='';
     document.getElementById('gProg').style.display='';

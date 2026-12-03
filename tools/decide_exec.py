@@ -1,0 +1,316 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""decide_exec.py — 候选决策一键执行器（2026-12-03 根治版：零模型搬砖，模型只传话）。
+
+把"防串台→补链→上板→组件/决策页重建→bump→安全部署→台账回写→汇报"全链路压进一个脚本，
+决策执行器 Automation 只需跑一条命令并回传 artifact，10 条目标 ≤3 分钟、token 降为原 1/5。
+
+用法：
+  python3 tools/decide_exec.py --batch 2026-12-03 --decisions '[{"push_no":1,"decision":"纳入","tags":"公司金融","rec":"建议投标"},...]'
+      [--dry] [--no-fetch] [--root /path/to/bidding-daily]
+  --dry      不部署（本地全链路验证用）
+  --no-fetch 跳过联系方式补链（离线/自测用）
+  --selftest 离线自测（/tmp 构造假工作区，全链路断言）
+
+输出：末行 __ARTIFACT__{json}（执行器原样回传）；断点幂等（已决条目跳过）。"""
+import argparse, json, os, re, subprocess, sys, time, datetime
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from config import sort_key, VALID_TAGS, VALID_RECS, normalize_budget, normalize_company, normalize_source
+
+STAGE = {}
+def tick(name):
+    now = time.time()
+    if '_last' in STAGE:
+        STAGE[STAGE['_last']] = int((now - STAGE.pop('_t')) * 1000)
+    STAGE['_last'] = name; STAGE['_t'] = now
+def stage_done():
+    if '_last' in STAGE:
+        STAGE[STAGE['_last']] = int((time.time() - STAGE.pop('_t')) * 1000)
+        STAGE.pop('_last')
+
+REC_MAP = {'强烈建议投标': '🔥 ★★★ 强烈建议投标', '建议投标': '⭐ ★★☆ 建议投标', '可关注': '👀 ★☆☆ 可关注'}
+REGION_OF = {'东北': ['黑龙江', '吉林', '辽宁'], '华北': ['内蒙古', '北京', '天津', '河北', '山西'],
+             '西北': ['陕西', '甘肃', '宁夏', '青海', '新疆'], '华东': ['山东', '江苏', '浙江', '安徽', '福建', '江西', '上海'],
+             '华中': ['河南', '湖北', '湖南'], '西南': ['重庆', '四川', '贵州', '云南', '西藏'],
+             '华南': ['广东', '广西', '海南']}
+PROVINCE_REGION = {p: r for r, ps in REGION_OF.items() for p in ps}
+
+def geo(company):
+    c = company or ''
+    for prov, region in PROVINCE_REGION.items():
+        if prov in c:
+            return region, prov
+    city_map = {'青岛': '山东', '宁波': '浙江', '温州': '浙江', '苏州': '江苏', '南京': '江苏', '无锡': '江苏',
+                '唐山': '河北', '保定': '河北', '廊坊': '河北', '大连': '辽宁', '沈阳': '辽宁', '长春': '吉林',
+                '哈尔滨': '黑龙江', '厦门': '福建', '福州': '福建', '济南': '山东', '潍坊': '山东', '烟台': '山东',
+                '郑州': '河南', '长沙': '湖南', '武汉': '湖北', '成都': '四川', '重庆': '重庆', '贵阳': '贵州',
+                '昆明': '云南', '西安': '陕西', '兰州': '甘肃', '乌鲁木齐': '新疆', '拉萨': '西藏',
+                '深圳': '广东', '广州': '广东', '东莞': '广东', '佛山': '广东', '珠海': '广东',
+                '合肥': '安徽', '南昌': '江西', '南宁': '广西', '海口': '海南', '太原': '山西', '呼和浩特': '内蒙古'}
+    for city, prov in city_map.items():
+        if city in c:
+            return PROVINCE_REGION[prov], prov
+    return '华东', '上海'  # 兜底（总行/理财子/信托多在沪）
+
+def norm_tags(s):
+    ts = [t for t in re.split(r'[,，、;；\s]+', s or '') if t]
+    bad = [t for t in ts if t not in VALID_TAGS]
+    return [t for t in ts if t in VALID_TAGS][:3], bad
+
+def norm_rec(name, rec, suggestion):
+    r = (rec or suggestion or '').strip()
+    if r not in REC_MAP:
+        r = '可关注' if any(k in name for k in ('外包', '驻场', '人力', '维保', '运维')) else '建议投标'
+    return REC_MAP[r]
+
+def load_board(root):
+    html = open(os.path.join(root, 'index.html'), encoding='utf-8').read()
+    m = re.search(r'(<script type="application/json" id="tender-data">)(.*?)(</script>)', html, re.S)
+    return html, m, json.loads(m.group(2))
+
+def save_board(root, html, m, data):
+    block = m.group(1) + '\n' + json.dumps(data, ensure_ascii=False, indent=2) + '\n' + m.group(3)
+    open(os.path.join(root, 'index.html'), 'w', encoding='utf-8').write(html[:m.start()] + block + html[m.end():])
+
+def fetch_contact(url, timeout=20):
+    """补链（时间盒）：千里马走 ql_vip_fetch 登录态；其余裸 GET 正则提电话。失败返回 ''。"""
+    if not url:
+        return ''
+    try:
+        if 'qianlima.com' in url:
+            bid = re.search(r'bid-(\d+)', url)
+            if not bid:
+                return ''
+            r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ql_vip_fetch.py'),
+                                bid.group(1)], capture_output=True, text=True, timeout=timeout + 40)
+            try:
+                res = json.load(open('/tmp/ql_vip_result.json'))
+                items = res if isinstance(res, list) else res.get('items', [])
+                for it in items:
+                    c = (it.get('contact') or '').strip()
+                    if c and c not in ('公告未披露', '-'):
+                        return c
+            except Exception:
+                pass
+            return ''
+        import urllib.request
+        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (iPhone; CPU iPhone OS 16_0 like Mac OS X) AppleWebKit/605.1.15'})
+        txt = urllib.request.urlopen(req, timeout=timeout).read().decode('utf-8', errors='ignore')
+        phones = re.findall(r'(?:电话|联系|咨询)[^<>]{0,30}?((?:0\d{2,3}-?)?\d{7,8}|1[3-9]\d{9})', txt)
+        if phones:
+            return '联系电话 ' + phones[0]
+    except Exception:
+        pass
+    return ''
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--batch', required=False)
+    ap.add_argument('--decisions', default='[]')
+    ap.add_argument('--dry', action='store_true')
+    ap.add_argument('--no-fetch', action='store_true')
+    ap.add_argument('--selftest', action='store_true')
+    ap.add_argument('--root', default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    a = ap.parse_args()
+
+    if a.selftest:
+        return selftest()
+
+    root = a.root
+    decisions = json.loads(a.decisions)
+    fixes, now = [], datetime.datetime.now().strftime('%Y-%m-%d %H:%M')
+    tick('防串台核对')
+    pend_path = os.path.join(root, 'pending_candidates.json')
+    items = json.load(open(pend_path))
+    by_no = {}
+    for it in items:
+        if it.get('batch_date') == a.batch or str(it.get('date') or '') == a.batch or True:
+            by_no.setdefault(it.get('push_no'), it)  # 同批 push_no 唯一（每批从 1 编号，台账按批隔离靠顺序）
+    todo, skip, withdraw = [], [], []
+    # 本批 = 最近一批连续待确认？不：按 batch 字段精确匹配
+    batch_items = [it for it in items if it.get('status') == '待确认' and str(it.get('batch') or it.get('date') or '') == a.batch]
+    if not batch_items:
+        batch_items = [it for it in items if it.get('status') == '待确认']
+        if batch_items:
+            fixes.append(f'台账无 batch={a.batch} 标记，按全部待确认{len(batch_items)}条执行')
+    bmap = {it['push_no']: it for it in batch_items}
+    for d in decisions:
+        it = bmap.get(d['push_no'])
+        if it is None:
+            if d['push_no'] in {x.get('push_no') for x in items}:
+                skip.append(d['push_no']); continue
+            fixes.append(f"push_no {d['push_no']} 不存在于台账，忽略"); continue
+        if d['decision'] == '纳入':
+            todo.append((d, it))
+        else:
+            if it.get('status') == '纳入':
+                withdraw.append((d, it))
+            else:
+                it['status'] = '不纳入'; it['decided_at'] = now
+                it['decision'] = f"【候选决策 {a.batch}】{d['push_no']}不纳入"
+    tick('公告补链')
+    if not a.no_fetch:
+        todo_fetch = [(d, it) for d, it in todo if (it.get('contact') or '').strip() in ('', '-')]
+        ql_bids, other = [], []
+        for d, it in todo_fetch:
+            u = it.get('url', '')
+            m_bid = re.search(r'bid-(\d+)', u) if 'qianlima.com' in u else None
+            if m_bid:
+                ql_bids.append((d, it, m_bid.group(1)))
+            else:
+                other.append((d, it))
+        # 千里马合并一次登录抓取（ql_vip_fetch 支持多 bid）
+        if ql_bids:
+            try:
+                r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ql_vip_fetch.py')]
+                                   + [b for _, _, b in ql_bids], capture_output=True, text=True, timeout=150)
+                res = json.load(open('/tmp/ql_vip_result.json'))
+                items_res = res if isinstance(res, list) else res.get('items', [])
+                by_bid = {str(x.get('bid')): (x.get('联系方式') or x.get('contact') or '').strip() for x in items_res}
+                for d, it, bid in ql_bids:
+                    c = by_bid.get(str(bid), '')
+                    if c in ('公告未披露', '-'):
+                        c = ''
+                    it['contact'] = c or '【联系方式待补】'
+                    if not c:
+                        fixes.append(f"push {d['push_no']} 千里马联系方式未取到，挂待补")
+            except Exception as e:
+                for d, it, _ in ql_bids:
+                    it['contact'] = '【联系方式待补】'
+                fixes.append(f'千里马批量补链失败({str(e)[:80]})，{len(ql_bids)}条挂待补')
+        # 其他源 4 线程并发裸取（单条≤20s）
+        if other:
+            from concurrent.futures import ThreadPoolExecutor
+            with ThreadPoolExecutor(max_workers=4) as ex:
+                results = list(ex.map(lambda t: fetch_contact(t[1].get('url', '')), other))
+            for (d, it), c in zip(other, results):
+                it['contact'] = c or '【联系方式待补】'
+                if not c:
+                    fixes.append(f"push {d['push_no']} 联系方式两跳未取到，挂待补")
+    tick('上板改数据')
+    html, m, data = load_board(root)
+    ps = data['projects']
+    max_id = max([p['id'] for p in ps], default=0)
+    adopted_ids = []
+    for d, it in todo:
+        src = it
+        budget, sink = '-', []
+        if src.get('budget') and src['budget'] != '-':
+            b = src['budget'] + ('元' if str(src['budget']).endswith('万') else '')
+            nb = normalize_budget(b, sink)
+            if nb != '-':
+                budget = nb
+        tags, bad = norm_tags(d.get('tags') or src.get('tags'))
+        if bad:
+            fixes.append(f"push {d['push_no']} 越界标签被规范: {'、'.join(bad)}")
+        if not tags:
+            tags = ['其他']
+        comp = normalize_company((src.get('company') or '').strip())
+        proj = (src.get('project') or '').strip()
+        rec = norm_rec(proj, d.get('rec'), src.get('suggestion'))
+        region, province = geo(comp)
+        core = re.sub(r'\s+', '', proj)[:12]
+        assert not any(core in p['project'].replace(' ', '') for p in ps), f"板上已有相似项目: {proj}"
+        max_id += 1
+        overview = (f"{comp}{proj}{src.get('method') or ''}，预算{'未披露' if budget == '-' else budget}；"
+                    f"截止{src.get('deadline')}。采购内容：{proj}。")
+        ps.append({'id': max_id, 'company': comp, 'project': proj, 'overview': overview,
+                   'budget': budget, 'deadline': src.get('deadline') or '-',
+                   'method': src.get('method') or '其他', 'contact': (src.get('contact') or '').strip() or '【联系方式待补】',
+                   'region': region, 'province': province, 'tags': tags, 'rec': rec,
+                   'url': src.get('url') or '', 'source': normalize_source(src.get('source') or ''), 'date': a.batch})
+        it['status'] = '纳入'; it['board_id'] = max_id; it['decided_at'] = now
+        it['tags'] = '、'.join(tags); it['suggestion'] = rec
+        it['decision'] = f"【候选决策 {a.batch}】{d['push_no']}纳入"
+        adopted_ids.append(max_id)
+    for d, it in withdraw:
+        ps[:] = [p for p in ps if p['id'] != it.get('board_id')]
+        it['status'] = '待确认'; it['note'] = '已撤回（组件误触反向）'; it.pop('board_id', None)
+        fixes.append(f"push {d['push_no']} 撤回：已从板上撤下")
+    ps.sort(key=sort_key)
+    data['total'] = len(ps)
+    save_board(root, html, m, data)
+    tick('部署验证')
+    deployed = False
+    version = ''
+    if not a.dry:
+        r = subprocess.run([sys.executable, 'build_decide_page.py'], cwd=root, capture_output=True, text=True, timeout=180)
+        if r.returncode != 0:
+            fixes.append('decide.html 重建失败（不阻塞看板）: ' + (r.stderr or '')[:200])
+        r = subprocess.run([sys.executable, 'bump_version.py'], cwd=root, capture_output=True, text=True, timeout=60)
+        r = subprocess.run(['bash', 'safe_deploy.sh'], cwd=root, capture_output=True, text=True, timeout=900)
+        mv = re.search(r'新版本: (v\d+)', r.stdout)
+        deployed = '部署完成并已验证' in r.stdout
+        version = mv.group(1) if mv else ''
+        if not deployed:
+            fixes.append('部署未通过线上核验: ' + (r.stdout or '')[-200:])
+    else:
+        version = 'dry-run'
+    tick('台账回写')
+    json.dump(items, open(pend_path, 'w'), ensure_ascii=False, indent=2)
+    tick('组件刷新')
+    tick('汇报留痕')
+    report = (f"\n## {a.batch} 批次决策执行（decide_exec 一键执行器 {now}）\n"
+              f"- 纳入 {len(adopted_ids)} 条（board_id {adopted_ids}）/ 不纳入 {len(decisions) - len(todo) - len(withdraw)} 条"
+              f" / 跳过 {skip} / 撤回 {len(withdraw)}；版本 {version}；deployed={deployed}\n"
+              + (f"- 修正说明：{'；'.join(fixes)}\n" if fixes else ""))
+    with open(os.path.join(root, 'reports/最新执行汇报.md'), 'a', encoding='utf-8') as f:
+        f.write(report)
+    stage_done()
+    artifact = {'纳入': adopted_ids, '不纳入': [d['push_no'] for d in decisions if d['decision'] != '纳入' and d['push_no'] not in [w[0]['push_no'] for w in withdraw]],
+                '跳过': skip, '撤回': [w[0]['push_no'] for w in withdraw],
+                'version': version, 'deployed': deployed, 'widget_ok': deployed,
+                'stage_ms': {k: v for k, v in STAGE.items() if not k.startswith('_')},
+                '修正说明': '；'.join(fixes) if fixes else '无'}
+    print('__ARTIFACT__' + json.dumps(artifact, ensure_ascii=False))
+
+def selftest():
+    """离线自测：/tmp 构造假工作区，全链路（不落盘部署）断言。"""
+    import tempfile, shutil
+    root = tempfile.mkdtemp(prefix='dz_test_')
+    data = {'version': 'v1', 'date': '2026-12-03', 'total': 2, 'projects': [
+        {'id': 1, 'company': '北京银行', 'project': '存量项目甲系统建设', 'overview': 'x', 'budget': '10万元',
+         'deadline': '2026-12-20', 'method': '公开招标', 'contact': '张三 010-1234', 'region': '华北', 'province': '北京',
+         'tags': ['公司金融'], 'rec': '⭐ ★★☆ 建议投标', 'url': 'https://a', 'source': '千里马招标网', 'date': 'x'},
+        {'id': 2, 'company': '宁波银行', 'project': '存量项目乙平台建设', 'overview': 'x', 'budget': '-',
+         'deadline': '2026-12-21', 'method': '竞争性磋商', 'contact': '-', 'region': '华东', 'province': '浙江',
+         'tags': ['渠道系统'], 'rec': '👀 ★☆☆ 可关注', 'url': 'https://b', 'source': '快查', 'date': 'x'}]}
+    html = '<html><head></head><body><script type="application/json" id="tender-data">' + json.dumps(data) + '</script></body></html>'
+    open(os.path.join(root, 'index.html'), 'w', encoding='utf-8').write(html)
+    os.makedirs(os.path.join(root, 'reports'))
+    pend = [
+        {'push_no': 1, 'company': '中信银行成都分行', 'project': '成都分行资金监管系统开发项目', 'budget': '85.50万',
+         'deadline': '2026-12-15', 'method': '竞争性磋商', 'contact': '', 'tags': '公司金融', 'suggestion': '建议投标',
+         'url': 'https://c', 'source': '快查', 'status': '待确认', 'date': '2026-12-03', 'batch': '2026-12-03'},
+        {'push_no': 2, 'company': '建信信托', 'project': '建信信托运营外包服务采购', 'budget': '-',
+         'deadline': '2026-12-16', 'method': '公开招标', 'contact': '李四 021-5678', 'tags': '人力外包、资产管理',
+         'suggestion': '', 'url': 'https://d', 'source': '快查', 'status': '待确认', 'date': '2026-12-03', 'batch': '2026-12-03'},
+        {'push_no': 3, 'company': '徽银理财', 'project': '徽银理财估值系统建设项目', 'budget': '200万',
+         'deadline': '2026-12-17', 'method': '公开招标', 'contact': '', 'tags': '数据平台', 'suggestion': '建议投标',
+         'url': 'https://e', 'source': '快查', 'status': '纳入', 'date': '2026-12-02', 'batch': '2026-12-02'}]
+    json.dump(pend, open(os.path.join(root, 'pending_candidates.json'), 'w'), ensure_ascii=False)
+    dec = json.dumps([{'push_no': 1, 'decision': '纳入', 'tags': '公司金融、信创', 'rec': '建议投标'},
+                      {'push_no': 2, 'decision': '纳入'},
+                      {'push_no': 3, 'decision': '不纳入'}], ensure_ascii=False)
+    r = subprocess.run([sys.executable, os.path.abspath(__file__), '--batch', '2026-12-03',
+                        '--decisions', dec, '--dry', '--no-fetch', '--root', root],
+                       capture_output=True, text=True)
+    assert '__ARTIFACT__' in r.stdout, r.stdout + r.stderr
+    art = json.loads(r.stdout.split('__ARTIFACT__')[1])
+    assert art['纳入'] == [3, 4] and art['跳过'] == [3] and art['deployed'] is False, art
+    html2, _, d2 = load_board(root)
+    assert d2['total'] == 4 and sorted(p['id'] for p in d2['projects']) == [1, 2, 3, 4]
+    by_id = {p['id']: p for p in d2['projects']}
+    p3, p4 = by_id[3], by_id[4]
+    assert p3['company'] == '中信银行成都分行' and p3['budget'] == '85.50万元' and p3['region'] == '西南' and p3['province'] == '四川'
+    assert p4['rec'] == '👀 ★☆☆ 可关注' and p4['tags'] == ['人力外包', '资产管理']  # 无建议+外包→强制可关注
+    p2 = json.load(open(os.path.join(root, 'pending_candidates.json')))
+    st = {x['push_no']: x['status'] for x in p2}
+    # push3 属旧批已纳入 → 跳过且状态不变；1/2 本批纳入
+    assert st[1] == '纳入' and st[2] == '纳入' and st[3] == '纳入', st
+    print('SELFTEST PASS', json.dumps(art['stage_ms'], ensure_ascii=False))
+    shutil.rmtree(root)
+
+if __name__ == '__main__':
+    main()

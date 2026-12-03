@@ -1,0 +1,295 @@
+{
+ "run_at": "20261203_0549",
+ "sources": [
+  {
+   "name": "快查-数据×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 4
+  },
+  {
+   "name": "快查-大模型×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 3
+  },
+  {
+   "name": "快查-信创×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-智能体×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-财富×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-托管×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-×理财有限责任公司",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 17,
+   "new_count": 13
+  },
+  {
+   "name": "快查-×信托公司",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 19,
+   "new_count": 9
+  }
+ ],
+ "new_items": [
+  {
+   "title": "中信银行武汉分行交易结算科技运维服务集中采购项目招标公告（中信银行股份有限公司武汉分行）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-09",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_1e1975fed3a06ec025f8e677d0b396cc&type=AllBeacon",
+   "contact": "代理 湖北路港工程咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "深圳市对口支援新疆工作前方指挥部资金管理系统项目（中国建设银行股份有限公司新疆维吾尔自治区分行）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-09",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_a7b397f6f0804e65f169477ad1cc894e&type=AllBeacon",
+   "contact": "代理 大华中天项目管理顾问有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "深圳市对口支援新疆工作前方指挥部资金管理系统项目招标公告（中国建设银行股份有限公司新疆维吾尔自治区分行）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-09",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_e1094c6288f4404f9f6c07f6116ff161&type=AllBeacon",
+   "contact": "代理 大华中天项目管理顾问有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "青岛银行青医银医综合收费管理系统项目公开谈判采购公告（青岛银行股份有限公司）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-09",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_16d977a3e07c6a4a8560575ecc93e0f1&type=AllBeacon",
+   "contact": "代理 青岛一诺项目咨询管理有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "北京银行2026年数字人民币运营机构筹建项目-京智柜面业务系统(第二次)竞争性磋商公告（北京银行股份有限公司）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_ed00cf0aef64947d48e98624c5094a50&type=AllBeacon",
+   "contact": "代理 中国通信建设集团有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "北京银行2026年数字人民币运营机构筹建项目-监管统计数据系统项目(二次)竞争性磋商公告（北京银行股份有限公司）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_1f658b30c9574c768eb500bec3b3e136&type=AllBeacon",
+   "contact": "代理 建银工程咨询有限责任公司",
+   "source": "快查"
+  },
+  {
+   "title": "北京银行2026年供应链线上预付融资供应链系统开发项目竞争性磋商公告（北京银行股份有限公司）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_5e17b8a849e049b3b8e66fd85b5f119f&type=AllBeacon",
+   "contact": "代理 建银工程咨询有限责任公司",
+   "source": "快查"
+  },
+  {
+   "title": "会议及接待服务外包项目招标公告（信银理财有限责任公司）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-12",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_1b234c42bf6bc74d2147244bbb7eb4ef&type=AllBeacon",
+   "contact": "代理 上海百通项管科技有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "光大理财有限责任公司阳光统一登录和访问管理系统升级改造项目(二次招标)招标公告",
+   "date": "2026-12-02",
+   "deadline": "2026-12-09",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_9da6d6b1428e306eedc4fbdb1c02880a&type=AllBeacon",
+   "contact": "代理 青岛鸿翔招标有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "恒丰理财有限责任公司2026年办公终端采购项目竞争性磋商公告",
+   "date": "2026-12-02",
+   "deadline": "2026-12-10",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_a772fdd5355b586082a0f52575723541&type=AllBeacon",
+   "contact": "代理 盛和招标代理有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "国际评级机构研究服务平台账号项目供应商公开征集（建信理财有限责任公司）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_bb2abbe86fb744c18282f9968f378119&type=AllBeacon",
+   "contact": "",
+   "source": "快查"
+  },
+  {
+   "title": "徽银理财有限责任公司理财业务和理财产品审计项目(二次)招标公告",
+   "date": "2026-12-02",
+   "deadline": "2026-12-09",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_ahcgxh_b77ecd71-ee27-11f1-b7f6-00163e1f3e9b&type=AllBeacon",
+   "contact": "代理 安徽中技工程咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "交银理财2027年至2029年货币经纪服务的采购项目公开征集供应商公告（交银理财有限责任公司）",
+   "date": "2026-12-01",
+   "deadline": "2026-12-08",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_cbfb6c1941944a418a6a2a7c4d91eca3&type=AllBeacon",
+   "contact": "代理 中信国际招标有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "宁银理财2027年安全数据管理维保项目(重发)招标公告（宁银理财有限责任公司）",
+   "date": "2026-12-01",
+   "deadline": "2026-12-08",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_4cc5ed1f4b514e0cb9f6f15d2e455478&type=AllBeacon",
+   "contact": "代理 宁波国际投资咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "北银理财风险底座国产化升级建设项目(二次)-竞争性磋商公告（北银理财有限责任公司）",
+   "date": "2026-12-01",
+   "deadline": "2026-12-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_b039537b4f6a914de232ac363c83a26e&type=AllBeacon",
+   "contact": "代理 中金招标有限责任公司",
+   "source": "快查"
+  },
+  {
+   "title": "北银理财风险底座国产化升级建设项目(二次)竞争性磋商公告（北银理财有限责任公司）",
+   "date": "2026-12-01",
+   "deadline": "2026-12-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_0891e9b9823b454c9feeb5824f0c528e&type=AllBeacon",
+   "contact": "代理 中金招标有限责任公司",
+   "source": "快查"
+  },
+  {
+   "title": "通用研发资源池项目--测试服务招标公告（信银理财有限责任公司）",
+   "date": "2026-12-01",
+   "deadline": "2026-12-11",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_a2b8cfab1636a7b43d0e10bada507a8a&type=AllBeacon",
+   "contact": "代理 上海中世建设咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "通用研发资源池项目--开发服务招标公告（信银理财有限责任公司）",
+   "date": "2026-12-01",
+   "deadline": "2026-12-11",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_7e5e578ed8d2433aba03c28b212e2362&type=AllBeacon",
+   "contact": "代理 上海中世建设咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "广银理财\"广银理财工会2026年消费券采购项目\"的采购公告（广银理财有限责任公司工会委员会）",
+   "date": "2026-12-01",
+   "deadline": "2026-12-04",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=guuangfayinghang_3w5YwvbdtaeHwpj6q66xQq6v&type=AllBeacon",
+   "contact": "",
+   "source": "快查"
+  },
+  {
+   "title": "浦银理财有限责任公司客户资产管理信创改造及系统升级优化建设项目调研供应商征集公告",
+   "date": "2026-11-30",
+   "deadline": "2026-12-04",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_e10d620d28614f1f8455a480acef7b1d&type=AllBeacon",
+   "contact": "",
+   "source": "快查"
+  },
+  {
+   "title": "光大兴陇信托有限责任公司信息披露系统建设项目(三期)项目招标公告",
+   "date": "2026-12-02",
+   "deadline": "2026-12-09",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_d03415b69b565711a84242dc3771942f&type=AllBeacon",
+   "contact": "代理 中宝招标(北京)有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "大数据集群信创部署及巡检技术服务(二次)询比采购公告（国投泰康信托有限公司）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-05",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_gtdzcg_300acd75c7007bb67d611255a9ffdddc&type=AllBeacon",
+   "contact": "",
+   "source": "快查"
+  },
+  {
+   "title": "(谈判采购)[2027-2028年度财富管理中心龙鱼草缸养护服务采购项目/1601-PS202612011384]采购公告（中国对外经济贸易信托有限公司）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-08",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_scmsinochem_2127941023884177410&type=AllBeacon",
+   "contact": "",
+   "source": "快查"
+  },
+  {
+   "title": "(谈判采购)[2026年数据实时同步链路采购项目/0747-2660SCCAA361]采购公告（中国对外经济贸易信托有限公司）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-10",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_scmsinochem_2127962648243400706&type=AllBeacon",
+   "contact": "代理 中化商务有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "(谈判采购)[2026年信创分布式缓存软件采购/0747-2660SCCAA335]采购公告（中国对外经济贸易信托有限公司）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-10",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_scmsinochem_2127961360700989442&type=AllBeacon",
+   "contact": "代理 中化商务有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "运营监控智能体建设项目竞争性磋商公告（西藏信托有限公司）",
+   "date": "2026-12-01",
+   "deadline": "2026-12-08",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_1d05a13d9cc95651ac41090e03ab4121&type=AllBeacon",
+   "contact": "代理 国信招标集团股份有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "苏州信托有限公司关于系统运维工程师驻场外包人员技术服务的采购公告",
+   "date": "2026-12-01",
+   "deadline": "2026-12-08",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_436ca76eb7f7f160ebef339b27558f0c&type=AllBeacon",
+   "contact": "代理 江苏苏维工程管理有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "中国金谷国际信托有限责任公司数据安全管控运营平台项目招标公告",
+   "date": "2026-12-01",
+   "deadline": "2026-12-11",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=aics_ccgp_jszbc_9k8o_5be0eb42a59ea75d928fa16c39969344&type=AllBeacon",
+   "contact": "代理 江苏省招标中心有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "中国金谷国际信托有限责任公司研发协同管理平台项目招标公告",
+   "date": "2026-11-30",
+   "deadline": "2026-12-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_a4a91e42c0218e3231c5fc4e71cef2bf&type=AllBeacon",
+   "contact": "代理 中信国际招标有限公司",
+   "source": "快查"
+  }
+ ]
+}

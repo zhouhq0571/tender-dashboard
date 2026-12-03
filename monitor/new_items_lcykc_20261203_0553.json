@@ -1,0 +1,45 @@
+{
+ "run_at": "20261203_0553",
+ "sources": [
+  {
+   "name": "乐采云兜底-A-浙江冠名机构",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 150,
+   "new_count": 1
+  },
+  {
+   "name": "乐采云兜底-B-轮转城商行:杭州银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 26,
+   "new_count": 2
+  }
+ ],
+ "new_items": [
+  {
+   "title": "交通银行嘉兴分行嘉兴南洋职业技术学院智慧财务综合管理平台项目项目公告（交通银行股份有限公司浙江省分行）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-09",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-A-浙江冠名机构"
+  },
+  {
+   "title": "华夏银行杭州分行品牌营销活动项目竞争性磋商公告（华夏银行股份有限公司杭州分行）",
+   "date": "2026-12-01",
+   "deadline": "2026-12-09",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-B-轮转城商行:杭州银行"
+  },
+  {
+   "title": "杭州银行合肥分行驾驶员及资料员劳务外包服务项目招标公告（杭州银行股份有限公司合肥分行）",
+   "date": "2026-11-25",
+   "deadline": "2026-12-04",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-B-轮转城商行:杭州银行"
+  }
+ ]
+}

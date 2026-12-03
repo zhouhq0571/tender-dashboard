@@ -1,0 +1,40 @@
+{
+ "run_at": "2026-12-03 05:53:43",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 5,
+   "new_count": 3
+  }
+ ],
+ "new_items": [
+  {
+   "title": "徽商银行关于基于量子技术的反洗钱算法采购项目评标结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/02204422.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "江西农商联合银行2026年人力外包服务采购项目（通用渠道类软件研发服务）中标结果公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/02165400.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "央行公示天津第5批金融科技创新应用，天津农商银行应用API等技术",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/02161814.html",
+   "source": "移动支付网"
+  }
+ ]
+}

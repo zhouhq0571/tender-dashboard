@@ -1,12 +1,12 @@
 {
- "version": "v487",
+ "version": "v488",
  "date": "2026年12月03日",
  "timePeriod": "上午",
  "total": 72,
  "added": [],
  "removed_count": 13,
  "removed_note": "删除13条（12-01截止逾期2天：id 24/25/26/27/28/29/30/43/44/70/75/78/79）；12条今日（12-03）截止标记「☆☆☆ 已截止」保留（id 3/11/12/34/35/37/41/47/55/61/65/77）",
- "candidates": 7,
+ "candidates": 0,
  "pending_fill_count": 0,
  "filled_recent": [],
  "channel_stats": {

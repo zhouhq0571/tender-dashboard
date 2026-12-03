@@ -59,10 +59,14 @@ def main():
     assert re.search(pat, html), "锚点②c 过期删除未命中"
     html = re.sub(pat, rf'\g<1>-{n_removed}\g<2>', html)
 
-    # ③ badge（2026-11-25 起 cron 重构版 Widget 可能无此行，命中才改，不命中跳过）
-    pat = r'<span class="badge warn">需确认 \d+ 项</span>'
-    if re.search(pat, html):
-        html = re.sub(pat, f'<span class="badge warn">需确认 {n_pending} 项</span>', html)
+    # ③ badge（2026-12-03 修复：两种形态都要替换——旧逻辑只改"需确认"形态，"今日无"徽标永久滞留，
+    # 12-03 实证候选 17 条而徽标显示"今日无待确认候选"双矛盾上屏）
+    n = n_pending
+    badge = (f'<span class="badge warn">需确认 {n} 项</span>' if n
+             else '<span class="badge ok">今日无待确认候选</span>')
+    pat = r'<span class="badge (?:warn|ok)">(?:需确认 \d+ 项|今日无待确认候选)</span>'
+    assert re.search(pat, html), "锚点③ badge 未命中"
+    html = re.sub(pat, badge, html)
 
     # ④ cand-data（与 decide.html 同源 JSON）
     pat = r'(<script type="application/json" id="cand-data">).*?(</script>)'

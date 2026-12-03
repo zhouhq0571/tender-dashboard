@@ -4495,11 +4495,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-652230713.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 1
+    "push_no": 18,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】18不纳入"
   },
   {
     "company": "宁波银行",
@@ -4508,15 +4510,18 @@
     "deadline": "2026-12-11",
     "method": "招标公告",
     "contact": "电话 18158210899",
-    "tags": "信创、金市/资金/同业",
-    "suggestion": "建议投标",
+    "tags": "金市/资金/同业、信创",
+    "suggestion": "👀 ★☆☆ 可关注",
     "url": "https://www.qianlima.com/bid-652786746.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 2
+    "push_no": 19,
+    "board_id": 84,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】19纳入"
   },
   {
     "company": "江苏昆山农村商业银行",
@@ -4529,11 +4534,13 @@
     "suggestion": "可关注",
     "url": "https://www.qianlima.com/bid-652181385.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 3
+    "push_no": 20,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】20不纳入"
   },
   {
     "company": "辽宁农村商业银行",
@@ -4546,11 +4553,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-652950149.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 4
+    "push_no": 21,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】21不纳入"
   },
   {
     "company": "甘肃银行",
@@ -4563,11 +4572,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-653102907.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 5
+    "push_no": 22,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】22不纳入"
   },
   {
     "company": "莱商银行",
@@ -4580,11 +4591,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-652557267.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 6
+    "push_no": 23,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】23不纳入"
   },
   {
     "company": "保定银行",
@@ -4597,11 +4610,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-652524723.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 7
+    "push_no": 24,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】24不纳入"
   },
   {
     "company": "河北银行",
@@ -4614,11 +4629,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-652474486.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 8
+    "push_no": 25,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】25不纳入"
   },
   {
     "company": "齐鲁银行",
@@ -4628,14 +4645,17 @@
     "method": "征集公告",
     "contact": "联系人 张老师；电话 18560768550；邮箱 qlbgys@qlbchina.com",
     "tags": "金市/资金/同业",
-    "suggestion": "建议投标",
+    "suggestion": "⭐ ★★☆ 建议投标",
     "url": "https://www.qianlima.com/bid-652500762.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 9
+    "push_no": 26,
+    "board_id": 85,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】26纳入"
   },
   {
     "company": "嘉兴银行",
@@ -4645,14 +4665,17 @@
     "method": "单一来源公示",
     "contact": "联系人 钱先生；电话 0573-82080161；邮箱 469474460@qq.com；代理 嘉兴市千秋工程咨询有限公司",
     "tags": "财富管理",
-    "suggestion": "建议投标",
+    "suggestion": "⭐ ★★☆ 建议投标",
     "url": "https://www.qianlima.com/bid-653425622.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 10
+    "push_no": 27,
+    "board_id": 86,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】27纳入"
   },
   {
     "company": "招商银行苏州分行",
@@ -4665,11 +4688,13 @@
     "suggestion": "可关注",
     "url": "https://www.qianlima.com/bid-652895097.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 11
+    "push_no": 28,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】28不纳入"
   },
   {
     "company": "北京农商银行",
@@ -4682,11 +4707,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-653151134.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 12
+    "push_no": 29,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】29不纳入"
   },
   {
     "company": "北京农商银行",
@@ -4695,15 +4722,18 @@
     "deadline": "2026-12-04",
     "method": "征集公告",
     "contact": "联系人 吕老师；邮箱 xinxjsh_shangwu@bjrcb.com",
-    "tags": "其他",
-    "suggestion": "建议投标",
+    "tags": "财富管理",
+    "suggestion": "👀 ★☆☆ 可关注",
     "url": "https://www.qianlima.com/bid-652279240.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 13
+    "push_no": 30,
+    "board_id": 87,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】30纳入"
   },
   {
     "company": "中国农业发展银行",
@@ -4712,15 +4742,18 @@
     "deadline": "2026-12-09",
     "method": "单一来源公示",
     "contact": "联系人 梁爽；电话 010-62686526；邮箱 liangshuang@sstc20.com；代理 中宝招标（北京）有限公司",
-    "tags": "信创",
-    "suggestion": "建议投标",
+    "tags": "信创、公司金融",
+    "suggestion": "👀 ★☆☆ 可关注",
     "url": "https://www.qianlima.com/bid-653252347.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 14
+    "push_no": 31,
+    "board_id": 88,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】31纳入"
   },
   {
     "company": "上海浦东发展银行股份有限公司福州分行",
@@ -4729,15 +4762,18 @@
     "deadline": "2026-12-03",
     "method": "征集公告",
     "contact": "联系人 张先生；电话 13055730636；邮箱 zhangt76@spdb.com.cn",
-    "tags": "其他",
-    "suggestion": "建议投标",
+    "tags": "公司金融",
+    "suggestion": "👀 ★☆☆ 可关注",
     "url": "https://www.qianlima.com/bid-652549643.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 15
+    "push_no": 32,
+    "board_id": 89,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】32纳入"
   },
   {
     "company": "浦银理财",
@@ -4747,14 +4783,17 @@
     "method": "征集公告",
     "contact": "联系人 温冰清；电话 021-60681776；邮箱 wenbq@spdb-wm.com",
     "tags": "信创、资产管理",
-    "suggestion": "建议投标",
+    "suggestion": "⭐ ★★☆ 建议投标",
     "url": "https://www.qianlima.com/bid-652229992.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 16
+    "push_no": 33,
+    "board_id": 90,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】33纳入"
   },
   {
     "company": "邢台银行",
@@ -4764,13 +4803,16 @@
     "method": "招标公告",
     "contact": "联系人 曹利明；电话 400-188-0195；代理 中宇信达项目管理有限公司",
     "tags": "财富管理",
-    "suggestion": "建议投标",
+    "suggestion": "🔥 ★★★ 强烈建议投标",
     "url": "https://www.qianlima.com/bid-652860127.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-03",
     "date": "2026-12-03",
     "pkgs": 1,
-    "push_no": 17
+    "push_no": 34,
+    "board_id": 91,
+    "decided_at": "2026-12-03 15:47",
+    "decision": "【候选决策 2026-12-03】34纳入"
   }
 ]

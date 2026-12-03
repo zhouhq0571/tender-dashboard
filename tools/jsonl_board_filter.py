@@ -175,7 +175,9 @@ for g in merged:
     rec = propose_rec(name, sum(bws) if bws else None, tags)
     cands.append({
         'company': org, 'project': name,
-        'budget': budget, 'deadline': dl, 'method': base.get('notice_type') or '-',
+        'budget': budget, 'deadline': dl, 'method': {'招标公告': '公开招标', '征集公告': '供应商征集', '竞争性谈判公告': '竞争性谈判',
+                    '磋商公告': '竞争性磋商', '询价公告': '询价采购', '比选公告': '比选采购',
+                    '单一来源公告': '单一来源采购'}.get(base.get('notice_type'), '其他'),
         'contact': '-' if base.get('contact') in (None, '', '公告未披露') else base['contact'],
         'tags': '、'.join(tags), 'suggestion': rec,
         'url': base.get('source_url') or '', 'source': '千里马招标网',
@@ -183,7 +185,16 @@ for g in merged:
         'pkgs': len(g),
     })
 
-for i, c in enumerate(cands, 1):
+# push_no 日内全局递增（2026-12-03 固化：同日内多批共享编号空间，防草稿/决策跨批串号）。
+# 口径：date==本日；或 date 空但 decided_at/台账入库时间属于本日（cron 批 date 字段为 None 的兼容）
+_day_max = 0
+for _e in pending:
+    _d = str(_e.get('date') or '')
+    _da = str(_e.get('decided_at') or '')[:10]
+    if _d == _a.date or (_d in ('', 'None') and _da == _a.date):
+        if isinstance(_e.get('push_no'), int):
+            _day_max = max(_day_max, _e['push_no'])
+for i, c in enumerate(cands, _day_max + 1):
     c['push_no'] = i
 pending.extend(cands)
 json.dump(pending, open('pending_candidates.json', 'w'), ensure_ascii=False, indent=2)

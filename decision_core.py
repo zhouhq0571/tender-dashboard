@@ -50,7 +50,9 @@ def load_items():
                 "push_no": e.get("push_no"), "company": e.get("company", ""),
                 "project": e.get("project", ""), "budget": e.get("budget", "-"),
                 "deadline": e.get("deadline", ""), "tags": e.get("tags", ""),
-                "rec": e.get("rec", "可关注"),
+                # 2026-12-03 修复：台账候选的建议档在 suggestion 字段（rec 字段不存在），
+                # 原 e.get("rec","可关注") 导致组件预填建议永远"可关注"（12-03 实证全批错配）
+                "rec": e.get("suggestion") or e.get("rec") or "可关注",
             })
     return items
 
@@ -194,8 +196,24 @@ window.DecisionCore = {
       render: render, collect: collect, get: get,
       snapshot: function(){ return JSON.parse(JSON.stringify(decisions)); },
       restore: function(saved){
-        decisions = (saved && typeof saved==='object') ? saved : defaults();
-        // 旧版手填草稿归一化：非法/超3个标签在 restore 时即收敛为槽位可选的合法值
+        /* 2026-12-03 修复：草稿只能"按当前候选合并"，禁止整体替换——
+           旧实现把上一批（同日同 batch 键）的草稿整包灌进来，同 push_no 行被旧标签/旧决策覆盖，
+           周老师当批点选被冲掉（12-03 实证）。合并规则：以 defaults() 为底，仅覆盖当前 items 里
+           存在的 push_no；rec 非法回默认。 */
+        var base = defaults();
+        decisions = base;
+        if (saved && typeof saved==='object'){
+          var validN = {};
+          DATA.items.forEach(function(it){ validN[it.push_no]=true; });
+          Object.keys(saved).forEach(function(k){
+            if (!validN[k]) return;
+            var s = saved[k] || {};
+            var d = base[k];
+            if (s.decision==='纳入' || s.decision==='不纳入') d.decision = s.decision;
+            d.tags = splitTags(s.tags).slice(0,3).join(',') || d.tags;
+            if (__REC_OPTIONS__.indexOf(s.rec) >= 0) d.rec = s.rec;
+          });
+        }
         Object.keys(decisions).forEach(function(k){ decisions[k].tags = splitTags(decisions[k].tags).slice(0,3).join(','); });
         render(); persistFn(decisions);
       },

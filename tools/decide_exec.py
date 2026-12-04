@@ -242,25 +242,52 @@ def main():
     ps.sort(key=sort_key)
     data['total'] = len(ps)
     save_board(root, html, m, data)
+    # 2026-12-04 "组件又显示陈旧待确认"事故固化：台账回写必须先于 build_decide_page——
+    # 决策页/晨报 Widget 脸的候选表与徽标都读 pending_candidates.json，旧顺序（部署后才回写）
+    # 必然把已决策的 14 条重新烘焙上脸（12-03、12-04 两次同因事故）。
+    tick('台账回写')
+    json.dump(items, open(pend_path, 'w'), ensure_ascii=False, indent=2)
     tick('部署验证')
     deployed = False
+    widget_ok = False
     version = ''
     if not a.dry:
+        r = subprocess.run([sys.executable, 'bump_version.py'], cwd=root, capture_output=True, text=True, timeout=60)
+        if r.returncode != 0:
+            fixes.append('bump_version 失败: ' + (r.stderr or '')[:200])
+        # bump 先于烘焙：脸/决策页上的"看板 vXXX"必须是部署后的新版本（旧顺序脸永远滞后一版）
         r = subprocess.run([sys.executable, 'build_decide_page.py'], cwd=root, capture_output=True, text=True, timeout=180)
         if r.returncode != 0:
-            fixes.append('decide.html 重建失败（不阻塞看板）: ' + (r.stderr or '')[:200])
-        r = subprocess.run([sys.executable, 'bump_version.py'], cwd=root, capture_output=True, text=True, timeout=60)
+            fixes.append('decide.html/组件重建失败（禁止带病部署）: ' + (r.stderr or r.stdout or '')[-300:])
+            print('__ARTIFACT__' + json.dumps({'错误': 'build_decide_page 失败', '修正说明': fixes}, ensure_ascii=False))
+            sys.exit(3)
         r = subprocess.run(['bash', 'safe_deploy.sh'], cwd=root, capture_output=True, text=True, timeout=900)
         mv = re.search(r'新版本: (v\d+)', r.stdout)
         deployed = '部署完成并已验证' in r.stdout
         version = mv.group(1) if mv else ''
         if not deployed:
             fixes.append('部署未通过线上核验: ' + (r.stdout or '')[-200:])
+        # 部署后复读组件脸（幂等重烘焙一次再断言）：版本与待确认数必须与事实一致，不一致即失败上报
+        chk = subprocess.run([sys.executable, 'tools/refresh_morning_widget.py'], cwd=root, capture_output=True, text=True, timeout=120)
+        face = ''
+        fw = '/Users/zhouhq/Library/Application Support/kimi-desktop/daimon-share/daimon/agents/main/blueprint/widgets/widget_8fb97907-f189-4d86-9e4f-f177f5079ec8/workspace/index.html'
+        if os.path.exists(fw):
+            face = open(fw, encoding='utf-8').read()
+        n_pend_now = len([x for x in items if x.get('status') == '待确认'])
+        face_v = re.search(r'看板 (v\d+)', face)
+        face_bad = ''
+        if chk.returncode != 0:
+            face_bad = '组件重烘焙失败: ' + (chk.stderr or chk.stdout)[-200:]
+        elif not (face_v and face_v.group(1) == version):
+            face_bad = f'组件脸版本 {face_v.group(1) if face_v else "?"} ≠ 部署版 {version}'
+        elif f'需确认 {n_pend_now} 项' not in face and '今日无待确认候选' not in face:
+            face_bad = f'组件脸徽标与待确认数 {n_pend_now} 不符'
+        if face_bad:
+            fixes.append(face_bad)
+        widget_ok = not face_bad
     else:
         version = 'dry-run'
-    tick('台账回写')
-    json.dump(items, open(pend_path, 'w'), ensure_ascii=False, indent=2)
-    tick('组件刷新')
+        widget_ok = True
     tick('汇报留痕')
     report = (f"\n## {a.batch} 批次决策执行（decide_exec 一键执行器 {now}）\n"
               f"- 纳入 {len(adopted_ids)} 条（board_id {adopted_ids}）/ 不纳入 {len(decisions) - len(todo) - len(withdraw)} 条"
@@ -271,7 +298,7 @@ def main():
     stage_done()
     artifact = {'纳入': adopted_ids, '不纳入': [d['push_no'] for d in decisions if d['decision'] != '纳入' and d['push_no'] not in [w[0]['push_no'] for w in withdraw]],
                 '跳过': skip, '撤回': [w[0]['push_no'] for w in withdraw],
-                'version': version, 'deployed': deployed, 'widget_ok': deployed,
+                'version': version, 'deployed': deployed, 'widget_ok': widget_ok,
                 'stage_ms': {k: v for k, v in STAGE.items() if not k.startswith('_')},
                 '修正说明': '；'.join(fixes) if fixes else '无'}
     print('__ARTIFACT__' + json.dumps(artifact, ensure_ascii=False))

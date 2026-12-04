@@ -68,7 +68,12 @@ APP_CSS = r'''
   .kpi.warn b { color:#d5883f; }
   @media (max-width:640px){ .kpi-strip{grid-template-columns:repeat(2,1fr)} }
   .tip { font-size:12px; color:#999; margin:0 2px 12px; line-height:1.7; }
-  .tbl-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+  /* 2026-12-04 "垂直滚动左冻结列不同步"根治：overflow-x:auto 会使 overflow-y 计算值为 auto，
+     .tbl-wrap 成为游离滚动容器，Chrome 把 sticky 单元格丢进异步合成层，文档滚动时冻结列
+     逐帧滞后（周老师桌面端实证截屏）。改为"容器内滚动"标准模式：wrap 限高+overflow:auto，
+     竖向滚动发生在 wrap 内，sticky 相对 wrap 解析，合成层与内容同层移动，杜绝滞后。 */
+  .tbl-wrap { overflow:auto; -webkit-overflow-scrolling:touch; max-height:calc(100dvh - 215px); min-height:240px; }
+  @media (max-width:640px){ .tbl-wrap { max-height:calc(100dvh - 250px); } }
   /* 2026-11-27 手机端三修：表格设最小总宽防挤压；前两列冻结（横滑不丢项目）；表头吸顶 */
   table.dl { width:100%; min-width:880px; border-collapse:separate; border-spacing:0; font-size:13px; background:#fff; }
   table.dl th, table.dl td { text-align:left; padding:8px 10px; border-bottom:1px solid #eceff3; vertical-align:top; }
@@ -94,7 +99,9 @@ APP_CSS = r'''
   .chip.pos[aria-pressed="true"] { background:#2f6fed; color:#fff; border-color:#2f6fed; }
   .chip.neg[aria-pressed="true"] { background:#d5483f; color:#fff; border-color:#d5483f; }
   .empty { text-align:center; color:#888; padding:40px 0; font-size:14px; }
-  .foot { position:sticky; bottom:0; background:#f6f7f9; padding:10px 0 16px; }
+  /* 2026-12-04 配合容器内滚动：foot 不再 sticky（原来 sticky bottom 在 wrap 成滚动容器后
+     参照系错乱，按钮曾悬浮在表格中部遮挡行）；改为静态置于 wrap 之下，随页面常显 */
+  .foot { background:#f6f7f9; padding:10px 0 16px; }
   .gen { width:100%; padding:14px 0; font-size:16px; font-weight:600; border:none; border-radius:10px; background:#2f6fed; color:#fff; cursor:pointer; }
   .gen:disabled { opacity:.5; }
   .copybtn { width:100%; margin-top:8px; padding:10px 0; font-size:14px; font-weight:600; border:1px solid #2f6fed; border-radius:10px; background:#fff; color:#2f6fed; cursor:pointer; }

@@ -57,7 +57,12 @@
   .kpi.warn b { color:#d5883f; }
   @media (max-width:640px){ .kpi-strip{grid-template-columns:repeat(2,1fr)} }
   .tip { font-size:12px; color:#999; margin:0 2px 12px; line-height:1.7; }
-  .tbl-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+  /* 2026-12-04 "垂直滚动左冻结列不同步"根治：overflow-x:auto 会使 overflow-y 计算值为 auto，
+     .tbl-wrap 成为游离滚动容器，Chrome 把 sticky 单元格丢进异步合成层，文档滚动时冻结列
+     逐帧滞后（周老师桌面端实证截屏）。改为"容器内滚动"标准模式：wrap 限高+overflow:auto，
+     竖向滚动发生在 wrap 内，sticky 相对 wrap 解析，合成层与内容同层移动，杜绝滞后。 */
+  .tbl-wrap { overflow:auto; -webkit-overflow-scrolling:touch; max-height:calc(100dvh - 215px); min-height:240px; }
+  @media (max-width:640px){ .tbl-wrap { max-height:calc(100dvh - 250px); } }
   /* 2026-11-27 手机端三修：表格设最小总宽防挤压；前两列冻结（横滑不丢项目）；表头吸顶 */
   table.dl { width:100%; min-width:880px; border-collapse:separate; border-spacing:0; font-size:13px; background:#fff; }
   table.dl th, table.dl td { text-align:left; padding:8px 10px; border-bottom:1px solid #eceff3; vertical-align:top; }
@@ -83,7 +88,9 @@
   .chip.pos[aria-pressed="true"] { background:#2f6fed; color:#fff; border-color:#2f6fed; }
   .chip.neg[aria-pressed="true"] { background:#d5483f; color:#fff; border-color:#d5483f; }
   .empty { text-align:center; color:#888; padding:40px 0; font-size:14px; }
-  .foot { position:sticky; bottom:0; background:#f6f7f9; padding:10px 0 16px; }
+  /* 2026-12-04 配合容器内滚动：foot 不再 sticky（原来 sticky bottom 在 wrap 成滚动容器后
+     参照系错乱，按钮曾悬浮在表格中部遮挡行）；改为静态置于 wrap 之下，随页面常显 */
+  .foot { background:#f6f7f9; padding:10px 0 16px; }
   .gen { width:100%; padding:14px 0; font-size:16px; font-weight:600; border:none; border-radius:10px; background:#2f6fed; color:#fff; cursor:pointer; }
   .gen:disabled { opacity:.5; }
   .copybtn { width:100%; margin-top:8px; padding:10px 0; font-size:14px; font-weight:600; border:1px solid #2f6fed; border-radius:10px; background:#fff; color:#2f6fed; cursor:pointer; }
@@ -99,7 +106,7 @@
 根因：GitHub Pages/Fastly max-age=600 + 手机浏览器标签页复用渲染快照，隔夜打开不发起网络请求。
 对策：页面内嵌构建令牌，打开即 no-store 拉一次当前页面比对令牌，不一致则整页换新（URL 加 ts 防回流）。
 file:// 本地测试与带 ts 参数的页面跳过；失败静默（不影响使用）。 */
-window.__DECIDE_BUILD__ = "v496@2026-12-04T18:57:23";
+window.__DECIDE_BUILD__ = "v497@2026-12-04T19:05:41";
 (function(){
   try{
     if(location.protocol !== 'http:' && location.protocol !== 'https:') return;
@@ -140,7 +147,7 @@ window.__DECIDE_BUILD__ = "v496@2026-12-04T18:57:23";
 </div>
 
 </div>
-<script type="application/json" id="blob">{"v": 2, "iter": 310000, "salt": "7920052535a8282ab806274a09747310", "iv": "4937387a52c057e4b1d7b420", "ct": "46ff9813bfaababb06ef12d4d7765a77f771f7c7a893b0d0b42b62fe9c80236c419e07240831c34bbfae25d98e402688f9daaf3ad557e58d5a6603efeb9cf709be4c907d81fff6cb0150ea8b8c7dc5b8166a69f319d84e7bcbfd65cda1038e1865f7e4daf9321f796867984c5ed110d247e6b0952a67f9a9be4db5a032d294b12347f4381881e0cce8face7ea08a33c0ec59bb6b83d20c5167bf26be05a84c3e8574761846fa4118badc75b8e867f2a66057dbca670ea9ecd742d396572eb16e6196634c4b9f3e4a80cbcb62f9c3edf7bd2201d0b7d9aeebecad55ecd7f3b9c8be1e7965df885aba00323754f9a2d6fb8e457a82cf2dd1efdc9aca517355c34317cde43e1c46ff741cd4e288200d25548d5f47432b243a50ddf1b6f6e0febf9f495aaeef89a4d588a34a88415515d22a2d44622eb22c02efc47c427270bab5ded99f257c06ea5e6deb8bd9e99e6c509e0d6f432509815833a0d52902f009f8524a9de4ced824a371153941180c73e20e0728dec7833d1a845d21f3ba6cea57f73d0965d3b5abb5c25fa6a10d20e6a77340bb073ba9ea52a5f5ac7e2676032aa663ecc2315d6cc6d15a61f22dcdb34981a572b34ec94303068d1e8687f1048dcd284205a12b3cd30bfbeb2d7cba4008ce320a52cfdcc24b4f096295201fbf8edc0fb991b5a7ad3fe1b074ab80b598a52eec16e28d0dc321d92fcb6a16efe20cf830d75f81cd1c28de41d17dd320246c6b580514875d65e2260e87960631a33c2677b06b43e76e2dbc02f431266f4db4950aa846b605415688a48aa8d216553fb6dae20b9245a7a027e925d1fef8143952e7529583660f90a74bcae90f634eb34ff771ff509f30f75aa85a8e86b073e2f294444ee4a53f9ca8078ac9ae740aec6e7f947e5c58a8a6e661a701389af08eb60d60c4c7aaa84c9164138dddcc837b842623399c79b447b1d1e0e8e35e4f72a906615e22695c77d6e4d3a668765622c17da5d4b3877c"}</script>
+<script type="application/json" id="blob">{"v": 2, "iter": 310000, "salt": "7920052535a8282ab806274a09747310", "iv": "89f7683428c7f7bed1aa59eb", "ct": "32c20da4f72a486cb7172efbbc12d0a3e2574bb03d69a5f1639556d0e647c18db2dfb5c780e373675bae0eacf5bb9b8ab45bffd9a93f29127d32902196efd66e8d7dd939165751264c9c11c3cb88750a0d036125ab8a3d2eb1d2b740dccf8accf81f85698e1989e72f9dabe96407dd9826763dfe97d462f3c914d2a4d2418923019996593263d931ad846bd5fb16e1b1c73d9b8f4ae81ff20ca452c9cfb0fb339c048ed936517eb166003ece8d35ac522c92fffddcf3fdad64f65344e6eb2c6f794b4f264f64a1848e3a98f542269ff072bc8ee35bebd215be401d0471429e17714962170c6e2cb69eb719d3464905146732ede23e342972eb6aad94e3a3a8380d7146edbde6f743b4cee9c75866f0efe74ee82330c65f497a88c7a5f6185d463e347c5894b6cff1be6db3bdba952c414d10dd646e6ee0b8952d45b3c6f6aaeabe0862bf3c16b67280f7ee192b8a0ba562a8eae83419273288bb9aa1fa721903af02243c27b895639fdbf5c5f600ce1927df85a582051a5e0fb3b38ff5f55796274899e9c20da2ca37cac2fe6110eb5cbb6409fe85f90a6224029ea0a58cae23ce35b680e15910031b28f36c4c20721816b779fa9fe31653122a7246c5b738a3ea609c61c04e8576668da6bbe2d753c1e79e4a4fb3f650b3ae1be1e911864e51422578e000a155c74888e77c66778872ddafd912883a68ad41f5dc2f6c28cf08e330a45d6c7840e57f990463add02d82f8e7162badfb6a7811551033b1fc08d364740cffa5fe98563f18fda037b601eabb3b807ad32bdbc6c30343225a40e41ad9a976ed4838b3f6cff172ce9814ec47926847d0f77aba735acad4dad532a0015682151bd639a70d4805e36e8489abda7af21e18e11ed3371466c8dad91ed46f78e2e1df35fd5c817166c608a495f167d81c80ad75f0cf80506b08d9c7bc2f55baf6b305b9ce711d8a9dc41a257cc3d05f0ece13eb126620f0bd2494ac919a676fa436ed343a"}</script>
 <script>
 
 window.DecisionCore = {

@@ -210,8 +210,19 @@ def main():
         proj = (src.get('project') or '').strip()
         rec = norm_rec(proj, d.get('rec'), src.get('suggestion'))
         region, province = geo(comp)
+        # 查重（2026-12-04 修复：整批中断→单条跳过+说明；"（二次）/（第二次）"为新一轮采购，
+        # 与首轮并行保留是既定先例（北京银行掌上银行家先例），不算重复）
         core = re.sub(r'\s+', '', proj)[:12]
-        assert not any(core in p['project'].replace(' ', '') for p in ps), f"板上已有相似项目: {proj}"
+        core_base = re.sub(r'(（|\()?(二次|第二次)(）|\))?$', '', core)
+        is_second = ('二次' in proj) or ('第二次' in proj)
+        dup = any(core_base in p['project'].replace(' ', '') for p in ps)
+        if dup and not is_second:
+            it['status'] = '不纳入'
+            it['decision'] = f"【候选决策 {a.batch}】{d['push_no']}不纳入（系统查重：板上已有相似项目，自动降级不入）"
+            it['decided_at'] = now
+            skip.append(d['push_no'])
+            fixes.append(f"push {d['push_no']} 板上已有相似项目，自动按不纳入跳过: {proj[:24]}")
+            continue
         max_id += 1
         overview = (f"{comp}{proj}{src.get('method') or ''}，预算{'未披露' if budget == '-' else budget}；"
                     f"截止{src.get('deadline')}。采购内容：{proj}。")

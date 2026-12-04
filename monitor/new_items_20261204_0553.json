@@ -1,0 +1,70 @@
+{
+ "run_at": "2026-12-04 05:53:43",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 8
+  }
+ ],
+ "new_items": [
+  {
+   "title": "华夏银行财私智能资配大模型赋能项目（财私系统公募投顾模块）采购结果公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/03194447.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "厦门银行合规一体化平台系统供应商寻源公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/03194158.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "成都农商银行2027年IT人力外包服务框架采购项目-包1（开发类）评标结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/03193810.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "厦门银行统一收款平台供应商寻源公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/03193520.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "光大银行企业手机应用类应用系统开发服务选型入围项目 招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/03193127.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "光大银行安全领域人力外包服务选型入围采购项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/03192521.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "平阴农商银行联合收单业务入围采购项目谈判采购公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/03170105.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "广东南粤银行新核心系统群工程-核心业务系统采购招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/03162230.html",
+   "source": "移动支付网"
+  }
+ ]
+}

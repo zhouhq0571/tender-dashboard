@@ -1,16 +1,17 @@
 {
- "version": "v499",
+ "version": "v500",
  "date": "2026年12月7日",
- "timePeriod": "凌晨",
+ "timePeriod": "上午",
  "total": 57,
  "added": [],
- "removed_count": 9,
- "removed_note": "删除9条（12-02截止逾期2天：id 31/45/46/49/50/60/62/63/71）；12条今日（12-04）截止标记「☆☆☆ 已截止」保留（id 4/13/32/33/36/39/40/56/66/87/89/90）",
+ "removed_count": 25,
+ "removed_note": "25个12-03~12-05截止项目满2天删除（周末窗口集中到期）；无12-06到期项；82→57降幅30.5%恰触70%保护线，逐条核验属自然到期",
  "candidates": 18,
  "pending_fill_count": 0,
  "filled_recent": [],
+ "other_note": "curl一遍核验过；组件三判据全过（首跑import未调run空跑已记录）；抽检3无错配指针18；sweep全通道无降级无失效；候选18条push_no1-18落盘，decide.html重建部署hash一致；contact待补3条（国投泰康/绍兴/杭州银行，决策执行时补链）；触70%保护线为周末自然到期",
  "channel_stats": {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "added_total": 0,
   "by_channel": {
    "search": 0,
@@ -18,6 +19,5 @@
    "user_excel": 0,
    "user_screenshot": 0
   }
- },
- "other_note": "sweep kept：vip_tb 3 · kc 35 · qlsub 3 · l1bank 11 · ccb 0 · lcy 8 · lecaiyun 9 · sdicc 16 · sm 8 · qlsearch 1（merged 94 / fresh 41）；预筛排除27条（单一来源数据/人行数据采集/收单/大堂劳务/信贷工厂/营销活动/会务/云硬件平台/企业手机应用/南粤核心/办公楼/结果公示等）；天津安全平台按安全类口径排除；苏银理财综合系统已在板未重报；KPI达标14条无需升级；抽检3条千里马链接（光大贵金属/北银托管绩效/光大资管扩展）无错配；组件验收三判据一次通过（v493/双组件mtime 06:00/候选待确认14=pending14/batch当日）；ccb龙集采通道kept=0观察中"
+ }
 }

@@ -1,0 +1,144 @@
+{
+ "run_at": "20261208_0551",
+ "sources": [
+  {
+   "name": "邮储邮银易采",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 46,
+   "new_count": 2
+  },
+  {
+   "name": "中信金控共享",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 29,
+   "new_count": 4
+  },
+  {
+   "name": "北京银行集采",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 18,
+   "new_count": 3
+  },
+  {
+   "name": "浙商数智采购",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 29,
+   "new_count": 1
+  },
+  {
+   "name": "工银集采",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 1
+  },
+  {
+   "name": "民生银行",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 8,
+   "new_count": 0
+  },
+  {
+   "name": "交行智采",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 6,
+   "new_count": 0
+  }
+ ],
+ "new_items": [
+  {
+   "title": "中国邮政储蓄银行股份有限公司河南省分行职工宿舍委托管理服务项目(二次)公开竞争性磋商公告",
+   "pubdate": "2026-12-07",
+   "deadline": "",
+   "url": "https://cg.psbc.com/cms/default/webfile/2ywgg1/20261207/1314555810755379200.html",
+   "source": "中国邮政储蓄银行邮银易采平台",
+   "channel": "采购公告"
+  },
+  {
+   "title": "中国邮政储蓄银行股份有限公司商丘市分行与宁陵县住房保障中心存量房交易资金监管接口服务采购项目竞争性磋商公告",
+   "pubdate": "",
+   "deadline": "",
+   "url": "https://cg.psbc.com/cms/default/webfile/2ywgg1/20261203/1313103885853786112.html",
+   "source": "中国邮政储蓄银行邮银易采平台",
+   "channel": "采购公告"
+  },
+  {
+   "title": "中信银行股份有限公司福州分行2027年-2029年交易结算科技运维外包服务采购项目招标公告",
+   "pubdate": "2026-12-07",
+   "deadline": "",
+   "url": "https://ebid.cfhc.citic/cms/default/webfile/ywgg1/20261207/1314667349407694848.html",
+   "source": "中信金控采购共享平台",
+   "channel": "采购公告"
+  },
+  {
+   "title": "中信银行济南分行2027年-2029年济南分行机构业务市场拓展事务外包项目招标公告",
+   "pubdate": "2026-12-07",
+   "deadline": "",
+   "url": "https://ebid.cfhc.citic/cms/default/webfile/ywgg1/20261207/1314647017644883968.html",
+   "source": "中信金控采购共享平台",
+   "channel": "采购公告"
+  },
+  {
+   "title": "中信银行郑州分行对公收单业务外包服务采购项目招标公告",
+   "pubdate": "",
+   "deadline": "",
+   "url": "https://ebid.cfhc.citic/cms/default/webfile/ywgg1/20261204/1313573138243518464.html",
+   "source": "中信金控采购共享平台",
+   "channel": "采购公告"
+  },
+  {
+   "title": "中信银行“2027-2028年桌面云系统维护服务项目”供应商征集公告",
+   "pubdate": "2026-12-07",
+   "deadline": "",
+   "url": "https://ebid.cfhc.citic/cms/default/webfile/gyszj/20261207/1314514911769919488.html",
+   "source": "中信金控采购共享平台",
+   "channel": "供应商征集"
+  },
+  {
+   "title": "北京银行理财销售系统对接两家理财子公司以及养老理财业务测试竞争性磋商公告",
+   "pubdate": "2026-12-07",
+   "deadline": "",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261207/1314668955289255936.html",
+   "source": "北京银行集中采购管理平台",
+   "channel": "采购动态"
+  },
+  {
+   "title": "北京银行2026年分布式存储采购项目招标公告",
+   "pubdate": "2026-12-05",
+   "deadline": "",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261205/1313816092572909568.html",
+   "source": "北京银行集中采购管理平台",
+   "channel": "采购动态"
+  },
+  {
+   "title": "北京银行2027年数据库“十五五”规划落地项目（数据库备份）招标公告",
+   "pubdate": "2026-12-05",
+   "deadline": "",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261205/1313789413985091584.html",
+   "source": "北京银行集中采购管理平台",
+   "channel": "采购动态"
+  },
+  {
+   "title": "关于浙商银行财资管理平台新增模块采购的竞争性磋商公告",
+   "pubdate": "2026-12-07",
+   "deadline": "",
+   "url": "https://ccgp.szcgpt.czbank.com/luban/detail?parentId=700835&articleId=WKpEzwPyTb5KD3hCzNXPUw==",
+   "source": "浙商银行数智采购平台",
+   "channel": "集中采购公告"
+  },
+  {
+   "title": "中国工商银行河南省分行河南科技大学智慧校园项目招标公告",
+   "pubdate": "2026-12-07",
+   "deadline": "",
+   "url": "https://jc.icbc.com.cn/#/announcementList/2",
+   "source": "工银集采平台",
+   "channel": "招标公告"
+  }
+ ]
+}

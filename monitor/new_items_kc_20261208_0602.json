@@ -1,0 +1,183 @@
+{
+ "run_at": "20261208_0602",
+ "sources": [
+  {
+   "name": "快查-数据×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 5
+  },
+  {
+   "name": "快查-大模型×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 8
+  },
+  {
+   "name": "快查-信创×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-智能体×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-财富×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-托管×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-×理财有限责任公司",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 3,
+   "new_count": 1
+  },
+  {
+   "name": "快查-×信托公司",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 4,
+   "new_count": 1
+  }
+ ],
+ "new_items": [
+  {
+   "title": "2026年中国进出口银行厦门分行新办公用房智能会议室采购项目竞争性磋商公告",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_cd39984af1bbb37a8989b5f69a98fb6d&type=AllBeacon",
+   "contact": "代理 中化商务有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "北京银行机构代销私募优化-理财销售系统封闭式及双录改造(二次)采购公告（北京银行股份有限公司）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_7cc98c7ce827f0a61b18c9f32c0ae643&type=AllBeacon",
+   "contact": "代理 中金招标有限责任公司",
+   "source": "快查"
+  },
+  {
+   "title": "中信银行济南分行2027年-2029年济南分行机构业务市场拓展事务外包项目招标公告（中信银行股份有限公司济南分行）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_4a97ee251dc3beeb1ba5521a4267d41f&type=AllBeacon",
+   "contact": "代理 海逸恒安项目管理有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "河海大学\"智慧化校园\"项目常州校区智慧管理系统招标公告（中国建设银行股份有限公司江苏省分行）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_e4a8113b1114425ca2dc939f3895d89a&type=AllBeacon",
+   "contact": "代理 上海中世建设咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "北京银行2026年系统间文件传输能力支持项目采购公告（北京银行股份有限公司）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_ade76799ade5d379333e6865d68f620e&type=AllBeacon",
+   "contact": "代理 中金招标有限责任公司",
+   "source": "快查"
+  },
+  {
+   "title": "关于浙江理工大学机构类科技金融及数字金融合作项目的公开招标公告（中国建设银行股份有限公司浙江省分行）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=jianhangcj_2129909472178368512&type=AllBeacon",
+   "contact": "代理 浙江省成套招标代理有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "深圳市中医肛肠医院(福田)第二期银医合作项目(子项目2-医院运营结算管理一体化系统)（中国银行股份有限公司深圳市分行）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-21",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_ygcgs_cnzx_87900175fca97705def3ae9b1ddac425&type=AllBeacon",
+   "contact": "代理 深圳国际招标咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "深圳市中医肛肠医院(福田)第二期银医合作项目(子项目1-医保结算智能审核管理系统)（中国银行股份有限公司深圳市分行）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-21",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_ygcgs_cnzx_cc19f56b2d1a34a7b7ef6fb01e0bf684&type=AllBeacon",
+   "contact": "代理 深圳国际招标咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "北京银行数字人民币运营机构筹建项目协同—企业网上银行系统(二次)-竞争性磋商公告（北京银行股份有限公司）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_5fd7445c22605385eca95b469e2129c3&type=AllBeacon",
+   "contact": "代理 中金招标有限责任公司",
+   "source": "快查"
+  },
+  {
+   "title": "武经开数据中心基础设施驻场运维外包及基础设施硬件设备维保项目(标段三)招标公告（武汉农村商业银行股份有限公司）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_6ed2bd41b9aba8bc170e487b9424fc8b&type=AllBeacon",
+   "contact": "代理 湖北省招标股份有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "武经开数据中心基础设施驻场运维外包及基础设施硬件设备维保项目(标段二)招标公告（武汉农村商业银行股份有限公司）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_875c4da664de4daccd1b355a36cab19e&type=AllBeacon",
+   "contact": "代理 湖北省招标股份有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "武经开数据中心基础设施驻场运维外包及基础设施硬件设备维保项目(标段一)招标公告（武汉农村商业银行股份有限公司）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_ad74cfb3f4fadce2525be1405896512b&type=AllBeacon",
+   "contact": "代理 湖北省招标股份有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "北京银行数字人民币运营机构筹建项目协同—企业网上银行系统(二次)竞争性磋商公告（北京银行股份有限公司）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_d4d7855b204b4913aac023f5f9565bd0&type=AllBeacon",
+   "contact": "代理 中金招标有限责任公司",
+   "source": "快查"
+  },
+  {
+   "title": "公司会议室多媒体系统三年维保服务项目供应商公开征集（建信理财有限责任公司）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=jianhangcj_2129836349207953409&type=AllBeacon",
+   "contact": "",
+   "source": "快查"
+  },
+  {
+   "title": "长安国际信托股份有限公司AI办公套件、文档中台及智能体平台采购项目竞争性磋商公告",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_sntbanew_18273eeb8e71613d06db2b1f5e561fea&type=AllBeacon",
+   "contact": "代理 陕西恒业建设集团有限公司",
+   "source": "快查"
+  }
+ ]
+}

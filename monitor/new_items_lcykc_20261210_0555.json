@@ -1,0 +1,45 @@
+{
+ "run_at": "20261210_0555",
+ "sources": [
+  {
+   "name": "乐采云兜底-A-浙江冠名机构",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 150,
+   "new_count": 2
+  },
+  {
+   "name": "乐采云兜底-B-轮转城商行:湖州银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 13,
+   "new_count": 1
+  }
+ ],
+ "new_items": [
+  {
+   "title": "国家开发银行浙江省分行2027-2029年档案整理与数字化处理服务项目公告",
+   "date": "2026-12-09",
+   "deadline": "2026-12-18",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-A-浙江冠名机构"
+  },
+  {
+   "title": "国家开发银行浙江省分行2027-2029年档案整理与数字化处理服务项目...",
+   "date": "2026-12-09",
+   "deadline": "2026-12-18",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-A-浙江冠名机构"
+  },
+  {
+   "title": "浙江中瑞工程管理有限公司关于湖州银行2026年度大数据平台底座软件采购项目的公开招标公告（湖州银行股份有限公司）",
+   "date": "2026-12-09",
+   "deadline": "2026-12-29",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-B-轮转城商行:湖州银行"
+  }
+ ]
+}

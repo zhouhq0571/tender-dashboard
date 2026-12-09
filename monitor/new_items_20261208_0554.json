@@ -1,0 +1,46 @@
+{
+ "run_at": "2026-12-08 05:54:43",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 5,
+   "new_count": 4
+  }
+ ],
+ "new_items": [
+  {
+   "title": "北京银行数字人民币运营机构筹建项目-头寸管理系统2.0成交公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/07202716.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "重庆农村商业银行2027年条码支付商户语音播报器采购项目的中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/07195919.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "天津银行2026年度应用运维赋能平台升级改造项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/07181809.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "邮储银行2026-2028年大数据高端专家资源池采购项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/07181703.html",
+   "source": "移动支付网"
+  }
+ ]
+}

@@ -176,6 +176,23 @@ def check_region_province_consistency(data):
         'detail': f'全部一致' if not issues else f'{len(issues)} 个不一致: {issues[:3]}'
     }
 
+def check_geo_consistency(data):
+    """2026-12-09 省份兜底错配事故固化：板上每条省份必须与 geo(company) 复算一致（FAIL 级）。
+    geo() 单源在 tools/decide_exec.py（ORG_HQ 总部表+城市表+兜底），此处消费防回归。"""
+    import sys as _s
+    _s.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tools'))
+    from decide_exec import geo
+    issues = []
+    for p in data['projects']:
+        r, prov = geo(p.get('company', ''))
+        if prov != p.get('province'):
+            issues.append(f"[id={p['id']}] {p['company']}: 板上='{p.get('province')}' vs geo='{prov}'")
+    return {
+        'check': '省份归属一致性(geo复算)',
+        'status': 'PASS' if not issues else 'FAIL',
+        'detail': '全部一致' if not issues else f'{len(issues)} 个不一致: {issues[:3]}'
+    }
+
 def check_tags_validity(data):
     """检查标签有效性"""
     issues = []
@@ -325,6 +342,7 @@ def run_all_checks():
     results.append(check_rec_values(data))
     results.append(check_method_values(data))
     results.append(check_region_province_consistency(data))
+    results.append(check_geo_consistency(data))
     results.append(check_tags_validity(data))
     results.append(check_deadline_format(data))
     results.append(check_stale_projects(data))

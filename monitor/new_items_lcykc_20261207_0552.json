@@ -1,0 +1,29 @@
+{
+ "run_at": "20261207_0552",
+ "sources": [
+  {
+   "name": "乐采云兜底-A-浙江冠名机构",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 150,
+   "new_count": 0
+  },
+  {
+   "name": "乐采云兜底-B-轮转城商行:绍兴银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 7,
+   "new_count": 1
+  }
+ ],
+ "new_items": [
+  {
+   "title": "绍兴银行2027-2028年度软件开发人力外包服务厂商入围采购项目公开招标公告（绍兴银行股份有限公司）",
+   "date": "2026-11-27",
+   "deadline": "2026-12-09",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-B-轮转城商行:绍兴银行"
+  }
+ ]
+}

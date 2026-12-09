@@ -1,0 +1,45 @@
+{
+ "run_at": "20261208_0606",
+ "sources": [
+  {
+   "name": "乐采云兜底-A-浙江冠名机构",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 150,
+   "new_count": 1
+  },
+  {
+   "name": "乐采云兜底-B-轮转城商行:金华银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 5,
+   "new_count": 2
+  }
+ ],
+ "new_items": [
+  {
+   "title": "关于浙江理工大学机构类科技金融及数字金融合作项目的公开招标公告（中国建设银行股份有限公司浙江省分行）",
+   "date": "2026-12-07",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-A-浙江冠名机构"
+  },
+  {
+   "title": "金华银行资产负债管理系统项目招标公告（金华银行股份有限公司）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-09",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-B-轮转城商行:金华银行"
+  },
+  {
+   "title": "金华银行资产负债管理系统项目公开招标公告（金华银行股份有限公司）",
+   "date": "2026-12-02",
+   "deadline": "2026-12-09",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-B-轮转城商行:金华银行"
+  }
+ ]
+}

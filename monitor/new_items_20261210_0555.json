@@ -1,0 +1,46 @@
+{
+ "run_at": "2026-12-10 05:55:33",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 5,
+   "new_count": 4
+  }
+ ],
+ "new_items": [
+  {
+   "title": "广州银行资产池系统建设采购项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/09183348.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "恒丰银行2027-2028年信息科技研发人力外包服务入围项目入围候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/09182830.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "中国农业发展银行数据治理咨询服务项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/09162029.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "华夏银行成都分行收单业务场景化合作渠道建设项目供应商征集公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/09152211.html",
+   "source": "移动支付网"
+  }
+ ]
+}

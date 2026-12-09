@@ -1,0 +1,52 @@
+{
+ "run_at": "2026-12-07 05:53:21",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 6,
+   "new_count": 5
+  }
+ ],
+ "new_items": [
+  {
+   "title": "广州银行人民币跨境支付系统建设采购项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/04200039.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "兴业银行福州分行2027-2028年度企金合作收单采购项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/04195839.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "中信银行郑州分行对公收单业务外包服务采购项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/04195652.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "达州银行联合收单业务采购项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/04195210.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "兴业银行泉州分行企金合作收单营销采购项目中标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/04194949.html",
+   "source": "移动支付网"
+  }
+ ]
+}

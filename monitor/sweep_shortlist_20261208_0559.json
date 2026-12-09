@@ -1,0 +1,75 @@
+{
+ "run_at": "20261208_0559",
+ "window": 3,
+ "channels": {
+  "vip_tb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 4,
+   "tail": "OK 4/40 -> subscribe_items_tabbit_20261208_0602.json"
+  },
+  "kc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 15,
+   "tail": " KEEP: 长安国际信托股份有限公司AI办公套件、文档中台及智能体平台采购项目竞争性磋商公告 | 2026-12-14"
+  },
+  "qlsub": {
+   "status": "ok",
+   "files": 2,
+   "kept": 4,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/subscribe_items_20261208_0603.json"
+  },
+  "l1bank": {
+   "status": "ok",
+   "files": 1,
+   "kept": 11,
+   "tail": " KEEP: 中国工商银行河南省分行河南科技大学智慧校园项目招标公告 | 2026-12-07 | 工银集采平台 | https://jc.icbc.com.cn/#/announcementList/2"
+  },
+  "ccb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 4,
+   "tail": " KEEP: 中山市分行档案服务外包项目招标公告 | 截止"
+  },
+  "lcy": {
+   "status": "ok",
+   "files": 1,
+   "kept": 3,
+   "tail": " KEEP: 金华银行资产负债管理系统项目公开招标公告（金华银行股份有限公司） | 截止 2026-12-09 | 2026-12-02"
+  },
+  "lecaiyun": {
+   "status": "ok",
+   "files": 1,
+   "kept": 1,
+   "tail": " KEEP: 杭州银行2026年公有云大模型通用服务能力采购项目公开招标公告（杭州银行股份有限公司） | 截止 2026-12-09 | 2026-12-04"
+  },
+  "sdicc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "  国投平台-结果公告: error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl 共0条 keep0"
+  },
+  "sm": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_20261208_0606.json"
+  },
+  "qlsearch": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "qlsearch: 关键词1组 原始20 预筛保留0 -> /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_qlsearch_20261208_0"
+  },
+  "_scope_gate": {
+   "status": "ok",
+   "kept": 0,
+   "blocked": 0
+  }
+ },
+ "merged": 42,
+ "pre_dedup": 33,
+ "fresh": 0,
+ "items": []
+}

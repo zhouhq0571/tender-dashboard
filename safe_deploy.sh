@@ -330,6 +330,31 @@ if [ $? -ne 0 ]; then
     exit 1
 fi
 
+# 步骤3.58: 省份归属一致性硬检（2026-12-09 省份兜底错配事故固化：22/69 错配久存被周老师抓包记大过。
+# 此后凡部署必须 geo() 全板复算 0 不一致，任一不符即中止——与 health_check 新增 FAIL 项同源同函数）
+echo "📝 步骤3.58: 省份归属一致性硬检（geo 复算）..."
+python3 << 'GEO_EOF'
+import json, re, sys
+sys.path.insert(0, 'tools')
+from decide_exec import geo
+html = open('index.html', encoding='utf-8').read()
+m = re.search(r'id="tender-data">(.*?)</script>', html, re.S)
+data = json.loads(m.group(1))
+bad = [(p['id'], p.get('company'), p.get('province'), geo(p.get('company', ''))[1])
+       for p in data['projects'] if geo(p.get('company', ''))[1] != p.get('province')]
+if bad:
+    print(f'❌ 省份归属拦截：{len(bad)} 条与 geo 复算不一致，部署中止！')
+    for b in bad[:5]:
+        print('  ', b)
+    print('   修复：补 ORG_HQ/city_map 或改正数据后重试')
+    sys.exit(1)
+print(f'✅ 省份归属一致：{len(data["projects"])} 条 geo 复算全过')
+GEO_EOF
+if [ $? -ne 0 ]; then
+    echo "❌ 部署被省份归属硬检中止，请修复 index.html 后重试"
+    exit 1
+fi
+
 # 步骤3.6: 渲染硬闸（2026-11-25 特级事故固化：v448-v451 带 JS 语法损坏连过四道部署，
 # 线上白屏近7小时。此后凡部署必须无头浏览器实测：无 pageerror、统计数字=项目数、表格有行，
 # 任一不过即中止部署——curl/hash 只是文件层证据，不等于用户可见终态）

@@ -237,6 +237,16 @@ def normalize_budget(b, note_sink=None):
         if note_sink is not None and rest:
             note_sink.append(rest)
         return m.group(1)
+    # 2026-12-09 工银理财180万丢失事故根修：上游常见「纯数字预算」无单位——
+    # 快查/千里马结构化金额以「元」为单位（如 1800000），JSONL budget_wan 以「万」为单位（如 15.91）。
+    # 口径：裸数字 <1000 视为万元（budget_wan 域），>=1000 视为元并折算万元（结构化元域）。
+    mb = _re.fullmatch(r'(\d+(?:\.\d+)?)', s)
+    if mb:
+        v = float(mb.group(1))
+        if v >= 1000:
+            wan = v / 10000
+            return (f'{wan:.0f}' if wan == int(wan) else f'{wan:g}') + '万元'
+        return f'{mb.group(1)}万元'
     # 非金额格式（纯修饰字样等）：整体挪入 note_sink
     if note_sink is not None:
         note_sink.append(s.strip('（）() '))

@@ -1,0 +1,34 @@
+{
+ "run_at": "20261208_0554",
+ "sources": [
+  {
+   "name": "国投平台-招标公告",
+   "mode": "fetch",
+   "status": "error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "国投平台-事前公示",
+   "mode": "fetch",
+   "status": "error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "国投平台-中标候选人",
+   "mode": "fetch",
+   "status": "error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "国投平台-结果公告",
+   "mode": "fetch",
+   "status": "error: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unabl",
+   "total_items": 0,
+   "new_count": 0
+  }
+ ],
+ "new_items": []
+}

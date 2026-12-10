@@ -355,6 +355,53 @@ if [ $? -ne 0 ]; then
     exit 1
 fi
 
+# 步骤3.59: 预算单位统一硬检（2026-12-10 万元/元混排事故固化：板上预算一律「万元」单口径，
+# 任一 '元'尾/裸数字/其他格式即中止部署——与 health_check 新增 FAIL 项同源）
+echo "📝 步骤3.59: 预算单位统一硬检（万元单口径）..."
+python3 << 'BUDGET_EOF'
+import json, re, sys
+html = open('index.html', encoding='utf-8').read()
+m = re.search(r'id="tender-data">(.*?)</script>', html, re.S)
+data = json.loads(m.group(1))
+bad = [(p['id'], p.get('company'), p.get('budget')) for p in data['projects']
+       if str(p.get('budget', '-')) != '-' and not re.fullmatch(r'\d+(\.\d+)?万元', str(p.get('budget')))]
+if bad:
+    print(f'❌ 预算单位拦截：{len(bad)} 条非「万元」口径，部署中止！')
+    for b in bad[:5]:
+        print('  ', b)
+    print('   修复：normalize_budget 归一后重试')
+    sys.exit(1)
+print(f'✅ 预算单位统一：{len(data["projects"])} 条全为万元口径（或 -）')
+BUDGET_EOF
+if [ $? -ne 0 ]; then
+    echo "❌ 部署被预算单位硬检中止，请修复 index.html 后重试"
+    exit 1
+fi
+
+# 步骤3.595: BPO 业务排除硬检（2026-12-10 2400万客服外包混入事故固化：板上不得存在
+# 纯业务外包/驻场人力项目，config.is_bpo 单源，命中即中止部署）
+echo "📝 步骤3.595: BPO 业务排除硬检..."
+python3 << 'BPO_EOF'
+import json, re, sys
+sys.path.insert(0, '.')
+from config import is_bpo
+html = open('index.html', encoding='utf-8').read()
+m = re.search(r'id="tender-data">(.*?)</script>', html, re.S)
+data = json.loads(m.group(1))
+bad = [(p['id'], p.get('company'), p.get('project', '')[:30]) for p in data['projects'] if is_bpo(p.get('project', ''))]
+if bad:
+    print(f'❌ BPO 拦截：{len(bad)} 条纯业务外包，部署中止！')
+    for b in bad[:5]:
+        print('  ', b)
+    print('   修复：下架 BPO 条目后重试')
+    sys.exit(1)
+print(f'✅ BPO 检查通过：{len(data["projects"])} 条无业务外包项目')
+BPO_EOF
+if [ $? -ne 0 ]; then
+    echo "❌ 部署被 BPO 硬检中止，请修复 index.html 后重试"
+    exit 1
+fi
+
 # 步骤3.6: 渲染硬闸（2026-11-25 特级事故固化：v448-v451 带 JS 语法损坏连过四道部署，
 # 线上白屏近7小时。此后凡部署必须无头浏览器实测：无 pageerror、统计数字=项目数、表格有行，
 # 任一不过即中止部署——curl/hash 只是文件层证据，不等于用户可见终态）

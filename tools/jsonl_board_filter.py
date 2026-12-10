@@ -11,7 +11,7 @@ UPS（机房硬件）、公有云资源（基础设施平台）；③招标单�
 import json, re, sys
 from datetime import date
 sys.path.insert(0, '.')
-from config import company_board_scope, VALID_TAGS, normalize_company
+from config import company_board_scope, VALID_TAGS, normalize_company, is_bpo
 
 import argparse
 _ap = argparse.ArgumentParser()
@@ -121,6 +121,8 @@ for r in rows:
     hit = [k for k in BIZ_EXCLUDE if k in proj_full]
     if hit:
         drops.append((r['project'][:24], f'业务排除: {"、".join(hit[:2])}')); continue
+    if is_bpo(proj_full):
+        drops.append((r['project'][:24], 'BPO外包排除')); continue
     if is_commercial_bank(org):
         hit2 = [k for k in REDLINE_COMMERCIAL_BANK if k in proj_full]
         if hit2:

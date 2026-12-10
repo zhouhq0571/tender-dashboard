@@ -156,6 +156,15 @@ def main():
     summary["_scope_gate"] = {"status": "ok", "kept": len(in_scope),
                               "blocked": len(scope_out)}
     fresh = in_scope
+    # 2026-12-10 BPO 混入事故固化：机构闸后再过业务范围闸（纯业务外包不上板，宽口径走周报通道）
+    from config import is_bpo
+    biz_ok, biz_out = [], []
+    for it in fresh:
+        (biz_out if is_bpo(it.get('title', '')) else biz_ok).append(it)
+    summary["_biz_gate"] = {"status": "ok", "kept": len(biz_ok),
+                            "blocked": len(biz_out),
+                            "sample": [b.get('title', '')[:30] for b in biz_out[:5]]}
+    fresh = biz_ok
 
     out_path = os.path.join(MON, f'sweep_shortlist_{run_at}.json')
     json.dump({"run_at": run_at, "window": window, "channels": summary,

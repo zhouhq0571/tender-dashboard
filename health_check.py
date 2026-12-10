@@ -176,6 +176,28 @@ def check_region_province_consistency(data):
         'detail': f'全部一致' if not issues else f'{len(issues)} 个不一致: {issues[:3]}'
     }
 
+def check_bpo_free(data):
+    """2026-12-10 BPO 混入事故固化：板上不得存在纯业务外包项目（config.is_bpo 单源）。
+    系统建设/维保/软件类即使含客服、外呼等词也不拦截（判据内置除外规则）。"""
+    from config import is_bpo
+    bad = [(p['id'], p.get('company'), p.get('project', '')[:30]) for p in data['projects'] if is_bpo(p.get('project', ''))]
+    return {
+        'check': 'BPO业务外包排除',
+        'status': 'PASS' if not bad else 'FAIL',
+        'detail': '无BPO项目' if not bad else f'{len(bad)} 条 BPO: {bad[:3]}'
+    }
+
+def check_budget_unit(data):
+    """2026-12-10 预算单位混排事故固化：板上预算一律「万元」单口径（'-'除外），
+    出现「元」尾/裸数字/other 一律 FAIL。与 config.normalize_budget 万元单口径根治同源。"""
+    bad = [(p['id'], p.get('company'), p.get('budget')) for p in data['projects']
+           if str(p.get('budget', '-')) != '-' and not re.fullmatch(r'\d+(\.\d+)?万元', str(p.get('budget')))]
+    return {
+        'check': '预算单位统一(万元)',
+        'status': 'PASS' if not bad else 'FAIL',
+        'detail': '全部万元口径' if not bad else f'{len(bad)} 条非万元: {bad[:3]}'
+    }
+
 def check_geo_consistency(data):
     """2026-12-09 省份兜底错配事故固化：板上每条省份必须与 geo(company) 复算一致（FAIL 级）。
     geo() 单源在 tools/decide_exec.py（ORG_HQ 总部表+城市表+兜底），此处消费防回归。"""
@@ -343,6 +365,8 @@ def run_all_checks():
     results.append(check_method_values(data))
     results.append(check_region_province_consistency(data))
     results.append(check_geo_consistency(data))
+    results.append(check_budget_unit(data))
+    results.append(check_bpo_free(data))
     results.append(check_tags_validity(data))
     results.append(check_deadline_format(data))
     results.append(check_stale_projects(data))

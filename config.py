@@ -150,6 +150,31 @@ def company_board_scope(name):
             return ('ok', f'命中机构纳入词「{kw}」')
     return ('warn', '机构类型未命中纳入/排除词表，需人工确认是否为银行/理财子/信托/银行系金科')
 
+# 2026-12-10 BPO 混入事故固化（周老师抓包 2400 万客服外包）：纯业务运营外包排除口径。
+# 判据=双条件：业务运营词（客服/呼叫/坐席/大堂/营销/扫描/档案/录入/催收等）
+#            AND 用工形态词（外包/驻场/人力外包/劳务/派遣）。
+# 单有运营词不排（「智能客服2.0系统」「外呼营销系统大模型升级」是 IT 建设，保留）；
+# 单有形态词不排（「系统运维外包」含系统主体，保留——运维外包归人审）。例外：综合客服外包必排。
+BPO_OPS_WORDS = ('客服', '呼叫中心', '坐席', '大堂', '电销', '外呼', '营销', '催收',
+                 '凭证扫描', '扫描业务', '档案', '录入', '保洁', '保安', '秩序维护')
+BPO_LABOR_WORDS = ('外包', '驻场', '人力外包', '劳务', '派遣', '人力服务', '人力资源服务')
+
+def is_bpo(title):
+    """纯业务 BPO 外包判别（config 单源，sweep 管线/jsonl_board_filter/health_check 三处消费）。"""
+    s = (title or '')
+    if '综合客服外包' in s:
+        return True
+    # 驻场运维/服务（无建设动词）= 人力外包形态，直接判 BPO
+    if '驻场' in s and not any(k in s for k in ('建设', '开发', '升级', '改造')):
+        return True
+    ops = [w for w in BPO_OPS_WORDS if w in s]
+    if not ops:
+        return False
+    # 系统/平台建设类除外：含「系统/平台/软件」建设动词时不视为 BPO
+    if any(k in s for k in ('系统建设', '平台建', '系统升级', '平台升级', '系统开发', '软件开发', '大模型', '需求调研')):
+        return False
+    return any(w in s for w in BPO_LABOR_WORDS)
+
 def normalize_company(c):
     """招标单位简称归一化：先查映射表，再剥法定的组织形式后缀与采购中心尾缀。
     硬检口径：normalize_company(company) != company 即非规范写法，拦截。"""
@@ -231,12 +256,17 @@ def normalize_budget(b, note_sink=None):
     s = str(b or '').strip()
     if s in ('', '-', '/', '无', '暂无') or any(w in s for w in ('未披露', '未公布', '不详', '未知')):
         return '-'
-    m = _re.fullmatch(r'(\d+(?:\.\d+)?(?:万)?元)(.*)', s)
+    m = _re.fullmatch(r'(\d+(?:\.\d+)?)(万)?元(.*)', s)
     if m:
-        rest = m.group(2).strip().strip('（）() ').strip('，, ')
+        rest = m.group(3).strip().strip('（）() ').strip('，, ')
         if note_sink is not None and rest:
             note_sink.append(rest)
-        return m.group(1)
+        # 2026-12-10 单位混排事故根治：板上预算一律「万元」单单位，元/裸数字一律折算
+        v = float(m.group(1))
+        if m.group(2):
+            return m.group(1) + '万元'  # 万元形态原样保留精度（85.50万≠85.5万的既有判例）
+        v = v / 10000
+        return (f'{v:.2f}'.rstrip('0').rstrip('.') if v != int(v) else f'{v:.0f}') + '万元'
     # 2026-12-09 工银理财180万丢失事故根修：上游常见「纯数字预算」无单位——
     # 快查/千里马结构化金额以「元」为单位（如 1800000），JSONL budget_wan 以「万」为单位（如 15.91）。
     # 口径：裸数字 <1000 视为万元（budget_wan 域），>=1000 视为元并折算万元（结构化元域）。
@@ -247,6 +277,10 @@ def normalize_budget(b, note_sink=None):
             wan = v / 10000
             return (f'{wan:.0f}' if wan == int(wan) else f'{wan:g}') + '万元'
         return f'{mb.group(1)}万元'
+    # 2026-12-10 补：「85.50万」无元字尾的历史形态 → 直接补「元」字走万元单口径
+    mw = _re.fullmatch(r'(\d+(?:\.\d+)?)万', s)
+    if mw:
+        return mw.group(1) + '万元'
     # 非金额格式（纯修饰字样等）：整体挪入 note_sink
     if note_sink is not None:
         note_sink.append(s.strip('（）() '))

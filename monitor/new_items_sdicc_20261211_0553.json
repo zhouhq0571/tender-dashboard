@@ -1,0 +1,179 @@
+{
+ "run_at": "20261211_0553",
+ "sources": [
+  {
+   "name": "国投平台-招标公告",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 0
+  },
+  {
+   "name": "国投平台-事前公示",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 6
+  },
+  {
+   "name": "国投平台-中标候选人",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 5
+  },
+  {
+   "name": "国投平台-结果公告",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 7
+  }
+ ],
+ "new_items": [
+  {
+   "title": "2027年度中债数据服务事前公示",
+   "pubdate": "2026-12-10",
+   "url": "https://www.sdicc.com.cn/cgxx/preNoticeDetail?guid=3bfa528b-48a1-49c6-b0e1-e0da77d7dcf0&fromType=10",
+   "channel": "事前公示",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "二代数据综合报送系统和征信查询管理系统2027年度维护服务事前公示",
+   "pubdate": "2026-12-10",
+   "url": "https://www.sdicc.com.cn/cgxx/preNoticeDetail?guid=87abf97f-f1c4-4fc5-80d7-ee3f0f1af469&fromType=10",
+   "channel": "事前公示",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "数据安全管控平台新增加密字段授权事前公示",
+   "pubdate": "2026-12-10",
+   "url": "https://www.sdicc.com.cn/cgxx/preNoticeDetail?guid=2c85047f-ed8e-443b-b6b1-89ab46cce1b8&fromType=10",
+   "channel": "事前公示",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "增值税管理系统2026年度维护服务事前公示",
+   "pubdate": "2026-12-04",
+   "url": "https://www.sdicc.com.cn/cgxx/preNoticeDetail?guid=8bdaa340-86e3-4530-a52f-85c7d02d6c31&fromType=10",
+   "channel": "事前公示",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "人力资源管理系统2027运维服务事前公示",
+   "pubdate": "2026-11-27",
+   "url": "https://www.sdicc.com.cn/cgxx/preNoticeDetail?guid=bd26864e-8300-4aa8-886b-2ab787df80b1&fromType=10",
+   "channel": "事前公示",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "投资研究管理系统2027年度维护服务事前公示",
+   "pubdate": "2026-11-27",
+   "url": "https://www.sdicc.com.cn/cgxx/preNoticeDetail?guid=4ad87bc5-2783-40db-856c-f217cfeb5a0d&fromType=10",
+   "channel": "事前公示",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "人力资源管理系统2027运维服务候选人公示",
+   "pubdate": "2026-12-08",
+   "url": "https://www.sdicc.com.cn/cgxx/zbhxrDetail?bdGuid=69b9ba42-c6c2-4319-a978-8daecbc56da4&guid=b3b1f44c-3cb2-4529-a98c-d7e1e17ddfe5-0",
+   "channel": "候选人公示",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "投资研究管理系统2027年度维护服务候选人公示",
+   "pubdate": "2026-12-04",
+   "url": "https://www.sdicc.com.cn/cgxx/zbhxrDetail?bdGuid=638267ba-f7eb-4179-b4ba-86836127de56&guid=7fa44d7a-893a-423e-be3b-d226bb64cd2b-0",
+   "channel": "候选人公示",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "积分商城管理系统2027年维保服务候选人公示",
+   "pubdate": "2026-12-01",
+   "url": "https://www.sdicc.com.cn/cgxx/zbhxrDetail?bdGuid=d0921577-189d-40a4-8d3a-28b0fcb969a8&guid=76d3ec2c-a56e-4bce-8d24-eea518a16dca-0",
+   "channel": "候选人公示",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "2026-2027年度电子签章系统运维服务候选人公示",
+   "pubdate": "2026-12-01",
+   "url": "https://www.sdicc.com.cn/cgxx/zbhxrDetail?bdGuid=42d4beb5-6376-4041-bde6-b49aaa4582a3&guid=2f9a510d-1e09-4bc5-b80c-084affb285b6-0",
+   "channel": "候选人公示",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "2026-2029年内网网站维保服务候选人公示",
+   "pubdate": "2026-11-27",
+   "url": "https://www.sdicc.com.cn/cgxx/zbhxrDetail?bdGuid=2d9ddd9f-07d3-4466-b0d2-cd7b03339c7a&guid=89b86cf8-2adb-4a3f-8416-6079f0056cc6-0",
+   "channel": "候选人公示",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "数据安全管控平台二期建设项目_机构运营平台结果公告",
+   "pubdate": "2026-12-09",
+   "url": "https://www.sdicc.com.cn/cgxx/zbjgDetail?bdGuid=1b72dfab-db1e-4478-8102-adc64d062bef&guid=73eac572-fd65-4998-a4eb-55fdea6a4374",
+   "channel": "结果公告",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "衡泰投资交易管理系统交易所风控限额优化改造项目结果公告",
+   "pubdate": "2026-12-08",
+   "url": "https://www.sdicc.com.cn/cgxx/zbjgDetail?bdGuid=efefcddd-f352-4294-9445-6c2b80133143&guid=5a3aaf13-f1c3-4fac-8897-4385ec6dcd18",
+   "channel": "结果公告",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "业务运营自动化机器人中心系统2027年度维护结果公告",
+   "pubdate": "2026-12-07",
+   "url": "https://www.sdicc.com.cn/cgxx/zbjgDetail?bdGuid=aae18fa2-56a8-4801-a1ff-e62fe852232f&guid=a5b6d9d9-c659-4d57-a995-637c9e16c7ba",
+   "channel": "结果公告",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "2026-2029年内网网站维保服务结果公告",
+   "pubdate": "2026-12-07",
+   "url": "https://www.sdicc.com.cn/cgxx/zbjgDetail?bdGuid=2d9ddd9f-07d3-4466-b0d2-cd7b03339c7a&guid=903cb493-869b-426a-baf9-36285c446004",
+   "channel": "结果公告",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "数字化项目管理平台—敏捷研发协作模块(三次)结果公告",
+   "pubdate": "2026-12-04",
+   "url": "https://www.sdicc.com.cn/cgxx/zbjgDetail?bdGuid=15498838-4534-4a2a-85c4-f626c2d6d432&guid=0fb3f075-49c2-4048-8a54-9562db675cb0",
+   "channel": "结果公告",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "AI智能双录信创升级建设项目结果公告",
+   "pubdate": "2026-12-02",
+   "url": "https://www.sdicc.com.cn/cgxx/zbjgDetail?bdGuid=97241d4d-bd1b-4af4-bd34-68085e257ad9&guid=12a1bc8b-5979-49ac-9ee9-5737544eb240",
+   "channel": "结果公告",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  },
+  {
+   "title": "某集合资金信托计划专项项目研判服务结果公告",
+   "pubdate": "2026-11-27",
+   "url": "https://www.sdicc.com.cn/cgxx/zbjgDetail?bdGuid=07b12608-155b-45c0-a8cd-7bd8e057de1d&guid=4bb548f8-b531-4246-9aaf-23eeb1aea814",
+   "channel": "结果公告",
+   "deadline": "",
+   "source": "国投集团电子采购平台"
+  }
+ ]
+}

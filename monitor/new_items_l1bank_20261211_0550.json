@@ -1,0 +1,168 @@
+{
+ "run_at": "20261211_0550",
+ "sources": [
+  {
+   "name": "邮储邮银易采",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 46,
+   "new_count": 1
+  },
+  {
+   "name": "中信金控共享",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 29,
+   "new_count": 0
+  },
+  {
+   "name": "北京银行集采",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 19,
+   "new_count": 8
+  },
+  {
+   "name": "浙商数智采购",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 29,
+   "new_count": 1
+  },
+  {
+   "name": "工银集采",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 3
+  },
+  {
+   "name": "民生银行",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 8,
+   "new_count": 0
+  },
+  {
+   "name": "交行智采",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 6,
+   "new_count": 1
+  }
+ ],
+ "new_items": [
+  {
+   "title": "中国邮政储蓄银行云南省分行大众客群运营服务采购公开招标公告",
+   "pubdate": "2026-12-10",
+   "deadline": "",
+   "url": "https://cg.psbc.com/cms/default/webfile/1ywgg2/20261210/1315763550341300224.html",
+   "source": "中国邮政储蓄银行邮银易采平台",
+   "channel": "招标公告"
+  },
+  {
+   "title": "北京银行2026年供应链票据平台建设二期项目-供应链票据优化测试服务项目竞争性磋商公告",
+   "pubdate": "2026-12-10",
+   "deadline": "",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261210/1315823508336410624.html",
+   "source": "北京银行集中采购管理平台",
+   "channel": "采购动态"
+  },
+  {
+   "title": "北京银行2026年授信集团化项目（新风系统、额度平台） 竞争性磋商公告",
+   "pubdate": "2026-12-10",
+   "deadline": "",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261210/1315823305403400192.html",
+   "source": "北京银行集中采购管理平台",
+   "channel": "采购动态"
+  },
+  {
+   "title": "北京银行2026年核心系统数据库优化项目竞争性磋商公告",
+   "pubdate": "2026-12-10",
+   "deadline": "",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261210/1315821862017564672.html",
+   "source": "北京银行集中采购管理平台",
+   "channel": "采购动态"
+  },
+  {
+   "title": "北京银行2026年对公电子渠道注册相关优化项目（对公微信银行）竞争性磋商公告",
+   "pubdate": "2026-12-10",
+   "deadline": "",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261210/1315814727430963200.html",
+   "source": "北京银行集中采购管理平台",
+   "channel": "采购动态"
+  },
+  {
+   "title": "北京银行资金业务接入反洗钱系统项目竞争性磋商公告",
+   "pubdate": "2026-12-10",
+   "deadline": "",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261210/1315772812660572160.html",
+   "source": "北京银行集中采购管理平台",
+   "channel": "采购动态"
+  },
+  {
+   "title": "北京银行2026年零售基础与渠道系统数据库升级项目_理财销售系统竞争性磋商公告",
+   "pubdate": "2026-12-10",
+   "deadline": "",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261210/1315746836870332416.html",
+   "source": "北京银行集中采购管理平台",
+   "channel": "采购动态"
+  },
+  {
+   "title": "北京银行2026年全媒体内容管理平台服务授权延续性采购项目竞争性谈判公告",
+   "pubdate": "2026-12-10",
+   "deadline": "",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261210/1315723340060557312.html",
+   "source": "北京银行集中采购管理平台",
+   "channel": "采购动态"
+  },
+  {
+   "title": "北京银行2026年自贸区总分架构建设项目-资金业务系统改造竞争性磋商公告",
+   "pubdate": "2026-12-09",
+   "deadline": "",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261209/1315464244631699456.html",
+   "source": "北京银行集中采购管理平台",
+   "channel": "采购动态"
+  },
+  {
+   "title": "关于浙商银行2027年人企历史关联数据服务采购项目供应商寻源公示",
+   "pubdate": "2026-12-08",
+   "deadline": "",
+   "url": "https://ccgp.szcgpt.czbank.com/luban/detail?parentId=700836&articleId=lYDoemOjfFMhTLsYf3JaIw==",
+   "source": "浙商银行数智采购平台",
+   "channel": "非集中采购公告"
+  },
+  {
+   "title": "中国工商银行四川资阳分行2027年度报警监控中心值守服务外包项目招标公告",
+   "pubdate": "2026-12-10",
+   "deadline": "",
+   "url": "https://jc.icbc.com.cn/#/announcementList/2",
+   "source": "工银集采平台",
+   "channel": "招标公告"
+  },
+  {
+   "title": "关于中国工商银行浙江杭州分行配电智慧化安全用电全套系统服务项目的公开招标公告",
+   "pubdate": "2026-12-10",
+   "deadline": "",
+   "url": "https://jc.icbc.com.cn/#/main",
+   "source": "工银集采平台",
+   "channel": "招标公告"
+  },
+  {
+   "title": "广西科联招标中心有限公司 廉政资金溯源平台项目（GXKLG202611104） 招 标 公 告",
+   "pubdate": "2026-12-09",
+   "deadline": "",
+   "url": "https://jc.icbc.com.cn/#/announcementList/2",
+   "source": "工银集采平台",
+   "channel": "招标公告"
+  },
+  {
+   "title": "富媒体内容数据采购项目市场调研公告",
+   "pubdate": "",
+   "deadline": "",
+   "url": "https://bocom-gys.bankcomm.com/espuser/register/noticeDetail",
+   "source": "交通银行智采平台",
+   "channel": "采购公告"
+  }
+ ]
+}

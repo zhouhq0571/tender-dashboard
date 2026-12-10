@@ -1,0 +1,34 @@
+{
+ "run_at": "2026-12-11 05:53:39",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 3,
+   "new_count": 2
+  }
+ ],
+ "new_items": [
+  {
+   "title": "恒丰银行数据中心科技人力外包服务入围项目结果公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/10184309.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "广发银行信用卡中心微信和支付宝服务商集采项目中选结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/10171714.html",
+   "source": "移动支付网"
+  }
+ ]
+}

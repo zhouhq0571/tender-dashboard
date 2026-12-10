@@ -1,0 +1,29 @@
+{
+ "run_at": "20261211_0553",
+ "sources": [
+  {
+   "name": "乐采云兜底-A-浙江冠名机构",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 150,
+   "new_count": 0
+  },
+  {
+   "name": "乐采云兜底-B-轮转城商行:杭州银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 20,
+   "new_count": 1
+  }
+ ],
+ "new_items": [
+  {
+   "title": "杭州银行2026-2028年分布式对象存储软件许可扩容采购项目公开招标公告（杭州银行股份有限公司）",
+   "date": "2026-12-09",
+   "deadline": "2026-12-14",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-B-轮转城商行:杭州银行"
+  }
+ ]
+}

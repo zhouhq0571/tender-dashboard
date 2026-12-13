@@ -223,7 +223,7 @@ def main():
         src = it
         budget, sink = '-', []
         if src.get('budget') and src['budget'] != '-':
-            b = src['budget'] + ('元' if str(src['budget']).endswith('万') else '')
+            b = str(src['budget']) + ('元' if str(src['budget']).endswith('万') else '')  # 2026-12-12 修复：送审台账 budget 为 int 时 TypeError，先 str() 归一
             nb = normalize_budget(b, sink)
             if nb != '-':
                 budget = nb

@@ -1,0 +1,191 @@
+{
+ "run_at": "20261214_0603",
+ "sources": [
+  {
+   "name": "快查-数据×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 2
+  },
+  {
+   "name": "快查-大模型×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 5
+  },
+  {
+   "name": "快查-信创×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-智能体×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-财富×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-托管×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-×理财有限责任公司",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 7,
+   "new_count": 5
+  },
+  {
+   "name": "快查-×信托公司",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 4
+  }
+ ],
+ "new_items": [
+  {
+   "title": "内蒙古银行股份有限公司2026年智能柜台采购项目",
+   "date": "2026-12-13",
+   "deadline": "2026-12-18",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_a04fc6ffc7f1a110072ab0a84f69dce3&type=AllBeacon",
+   "contact": "代理 内蒙古阳光采购服务平台有限责任公司",
+   "source": "快查"
+  },
+  {
+   "title": "内蒙古银行定价管理平台建设项目（内蒙古银行股份有限公司）",
+   "date": "2026-12-13",
+   "deadline": "2026-12-18",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_d83bfc2eb116e7334dccc494576c3a1d&type=AllBeacon",
+   "contact": "代理 内蒙古阳光采购服务平台有限责任公司",
+   "source": "快查"
+  },
+  {
+   "title": "北京银行2026年国际结算及贸易融资系统全面升级项目-存款中心竞争性磋商公告（北京银行股份有限公司）",
+   "date": "2026-12-12",
+   "deadline": "2026-12-17",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_64eda4a4332649fcba63e63c1a7fc262&type=AllBeacon",
+   "contact": "代理 中化商务有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "北京银行2026年国际结算及贸易融资系统全面升级-分布式核心业务系统(贷款)项目竞争性磋商公告（北京银行股份有限公司）",
+   "date": "2026-12-12",
+   "deadline": "2026-12-17",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_df2066ecd5bb4dd89181c3e1d82004b4&type=AllBeacon",
+   "contact": "代理 中化商务有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "宁夏分行信用卡乐分易外呼外包项目招标公告（中国农业银行股份有限公司宁夏回族自治区分行）",
+   "date": "2026-12-12",
+   "deadline": "2026-12-18",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_31c3bd83f34116a8a8a8fbffa4bb39f9&type=AllBeacon",
+   "contact": "代理 宁夏志成时代招标咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "秦皇岛银行石家分行、廊坊分行、保定分行智慧用电运维服务项目招标公告（秦皇岛银行股份有限公司）",
+   "date": "2026-12-12",
+   "deadline": "2026-12-18",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_b72fcaee4f30f406600d8c4e6dd13c1d&type=AllBeacon",
+   "contact": "代理 河北宏信招标有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "北京银行2026年国际结算及贸易融资系统全面升级-分布式核心业务系统(引擎)项目竞争性磋商公告（北京银行股份有限公司）",
+   "date": "2026-12-12",
+   "deadline": "2026-12-17",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_a8991ec44ab04be691f15f7716d6e41d&type=AllBeacon",
+   "contact": "代理 中国通信建设集团有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "关于浙银理财数据治理能力提升采购的招标公告（浙银理财有限责任公司）",
+   "date": "2026-12-11",
+   "deadline": "2026-12-24",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_b8524308e168463097cdfb39dc3f7423&type=AllBeacon",
+   "contact": "代理 公诚管理咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "宁银理财有限责任公司财务管理系统信创改造及功能升级项目供应商征集公告",
+   "date": "2026-12-11",
+   "deadline": "2026-12-25",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_3dc5a16108cd4793968671f016b4b9c5&type=AllBeacon",
+   "contact": "",
+   "source": "快查"
+  },
+  {
+   "title": "北银理财2026-2029年IT基础设施维保服务采购项目竞争性磋商公告（北银理财有限责任公司）",
+   "date": "2026-12-10",
+   "deadline": "2026-12-15",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_fdea891f50b56d371e1de361fb78ed76&type=AllBeacon",
+   "contact": "代理 中化商务有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "北银理财人行金融数据报送项目国产化改造项目竞争性磋商公告（北银理财有限责任公司）",
+   "date": "2026-12-10",
+   "deadline": "2026-12-15",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_4d87d3480d5c569b64f1a36a0bceb185&type=AllBeacon",
+   "contact": "代理 中技国际招标有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "宁银理财有限责任公司2026年AI智能体平台项目供应商二次征集公告",
+   "date": "2026-12-10",
+   "deadline": "2026-12-20",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_249cf3bab6624b3aae22b4851ca08946&type=AllBeacon",
+   "contact": "",
+   "source": "快查"
+  },
+  {
+   "title": "兴宝国际信托有限责任公司运维监控系统建设项目竞争性磋商公告",
+   "date": "2026-12-11",
+   "deadline": "2026-12-18",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_87c7b127a9aeacd23b3c84070beda108&type=AllBeacon",
+   "contact": "代理 中技国际招标有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "建元信托股份有限公司核心业务系统相关模块和运维服务框架协议招标公告",
+   "date": "2026-12-10",
+   "deadline": "2026-12-16",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_d0f663c0fd3407841930f66e679326eb&type=AllBeacon",
+   "contact": "代理 上海资文建设工程咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "中信信托邮件安全网关采购项目-公开招标公告（中信信托有限责任公司）",
+   "date": "2026-12-10",
+   "deadline": "2026-12-28",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_68d2c503d1d04cd48be958f368acb0c0&type=AllBeacon",
+   "contact": "代理 中信国际招标有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "中信信托普惠金融风控系统信创改造项目-公开招标公告（中信信托有限责任公司）",
+   "date": "2026-12-10",
+   "deadline": "2026-12-28",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_aef6857e36ba43018e597508bd9e21b7&type=AllBeacon",
+   "contact": "代理 中信国际招标有限公司",
+   "source": "快查"
+  }
+ ]
+}

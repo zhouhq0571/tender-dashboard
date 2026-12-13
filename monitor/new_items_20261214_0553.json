@@ -1,0 +1,46 @@
+{
+ "run_at": "2026-12-14 05:53:48",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 5,
+   "new_count": 4
+  }
+ ],
+ "new_items": [
+  {
+   "title": "央行公示第9批粤港澳大湾区金融科技跨境创新测试应用，关注内地个人银行流水跨境验证",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/12151025.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "重庆农村商业银行2027年“智能陪练”采购项目公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/11200710.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "绍兴银行2027-2028年度软件开发人力外包服务厂商入围采购项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/11200309.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "兴业银行研发管理项目供应商征集调研公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/11195643.html",
+   "source": "移动支付网"
+  }
+ ]
+}

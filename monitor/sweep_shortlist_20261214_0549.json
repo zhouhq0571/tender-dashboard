@@ -1,0 +1,345 @@
+{
+ "run_at": "20261214_0549",
+ "window": 4,
+ "channels": {
+  "vip_tb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 3,
+   "tail": "OK 3/40 -> subscribe_items_tabbit_20261214_0549.json"
+  },
+  "kc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 16,
+   "tail": " KEEP: 中信信托邮件安全网关采购项目-公开招标公告（中信信托有限责任公司） | 2026-12-28"
+  },
+  "qlsub": {
+   "status": "ok",
+   "files": 2,
+   "kept": 3,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/subscribe_items_20261214_0550.json"
+  },
+  "l1bank": {
+   "status": "ok",
+   "files": 1,
+   "kept": 10,
+   "tail": " KEEP: 富媒体内容数据采购项目市场调研公告 |  | 交通银行智采平台 | https://bocom-gys.bankcomm.com/espuser/register/noticeDetail"
+  },
+  "ccb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 3,
+   "tail": " KEEP: 中国建设银行四川省分行商户专业化及分期业务辅助服务外包整合项目招标公告 | 截止"
+  },
+  "lcy": {
+   "status": "ok",
+   "files": 1,
+   "kept": 2,
+   "tail": " KEEP: 嘉兴银行互联网安全众测服务项目公开招标采购公告（嘉兴银行股份有限公司） | 截止 2026-12-21 | 2026-11-30"
+  },
+  "lecaiyun": {
+   "status": "ok",
+   "files": 1,
+   "kept": 4,
+   "tail": " KEEP: 宁波银行数据脱敏系统结构性脱敏能力增加采购项目招标公告（宁波银行股份有限公司） | 截止 2026-12-16 | 2026-12-09"
+  },
+  "sdicc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 17,
+   "tail": " KEEP: 2026-12-02 [结果公告] AI智能双录信创升级建设项目结果公告"
+  },
+  "sm": {
+   "status": "ok",
+   "files": 1,
+   "kept": 4,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_20261214_0553.json"
+  },
+  "qlsearch": {
+   "status": "ok",
+   "files": 1,
+   "kept": 1,
+   "tail": "qlsearch: 关键词1组 原始20 预筛保留1 -> /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_qlsearch_20261214_0"
+  },
+  "_scope_gate": {
+   "status": "ok",
+   "kept": 30,
+   "blocked": 2
+  },
+  "_biz_gate": {
+   "status": "ok",
+   "kept": 29,
+   "blocked": 1,
+   "sample": [
+    "宁夏分行信用卡乐分易外呼外包项目招标公告（中国农业银行股份有"
+   ]
+  }
+ },
+ "merged": 63,
+ "pre_dedup": 57,
+ "fresh": 29,
+ "items": [
+  {
+   "title": "中国建设银行广东省分行数智易系统信创改造项目供应商公开征集公告",
+   "url": "https://www.qianlima.com/bid-656819310.html",
+   "date": "2026-12-13",
+   "deadline": "",
+   "contact": "",
+   "source": "vip_tb",
+   "origin": "vip_tb"
+  },
+  {
+   "title": "北京银行2026年国际结算及贸易融资系统全面升级-数据仓库系统项目竞争性磋商公告",
+   "url": "https://www.qianlima.com/bid-656723100.html",
+   "date": "2026-12-12",
+   "deadline": "",
+   "contact": "",
+   "source": "vip_tb",
+   "origin": "vip_tb"
+  },
+  {
+   "title": "内蒙古银行股份有限公司2026年智能柜台采购项目",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_a04fc6ffc7f1a110072ab0a84f69dce3&type=AllBeacon",
+   "date": "2026-12-13",
+   "deadline": "2026-12-18",
+   "contact": "代理 内蒙古阳光采购服务平台有限责任公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "内蒙古银行定价管理平台建设项目（内蒙古银行股份有限公司）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_d83bfc2eb116e7334dccc494576c3a1d&type=AllBeacon",
+   "date": "2026-12-13",
+   "deadline": "2026-12-18",
+   "contact": "代理 内蒙古阳光采购服务平台有限责任公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "北京银行2026年国际结算及贸易融资系统全面升级项目-存款中心竞争性磋商公告（北京银行股份有限公司）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_64eda4a4332649fcba63e63c1a7fc262&type=AllBeacon",
+   "date": "2026-12-12",
+   "deadline": "2026-12-17",
+   "contact": "代理 中化商务有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "北京银行2026年国际结算及贸易融资系统全面升级-分布式核心业务系统(贷款)项目竞争性磋商公告（北京银行股份有限公司）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_df2066ecd5bb4dd89181c3e1d82004b4&type=AllBeacon",
+   "date": "2026-12-12",
+   "deadline": "2026-12-17",
+   "contact": "代理 中化商务有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "秦皇岛银行石家分行、廊坊分行、保定分行智慧用电运维服务项目招标公告（秦皇岛银行股份有限公司）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_b72fcaee4f30f406600d8c4e6dd13c1d&type=AllBeacon",
+   "date": "2026-12-12",
+   "deadline": "2026-12-18",
+   "contact": "代理 河北宏信招标有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "北京银行2026年国际结算及贸易融资系统全面升级-分布式核心业务系统(引擎)项目竞争性磋商公告（北京银行股份有限公司）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_a8991ec44ab04be691f15f7716d6e41d&type=AllBeacon",
+   "date": "2026-12-12",
+   "deadline": "2026-12-17",
+   "contact": "代理 中国通信建设集团有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "关于浙银理财数据治理能力提升采购的招标公告（浙银理财有限责任公司）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_b8524308e168463097cdfb39dc3f7423&type=AllBeacon",
+   "date": "2026-12-11",
+   "deadline": "2026-12-24",
+   "contact": "代理 公诚管理咨询有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "宁银理财有限责任公司财务管理系统信创改造及功能升级项目供应商征集公告",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_3dc5a16108cd4793968671f016b4b9c5&type=AllBeacon",
+   "date": "2026-12-11",
+   "deadline": "2026-12-25",
+   "contact": "",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "兴宝国际信托有限责任公司运维监控系统建设项目竞争性磋商公告",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_87c7b127a9aeacd23b3c84070beda108&type=AllBeacon",
+   "date": "2026-12-11",
+   "deadline": "2026-12-18",
+   "contact": "代理 中技国际招标有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "中国邮政储蓄银行股份有限公司沈阳市分行文萃路支行拟迁新址智能化设备采购项目招标公告",
+   "url": "https://cg.psbc.com/cms/default/webfile/1ywgg2/20261211/1316094342531645440.html",
+   "date": "2026-12-11",
+   "deadline": "",
+   "contact": "",
+   "source": "中国邮政储蓄银行邮银易采平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "北京银行2026年国际结算及贸易融资系统全面升级项目-存款中心竞争性磋商公告",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261212/1316420924156674048.html",
+   "date": "2026-12-12",
+   "deadline": "",
+   "contact": "",
+   "source": "北京银行集中采购管理平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "北京银行2026年国际结算及贸易融资系统全面升级-分布式核心业务系统（贷款）项目竞争性磋商公告",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261212/1316418018862956544.html",
+   "date": "2026-12-12",
+   "deadline": "",
+   "contact": "",
+   "source": "北京银行集中采购管理平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "北京银行2026年国际结算及贸易融资系统全面升级-分布式核心业务系统（引擎）项目竞争性磋商公告",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261212/1316377683881361408.html",
+   "date": "2026-12-12",
+   "deadline": "",
+   "contact": "",
+   "source": "北京银行集中采购管理平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "北京银行2026年国际结算及贸易融资系统全面升级-数据仓库系统项目竞争性磋商公告",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261211/1316190780267692032.html",
+   "date": "2026-12-11",
+   "deadline": "",
+   "contact": "",
+   "source": "北京银行集中采购管理平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "北京银行2026年公司客户管理平台—对公营销拓客类系统收敛项目竞争性磋商公告",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261211/1316182065489641472.html",
+   "date": "2026-12-11",
+   "deadline": "",
+   "contact": "",
+   "source": "北京银行集中采购管理平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "北京银行2026年国际业务处理系统反洗钱及制裁合规项目竞争性磋商公告",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261211/1316180961221672960.html",
+   "date": "2026-12-11",
+   "deadline": "",
+   "contact": "",
+   "source": "北京银行集中采购管理平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "北京银行2026年零售网贷平台优化—隐私计算平台项目竞争性磋商公告",
+   "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261211/1316178790732267520.html",
+   "date": "2026-12-11",
+   "deadline": "",
+   "contact": "",
+   "source": "北京银行集中采购管理平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "中国工商银行安徽省分行报警监控应急管理中心外包项目重新招标",
+   "url": "https://jc.icbc.com.cn/#/announcementList/2",
+   "date": "2026-12-11",
+   "deadline": "",
+   "contact": "",
+   "source": "工银集采平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "宁波银行股份有限公司嘉兴分行2027-2028年度前台接待及驾驶服务外包项目召集公告",
+   "url": "https://www.kuaicha365.com/",
+   "date": "2026-12-11",
+   "deadline": "2026-12-22",
+   "contact": "",
+   "source": "快查",
+   "origin": "lcy"
+  },
+  {
+   "title": "宁波银行股份有限公司嘉兴分行2027-2028年度前台接待及驾驶服务外包项目召集公告",
+   "url": "https://www.kuaicha365.com/?n=ccgp_daqih_8181_0d815ef8cfbd5061e01ef9047ef5f2da",
+   "date": "2026-12-11",
+   "deadline": "2026-12-22",
+   "contact": "",
+   "source": "快查",
+   "origin": "lecaiyun"
+  },
+  {
+   "title": "网络及云桌面等设备年度维保服务采购候选人公示",
+   "url": "https://www.sdicc.com.cn/cgxx/zbhxrDetail?bdGuid=8bbfd32a-82d9-4c05-a730-0fcf0917e188&guid=37d6d14d-79d6-4296-b644-7c6c87a2095a-0",
+   "date": "2026-12-11",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  },
+  {
+   "title": "增值税管理系统2026年度维护服务候选人公示",
+   "url": "https://www.sdicc.com.cn/cgxx/zbhxrDetail?bdGuid=fcb5f5c1-c6bc-451e-877d-bd8b0ddfd403&guid=53c4dafe-4fb2-4a25-b8ca-d90d0eaf818c-0",
+   "date": "2026-12-11",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  },
+  {
+   "title": "央行公示第9批粤港澳大湾区金融科技跨境创新测试应用，关注内地个人银行流水跨境验证",
+   "url": "https://www.mpaypass.com.cn/news/202612/12151025.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "重庆农村商业银行2027年“智能陪练”采购项目公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/11200710.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "绍兴银行2027-2028年度软件开发人力外包服务厂商入围采购项目中标候选人公示",
+   "url": "https://www.mpaypass.com.cn/news/202612/11200309.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "兴业银行研发管理项目供应商征集调研公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/11195643.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "恒丰银行股份有限公司发布恒丰银行智算管理平台项目采购公告( 智能体 在正文中 )",
+   "url": "https://www.qianlima.com/bid-656834803.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "qlsearch",
+   "origin": "qlsearch"
+  }
+ ]
+}

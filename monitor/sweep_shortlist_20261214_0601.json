@@ -1,0 +1,81 @@
+{
+ "run_at": "20261214_0601",
+ "window": 4,
+ "channels": {
+  "vip_tb": {
+   "status": "rc2",
+   "files": 0,
+   "kept": 0,
+   "tail": "LOGIN_WINDOW 人工窗口超时，本通道跳过（其余8通道保底）"
+  },
+  "kc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 16,
+   "tail": " KEEP: 中信信托邮件安全网关采购项目-公开招标公告（中信信托有限责任公司） | 2026-12-28"
+  },
+  "qlsub": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/subscribe_items_20261214_0604.json"
+  },
+  "l1bank": {
+   "status": "ok",
+   "files": 1,
+   "kept": 10,
+   "tail": " KEEP: 富媒体内容数据采购项目市场调研公告 |  | 交通银行智采平台 | https://bocom-gys.bankcomm.com/espuser/register/noticeDetail"
+  },
+  "ccb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 3,
+   "tail": " KEEP: 中国建设银行四川省分行商户专业化及分期业务辅助服务外包整合项目招标公告 | 截止"
+  },
+  "lcy": {
+   "status": "ok",
+   "files": 1,
+   "kept": 2,
+   "tail": " KEEP: 嘉兴银行互联网安全众测服务项目公开招标采购公告（嘉兴银行股份有限公司） | 截止 2026-12-21 | 2026-11-30"
+  },
+  "lecaiyun": {
+   "status": "ok",
+   "files": 1,
+   "kept": 3,
+   "tail": " KEEP: 宁波银行数据脱敏系统结构性脱敏能力增加采购项目招标公告（宁波银行股份有限公司） | 截止 2026-12-16 | 2026-12-09"
+  },
+  "sdicc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 17,
+   "tail": " KEEP: 2026-12-02 [结果公告] AI智能双录信创升级建设项目结果公告"
+  },
+  "sm": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_20261214_0607.json"
+  },
+  "qlsearch": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "qlsearch: 关键词1组 原始20 预筛保留0 -> /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_qlsearch_20261214_0"
+  },
+  "_scope_gate": {
+   "status": "ok",
+   "kept": 0,
+   "blocked": 0
+  },
+  "_biz_gate": {
+   "status": "ok",
+   "kept": 0,
+   "blocked": 0,
+   "sample": []
+  }
+ },
+ "merged": 51,
+ "pre_dedup": 48,
+ "fresh": 0,
+ "items": []
+}

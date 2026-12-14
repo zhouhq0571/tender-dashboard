@@ -1,0 +1,100 @@
+{
+ "run_at": "20261215_0554",
+ "sources": [
+  {
+   "name": "乐采云-项目采购公告",
+   "mode": "fetch",
+   "status": "waf_blocked",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "乐采云WAF兜底-快查API定向补",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 96,
+   "new_count": 7,
+   "quota_calls": 6,
+   "window_days": 15
+  }
+ ],
+ "new_items": [
+  {
+   "title": "浙江中瑞工程管理有限公司关于湖州银行2026年度大数据平台底座软件采购项目的公开招标公告（湖州银行股份有限公司）",
+   "pubdate": "2026-12-09",
+   "deadline": "2026-12-29",
+   "url": "https://www.kuaicha365.com/?n=ccgp_lecaiyun_2051000015604159",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采",
+   "method": "公开招标",
+   "budget": 250.0,
+   "url_id": "ccgp_lecaiyun_2051000015604159"
+  },
+  {
+   "title": "温州银行股份有限公司关于应用数据动态脱敏系统项目采购公开招标公告",
+   "pubdate": "2026-12-14",
+   "deadline": "2026-12-22",
+   "url": "https://www.kuaicha365.com/?n=ccgp_wzban_airw_6c4027410efe24edf27d17b2f9bc1069",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_wzban_airw_6c4027410efe24edf27d17b2f9bc1069"
+  },
+  {
+   "title": "宁波银行2026年基础软件(东方通)正版化授权采购项目招标公告（宁波银行股份有限公司）",
+   "pubdate": "2026-12-14",
+   "deadline": "2026-12-21",
+   "url": "https://www.kuaicha365.com/?n=ccgp_jincaiwang_6f790f9bd24f43cfa4d89dfe341a40a5",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_jincaiwang_6f790f9bd24f43cfa4d89dfe341a40a5"
+  },
+  {
+   "title": "2026年基础软件(东方通)正版化授权采购招标公告（宁波银行股份有限公司）",
+   "pubdate": "2026-12-14",
+   "deadline": "2026-12-21",
+   "url": "https://www.kuaicha365.com/?n=ccgp_jincaiwang_14d5c9650ad6496d937c4fcfdd3b43f7",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_jincaiwang_14d5c9650ad6496d937c4fcfdd3b43f7"
+  },
+  {
+   "title": "宁波银行股份有限公司衢州分行智能客服系统开发项目供应商召集公告",
+   "pubdate": "2026-12-14",
+   "deadline": "2026-12-24",
+   "url": "https://www.kuaicha365.com/?n=ccgp_jincaiwang_dca0b9ea5c9c45fb8c3dbb79a37494d9",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_jincaiwang_dca0b9ea5c9c45fb8c3dbb79a37494d9"
+  },
+  {
+   "title": "宁波银行数据脱敏系统结构性脱敏能力增加项目招标公告（宁波银行股份有限公司）",
+   "pubdate": "2026-12-09",
+   "deadline": "2026-12-16",
+   "url": "https://www.kuaicha365.com/?n=ccgp_jincaiwang_102ebfe2dcf34de7915f4edfa08894eb",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_jincaiwang_102ebfe2dcf34de7915f4edfa08894eb"
+  },
+  {
+   "title": "宁波银行数据脱敏系统结构性脱敏能力增加采购项目招标公告（宁波银行股份有限公司）",
+   "pubdate": "2026-12-09",
+   "deadline": "2026-12-16",
+   "url": "https://www.kuaicha365.com/?n=ccgp_jincaiwang_f8a93375d34444b996ba0f172d846d4a",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_jincaiwang_f8a93375d34444b996ba0f172d846d4a"
+  }
+ ]
+}

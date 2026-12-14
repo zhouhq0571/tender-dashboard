@@ -1,0 +1,81 @@
+{
+ "run_at": "20261215_0557",
+ "window": 3,
+ "channels": {
+  "vip_tb": {
+   "status": "rc2",
+   "files": 0,
+   "kept": 0,
+   "tail": "LOGIN_WINDOW 人工窗口超时，本通道跳过（其余8通道保底）"
+  },
+  "kc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 14,
+   "tail": " KEEP: 北银理财营销物料采购项目竞争性磋商公告（北银理财有限责任公司） | 2026-12-21"
+  },
+  "qlsub": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/subscribe_items_20261215_0600.json"
+  },
+  "l1bank": {
+   "status": "ok",
+   "files": 1,
+   "kept": 4,
+   "tail": " KEEP: 总行员工餐卡引入第三方外卖平台渠道项目招标公告 |  | 交通银行智采平台 | https://bocom-gys.bankcomm.com/espuser/register/noticeDetail"
+  },
+  "ccb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 5,
+   "tail": " KEEP: 2026年度系统迭代优化、新产品、风险管理、代理人管理系统建设项目-数据类系统部分采购（第三次）招标公告 | 截止"
+  },
+  "lcy": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "  乐采云兜底-B-轮转城商行:绍兴银行: ok 共14条 keep0"
+  },
+  "lecaiyun": {
+   "status": "ok",
+   "files": 1,
+   "kept": 7,
+   "tail": " KEEP: 宁波银行数据脱敏系统结构性脱敏能力增加采购项目招标公告（宁波银行股份有限公司） | 截止 2026-12-16 | 2026-12-09"
+  },
+  "sdicc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 17,
+   "tail": " KEEP: 2026-12-02 [结果公告] AI智能双录信创升级建设项目结果公告"
+  },
+  "sm": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_20261215_0603.json"
+  },
+  "qlsearch": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "qlsearch: 关键词1组 原始20 预筛保留0 -> /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_qlsearch_20261215_0"
+  },
+  "_scope_gate": {
+   "status": "ok",
+   "kept": 0,
+   "blocked": 0
+  },
+  "_biz_gate": {
+   "status": "ok",
+   "kept": 0,
+   "blocked": 0,
+   "sample": []
+  }
+ },
+ "merged": 47,
+ "pre_dedup": 43,
+ "fresh": 0,
+ "items": []
+}

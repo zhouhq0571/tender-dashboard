@@ -238,10 +238,32 @@ def main():
         region, province = geo(comp)
         # 查重（2026-12-04 修复：整批中断→单条跳过+说明；"（二次）/（第二次）"为新一轮采购，
         # 与首轮并行保留是既定先例（北京银行掌上银行家先例），不算重复）
-        core = re.sub(r'\s+', '', proj)[:12]
+        # 2026-12-14 修复：先剥招标单位名前缀再取 core。宁银理财案例——
+        # 新条目「宁银理财有限责任公司 2026年AI智能体平台项目」 vs 板上「2026年AI智能体平台项目供应商二次征集」，
+        # 带前缀取 core 导致互不含、查重漏命中（同公告双通道标题不一致上板两条，周老师抓包）。
+        # 2026-12-14 修复（宁银理财双通道同公告漏命中事故）：比对前先剥招标单位名前缀
+        # 及法人后缀，再双向包含（≥6字），消除「带不带公司名前缀」标题差异造成的漏判。
+        _LEGAL_TAILS = ('有限责任公司', '股份有限公司', '有限公司', '集团', '公司')
+        def _strip_comp(name, comp):
+            n = re.sub(r'\s+', '', name or '')
+            c = re.sub(r'\s+', '', comp or '')
+            if c and n.startswith(c):
+                n = n[len(c):]
+                for _suf in _LEGAL_TAILS:
+                    if n.startswith(_suf):
+                        n = n[len(_suf):]
+                        break
+            return n
+        _pp = _strip_comp(proj, comp)
+        core = _pp[:12]
         core_base = re.sub(r'(（|\()?(二次|第二次)(）|\))?$', '', core)
         is_second = ('二次' in proj) or ('第二次' in proj)
-        dup = any(core_base in p['project'].replace(' ', '') for p in ps)
+        dup = False
+        for _p in ps:
+            _bp = _strip_comp(_p['project'], _p.get('company') or '')
+            if len(core_base) >= 6 and len(_bp) >= 6 and (core_base in _bp or _bp in _pp):
+                dup = True
+                break
         if dup and not is_second:
             it['status'] = '不纳入'
             it['decision'] = f"【候选决策 {a.batch}】{d['push_no']}不纳入（系统查重：板上已有相似项目，自动降级不入）"

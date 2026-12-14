@@ -115,8 +115,11 @@ for r in rows:
         drops.append((r['project'][:24], f'已过期 {r["bid_deadline"]}')); continue
     org = normalize_company((r.get('org_raw') or '').strip())
     verdict, reason = company_board_scope(org)
-    if verdict != 'ok':
+    if verdict == 'block':
         drops.append((r['project'][:24], f'机构范围[{verdict}]: {org[:16]}')); continue
+    # 2026-12-14 周老师钦定：warn（机构类型未确认）不再静默剔除，转送决策组件由周老师裁决，
+    # 避免"新型机构漏板"（如绿色交易所类金融基础设施）。block 仍硬剔。
+    r['_scope_warn'] = (verdict == 'warn', reason)
     proj_full = r['project'] + (r.get('parent_project') or '')
     hit = [k for k in BIZ_EXCLUDE if k in proj_full]
     if hit:
@@ -185,6 +188,8 @@ for g in merged:
         'url': base.get('source_url') or '', 'source': '千里马招标网',
         'status': '待确认', 'batch': _a.date, 'date': _a.date,
         'pkgs': len(g),
+        # warn 机构带裁决说明进决策组件（周老师 2026-12-14 钦定）
+        **({'note': f'机构范围待裁决：{base.get("_scope_warn")[1]}'} if base.get('_scope_warn') and base['_scope_warn'][0] else {}),
     })
 
 # push_no 日内全局递增（2026-12-03 固化：同日内多批共享编号空间，防草稿/决策跨批串号）。

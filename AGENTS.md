@@ -70,3 +70,10 @@
 - 事故档：决策执行器 11-19/12-01 两次"根治"只修表象（超时/重试/轮询），12-03 被抓包单跑 282 万 input token、43 次工具调用、15 分钟——根因是架构违反本原则。decide_exec.py 落地后模型≤2 次调用。
 - 新增确定性管线时，先写脚本再配 Automation；Automation prompt 一律"一条命令+回传结果"模式。
 - 周老师 2026-12-03 记大过一次；再犯同类（模型搬砖式执行器、无预算裸跑），按下岗与索赔条款执行。
+
+## ④、待裁决上板项目一律走决策组件（2026-12-14 11:01 周老师钦定）
+
+任何来源（JSONL 批次、sweep、直链、unsure 条目）判别后**要上板的在招项目**，凡不能自动定夺的（疑似重复/机构范围 warn/口径 unsure），**一律写入 pending_candidates.json（status=待确认）并重建 decide.html 部署**，由周老师在决策组件点选——禁止只打印/只在汇报里提，防止漏裁决。
+
+- 已代码化：`tools/jsonl_board_filter.py` 对 `company_board_scope` 的 warn 从"静默剔除"改为"转送决策组件"（note 带裁决原因）；block 仍硬剔。判断标准：同一件事第二次做就必须脚本化。
+- 消费链：filter/sweep 写 pending → build_decide_page.py → bump_version.py → safe_deploy.sh → 哈希比对；周报侧 unsure 类（不上板的）走另一通道（见周报工作区 AGENTS.md）。

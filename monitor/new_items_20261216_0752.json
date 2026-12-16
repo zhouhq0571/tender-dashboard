@@ -1,0 +1,76 @@
+{
+ "run_at": "2026-12-16 07:52:06",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 9
+  }
+ ],
+ "new_items": [
+  {
+   "title": "重庆银行数字人民币系统2026年信创及优化改造招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/15183155.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "浦发银行数字人民币硬件钱包采购招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/15182951.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "农行河北省分行全省商户收单业务外包项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/15181921.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "兴业银行南昌分行2027年零售收单业务项目供应商征集公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/15181532.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "兴业银行合肥分行2027年第三方合作收单机构项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/15181251.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "中国银行河北省分行银行卡收单业务外包服务采购项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/15173743.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "中国光大银行智能体构建与运行平台新建项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/15164628.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "浦发银行2027-2030年度数据智能分析服务外协框架入围供应商项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/15164237.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "1又一家支付机构或将退出市场！爱心支付公告业务停止",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/15110022.html",
+   "source": "移动支付网"
+  }
+ ]
+}

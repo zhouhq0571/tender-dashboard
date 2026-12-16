@@ -1,0 +1,78 @@
+{
+ "run_at": "20261217_0554",
+ "sources": [
+  {
+   "name": "乐采云-项目采购公告",
+   "mode": "fetch",
+   "status": "waf_blocked",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "乐采云WAF兜底-快查API定向补",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 73,
+   "new_count": 5,
+   "quota_calls": 6,
+   "window_days": 15
+  }
+ ],
+ "new_items": [
+  {
+   "title": "浙江中瑞工程管理有限公司关于湖州银行2026年度大数据平台底座软件采购项目的公开招标公告（湖州银行股份有限公司）",
+   "pubdate": "2026-12-09",
+   "deadline": "2026-12-29",
+   "url": "https://www.kuaicha365.com/?n=ccgp_lecaiyun_2051000015604159",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采",
+   "method": "公开招标",
+   "budget": 250.0,
+   "url_id": "ccgp_lecaiyun_2051000015604159"
+  },
+  {
+   "title": "温州银行股份有限公司关于人脸识别系统改造(2026年)采购公开招标公告",
+   "pubdate": "2026-12-14",
+   "deadline": "2026-12-22",
+   "url": "https://www.kuaicha365.com/?n=ccgp_wzcbc_nmto_70637956f9fc7cea23c35f436a222de5",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_wzcbc_nmto_70637956f9fc7cea23c35f436a222de5"
+  },
+  {
+   "title": "关于杭州银行2026年电子式国债系统(信创版)采购项目的公开招标公告（杭州银行股份有限公司）",
+   "pubdate": "2026-12-16",
+   "deadline": "2026-12-23",
+   "url": "https://www.kuaicha365.com/?n=ccgp_zhongguozbfwpt_code_6a15fd2c4cd576f9746e30120f495771",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": 190.0,
+   "url_id": "ccgp_zhongguozbfwpt_code_6a15fd2c4cd576f9746e30120f495771"
+  },
+  {
+   "title": "宁波银行2026年基础软件(东方通)正版化授权采购项目招标公告（宁波银行股份有限公司）",
+   "pubdate": "2026-12-14",
+   "deadline": "2026-12-21",
+   "url": "https://www.kuaicha365.com/?n=ccgp_jincaiwang_6f790f9bd24f43cfa4d89dfe341a40a5",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_jincaiwang_6f790f9bd24f43cfa4d89dfe341a40a5"
+  },
+  {
+   "title": "2026年基础软件(东方通)正版化授权采购招标公告（宁波银行股份有限公司）",
+   "pubdate": "2026-12-14",
+   "deadline": "2026-12-21",
+   "url": "https://www.kuaicha365.com/?n=ccgp_jincaiwang_14d5c9650ad6496d937c4fcfdd3b43f7",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_jincaiwang_14d5c9650ad6496d937c4fcfdd3b43f7"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "run_at": "2026-12-17 05:54:40",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 5,
+   "new_count": 3
+  }
+ ],
+ "new_items": [
+  {
+   "title": "邮储银行青海省分行智能收银设备采购项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/16193007.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "建行山东省分行2027-2028年第三方支付权益服务项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/16165649.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "四川银行巴中分行2027年联合收单商户拓展服务采购项目磋商公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/16165414.html",
+   "source": "移动支付网"
+  }
+ ]
+}

@@ -493,7 +493,11 @@ echo "✅ 版本: $VERSION, 项目数: $PROJECTS"
 
 # 步骤4.5: 版本号单调递增守卫（2026-09-28 新增，根治 v273→v271 回退故障）
 # 回退保护：待部署版本必须大于线上（origin/gh-pages）当前版本，否则中止
+# 2026-12-17 加固：组件路径(code执行器)下裸 git fetch 曾挂起无超时。BatchMode/ConnectTimeout
+# 令其快速失败——取不到线上版本时按既有降级口径跳过单调检查，绝不允许挂起吞掉整轮部署。
 echo "📝 步骤4.5: 版本号单调递增检查..."
+export GIT_TERMINAL_PROMPT=0
+export GIT_SSH_COMMAND="ssh -o BatchMode=yes -o ConnectTimeout=8"
 REMOTE_VER=$(git fetch origin gh-pages --quiet 2>/dev/null && git show origin/gh-pages:index.html 2>/dev/null | python3 -c "
 import re, sys
 m = re.search(r'\"version\"\s*:\s*\"v(\d+)\"', sys.stdin.read())

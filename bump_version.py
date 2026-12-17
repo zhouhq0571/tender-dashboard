@@ -31,11 +31,18 @@ def read_version_from_html(html: str):
 def remote_version() -> int:
     """取 origin/gh-pages 上的版本号（取不到返回 0）"""
     try:
-        subprocess.run(['git', 'fetch', 'origin', 'gh-pages', '--quiet'], cwd='/Users/zhouhq/Documents/kimi/workspace/bidding-daily', timeout=60)
+        # 2026-12-17 根治：code 执行器环境（组件 submit 路径）git fetch 曾挂起超 60s 致 bump 被
+        # 外层超时强杀（16:29 "未部署"事故）。BatchMode+ConnectTimeout 让 ssh 无 agent/网络异常时
+        # 快速失败（远程取不到版本时本函数本来就降级返回 0=用本地版本，安全），不再挂起。
+        _env = {'GIT_TERMINAL_PROMPT': '0',
+                'GIT_SSH_COMMAND': 'ssh -o BatchMode=yes -o ConnectTimeout=8'}
+        import os as _os
+        env = dict(_os.environ); env.update(_env)
+        subprocess.run(['git', 'fetch', 'origin', 'gh-pages', '--quiet'], cwd='/Users/zhouhq/Documents/kimi/workspace/bidding-daily', timeout=20, env=env)
         out = subprocess.run(
             ['git', 'show', 'origin/gh-pages:index.html'],
             cwd='/Users/zhouhq/Documents/kimi/workspace/bidding-daily',
-            capture_output=True, timeout=30).stdout.decode('utf-8', 'ignore')
+            capture_output=True, timeout=15, env=env).stdout.decode('utf-8', 'ignore')
         v = read_version_from_html(out)
         return int(re.search(r'(\d+)', v).group(1)) if v else 0
     except Exception:

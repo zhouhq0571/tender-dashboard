@@ -8829,15 +8829,18 @@
     "deadline": "2026-12-22",
     "method": "公开招标",
     "contact": "联系人 周女士0579-8900582；电话 0579-890058254；邮箱 zhouqian_zj@bank-of-china.com",
-    "tags": "金市/资金/同业",
-    "suggestion": "建议投标",
+    "tags": "公司金融",
+    "suggestion": "⭐ ★★☆ 建议投标",
     "url": "https://www.qianlima.com/bid-658077512.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-17",
     "date": "2026-12-17",
     "pkgs": 1,
-    "push_no": 14
+    "push_no": 14,
+    "board_id": 199,
+    "decided_at": "2026-12-17 16:20",
+    "decision": "【候选决策 2026-12-17】14纳入"
   },
   {
     "company": "中国邮政储蓄银行股份有限公司信用卡中心",
@@ -8850,11 +8853,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-658054968.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-17",
     "date": "2026-12-17",
     "pkgs": 1,
-    "push_no": 15
+    "push_no": 15,
+    "decided_at": "2026-12-17 16:20",
+    "decision": "【候选决策 2026-12-17】15不纳入"
   },
   {
     "company": "兴业银行",
@@ -8867,12 +8872,14 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-658025595.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-17",
     "date": "2026-12-17",
     "pkgs": 1,
     "push_no": 16,
-    "note": "原文预算0.03万元疑为单价口径，已置「-」待公告核实；订阅内容为CDP软件原厂订阅服务"
+    "note": "原文预算0.03万元疑为单价口径，已置「-」待公告核实；订阅内容为CDP软件原厂订阅服务",
+    "decided_at": "2026-12-17 16:20",
+    "decision": "【候选决策 2026-12-17】16不纳入"
   },
   {
     "company": "北京银行股份有限公司信用卡中心",
@@ -8885,11 +8892,13 @@
     "suggestion": "可关注",
     "url": "https://www.qianlima.com/bid-658009195.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-17",
     "date": "2026-12-17",
     "pkgs": 1,
-    "push_no": 17
+    "push_no": 17,
+    "decided_at": "2026-12-17 16:20",
+    "decision": "【候选决策 2026-12-17】17不纳入"
   },
   {
     "company": "广元市贵商村镇银行",
@@ -8902,11 +8911,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-658008879.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-17",
     "date": "2026-12-17",
     "pkgs": 1,
-    "push_no": 18
+    "push_no": 18,
+    "decided_at": "2026-12-17 16:20",
+    "decision": "【候选决策 2026-12-17】18不纳入"
   },
   {
     "company": "中国邮政储蓄银行股份有限公司四川省分行",
@@ -8915,15 +8926,18 @@
     "deadline": "2026-12-21",
     "method": "其他",
     "contact": "联系人 罗雨曦；电话 028-88619838；邮箱 scyccgb@qq.com；代理 四川公众项目咨询管理有限公司",
-    "tags": "其他",
-    "suggestion": "建议投标",
+    "tags": "公司金融",
+    "suggestion": "⭐ ★★☆ 建议投标",
     "url": "https://www.qianlima.com/bid-657939791.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-17",
     "date": "2026-12-17",
     "pkgs": 1,
-    "push_no": 19
+    "push_no": 19,
+    "board_id": 200,
+    "decided_at": "2026-12-17 16:20",
+    "decision": "【候选决策 2026-12-17】19纳入"
   },
   {
     "company": "四川银行",
@@ -8936,11 +8950,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-657884420.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-17",
     "date": "2026-12-17",
     "pkgs": 1,
-    "push_no": 20
+    "push_no": 20,
+    "decided_at": "2026-12-17 16:20",
+    "decision": "【候选决策 2026-12-17】20不纳入"
   },
   {
     "company": "汉口银行",
@@ -8953,11 +8969,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-657183321.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-17",
     "date": "2026-12-17",
     "pkgs": 1,
-    "push_no": 21
+    "push_no": 21,
+    "decided_at": "2026-12-17 16:20",
+    "decision": "【候选决策 2026-12-17】21不纳入"
   },
   {
     "company": "汉口银行",
@@ -8984,15 +9002,18 @@
     "deadline": "2026-12-25",
     "method": "公开招标",
     "contact": "电话 0574-87821427",
-    "tags": "其他",
-    "suggestion": "建议投标",
+    "tags": "财富管理",
+    "suggestion": "👀 ★☆☆ 可关注",
     "url": "https://www.qianlima.com/bid-657576450.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-17",
     "date": "2026-12-17",
     "pkgs": 1,
-    "push_no": 23
+    "push_no": 23,
+    "board_id": 201,
+    "decided_at": "2026-12-17 16:20",
+    "decision": "【候选决策 2026-12-17】23纳入"
   },
   {
     "company": "北京银行",
@@ -9002,14 +9023,17 @@
     "method": "竞争性磋商",
     "contact": "联系人 桑思文 杨洋 张磊 吴运锋 牟；电话 18311130746；邮箱 wangyuj.zgtj@chinaccs.cn；代理 中国通信建设集团有限公司",
     "tags": "财富管理",
-    "suggestion": "建议投标",
+    "suggestion": "⭐ ★★☆ 建议投标",
     "url": "https://www.qianlima.com/bid-656896108.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-17",
     "date": "2026-12-17",
     "pkgs": 1,
-    "push_no": 24
+    "push_no": 24,
+    "board_id": 202,
+    "decided_at": "2026-12-17 16:20",
+    "decision": "【候选决策 2026-12-17】24纳入"
   },
   {
     "company": "自贡银行",
@@ -9022,10 +9046,12 @@
     "suggestion": "可关注",
     "url": "https://www.qianlima.com/bid-657949215.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-17",
     "date": "2026-12-17",
     "pkgs": 3,
-    "push_no": 25
+    "push_no": 25,
+    "decided_at": "2026-12-17 16:20",
+    "decision": "【候选决策 2026-12-17】25不纳入"
   }
 ]

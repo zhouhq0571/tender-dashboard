@@ -300,9 +300,14 @@ def main():
     widget_ok = False
     version = ''
     if not a.dry:
-        r = subprocess.run([sys.executable, 'bump_version.py'], cwd=root, capture_output=True, text=True, timeout=60)
+        r = subprocess.run([sys.executable, 'bump_version.py'], cwd=root, capture_output=True, text=True, timeout=120)
         if r.returncode != 0:
             fixes.append('bump_version 失败: ' + (r.stderr or '')[:200])
+        # 版本号取自 bump 输出（"新版本: vXXX"只出现在 bump_version.py 输出里，safe_deploy
+        # 步骤4只打 "版本: vXXX"——旧正则搜 safe_deploy 输出恒不匹配，version 恒空串，
+        # 连带 widget_ok 误报 false，12-17 实证根治）
+        mv = re.search(r'新版本: (v\d+)', r.stdout)
+        version = mv.group(1) if mv else ''
         # bump 先于烘焙：脸/决策页上的"看板 vXXX"必须是部署后的新版本（旧顺序脸永远滞后一版）
         r = subprocess.run([sys.executable, 'build_decide_page.py'], cwd=root, capture_output=True, text=True, timeout=180)
         if r.returncode != 0:
@@ -310,9 +315,7 @@ def main():
             print('__ARTIFACT__' + json.dumps({'错误': 'build_decide_page 失败', '修正说明': fixes}, ensure_ascii=False))
             sys.exit(3)
         r = subprocess.run(['bash', 'safe_deploy.sh'], cwd=root, capture_output=True, text=True, timeout=900)
-        mv = re.search(r'新版本: (v\d+)', r.stdout)
         deployed = '部署完成并已验证' in r.stdout
-        version = mv.group(1) if mv else ''
         if not deployed:
             fixes.append('部署未通过线上核验: ' + (r.stdout or '')[-200:])
         # 部署后复读组件脸（幂等重烘焙一次再断言）：版本与待确认数必须与事实一致，不一致即失败上报

@@ -54,11 +54,13 @@
 | 10 | 11-25 12:49 看板白屏"清零"近 7 小时（v448-v451 连续四版损坏）+ 决策任务假"执行中"206 分钟 | ①凌晨主任务全量重写 HTML 产出 JS 语法损坏文件（try 缺 catch），safe_deploy 文件级检查（hash/字段/正则）发现不了语法错，连过四道部署；②Widget 进度面板只靠 onStatusChange 收口，状态机漏态即永久"执行中"（结果其实已回显） | safe_deploy.sh 新增步骤3.6 **渲染硬闸**（Playwright 实测：无 pageerror+统计=项目数+表格行=项目数，不过即中止部署；v449 反向测试实证拦截）；Widget onDataChange 收结果即强制 stopProgress(true) 兜底 |
 | 11 | 12-17 09:59 组件 submit 决策执行"未部署"：步骤3.6 Playwright 缺失静默降级"不阻塞"、步骤3.7 硬失败中止，同一脚本两道闸口径分裂；组件路径（code 执行器 automation_36a68632）python3 无 playwright | 渲染闸用裸 python3 未锚定解释器 | safe_deploy.sh 顶部 PY_RENDER 统一解析（python3→托管 venv 回退），3.6/3.7 共用，解析不到即明确报错；正反测试实证 |
 | 12 | 12-17 16:29 组件决策执行二度"未部署"：`bump_version.py` 内 `git fetch` 网络挂起超 60s，被 decide_exec 外层 60s 超时强杀（前次 Playwright 根治后暴露的下一层潜伏缺陷）；且版本号正则误搜 safe_deploy 输出恒得空串，widget_ok 恒误报 false | 裸 git fetch 无超时/快速失败；正则搜错输出流 | bump fetch 20s+BatchMode/ConnectTimeout=8 快速失败降级本地版本；decide_exec bump 超时 120s；版本号改从 bump 输出解析；拟真挂起反向测试 3s 完成；真实执行器空决策端到端跑通 deployed=true（v563） |
+**处分（2026-12-17 16:44 周老师裁定）：记大过一次**——根因：12-17 上午向周老师承诺组件路径部署"根治"，当日下午同路径再次"未部署"（事故#12，git fetch 无超时潜伏缺陷，昨日验证未覆盖到）。教训：对周老师承诺"根治"前，必须完成全链路各阶段覆盖验证；承诺口径降级为"已修复 XX 环节并实证，其余环节继续观察"。记入本工作区处分台账。
 
 **处分（2026-11-25 13:02 周老师裁定）：记大过一次**——特级故障（白屏7小时），记入本工作区处分台账，与事故 #10 同档。
 
 | 11 | 12-17 09:59 组件 submit 决策执行"未部署"：步骤3.6 Playwright 缺失静默降级"不阻塞"、步骤3.7 硬失败中止，同一脚本两道闸口径分裂；组件路径（code 执行器 automation_36a68632）python3 无 playwright | 渲染闸用裸 python3 未锚定解释器 | safe_deploy.sh 顶部 PY_RENDER 统一解析（python3→托管 venv 回退），3.6/3.7 共用，解析不到即明确报错；正反测试实证 |
 | 12 | 12-17 16:29 组件决策执行二度"未部署"：`bump_version.py` 内 `git fetch` 网络挂起超 60s，被 decide_exec 外层 60s 超时强杀（前次 Playwright 根治后暴露的下一层潜伏缺陷）；且版本号正则误搜 safe_deploy 输出恒得空串，widget_ok 恒误报 false | 裸 git fetch 无超时/快速失败；正则搜错输出流 | bump fetch 20s+BatchMode/ConnectTimeout=8 快速失败降级本地版本；decide_exec bump 超时 120s；版本号改从 bump 输出解析；拟真挂起反向测试 3s 完成；真实执行器空决策端到端跑通 deployed=true（v563） |
+**处分（2026-12-17 16:44 周老师裁定）：记大过一次**——根因：12-17 上午向周老师承诺组件路径部署"根治"，当日下午同路径再次"未部署"（事故#12，git fetch 无超时潜伏缺陷，昨日验证未覆盖到）。教训：对周老师承诺"根治"前，必须完成全链路各阶段覆盖验证；承诺口径降级为"已修复 XX 环节并实证，其余环节继续观察"。记入本工作区处分台账。
 
 **事故 #10 根因终审（2026-11-25 13:30 彻查结论）**：非"全量重写 HTML"，而是凌晨主任务日期刷新脚本把正则的**日期锚点丢了**——19/20 日用的是 `re.sub(r'数据更新时间：2026年11月20日 [^<]*', ...)`（带具体日期锚点，只碰静态文本），25 日错写成 `re.sub(r'数据更新时间：[^<]*', ...)`（无锚），该正则吞掉 JS 动态模板行 ``coverEl.textContent = `数据更新时间：${timeStr}` `` 的 `${timeStr}` 及后续代码直到下一个 `<`，把静态日期文本缝进 live JS → 主脚本 SyntaxError（Missing catch or finally after try）→ 整段 JS 不执行 → 白屏。safe_deploy 当时只 curl 查版本号/日期字符串/JSON，不验 JS 语法与渲染 → 坏版照常"验证通过"上线。固化：SKILL.md 新增"无锚正则替换禁令"（必须锚定具体旧日期值或精确字符串 replace，写回后 node --check 自检）。
 

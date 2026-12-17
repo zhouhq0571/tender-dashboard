@@ -8,6 +8,24 @@ REPO="tender-dashboard"
 BRANCH="main"
 REMOTE="git@github.com:zhouhq0571/tender-dashboard.git"
 
+# 渲染硬闸解释器锚定（★2026-12-17 根治，根因：组件 submit 触发的 code 执行器（标讯候选决策执行
+# automation_36a68632）里 python3 指向无 playwright 的运行时，步骤3.6 静默降级"不阻塞"、步骤3.7
+# 却硬失败中止——同一脚本两道闸口径相反，组件路径部署"几乎很难成功"。此处统一解析带 playwright
+# 的解释器，3.6/3.7 共用；解析不到才明确报错，禁止再出现"一边放行一边中止"的分裂行为）
+PY_RENDER=""
+for cand in python3 \
+  "$HOME/Library/Application Support/kimi-desktop/daimon-share/daimon/runtime/python/.venv/bin/python3"; do
+  if [ -x "$cand" ] || command -v "$cand" >/dev/null 2>&1; then
+    if "$cand" -c "import playwright" >/dev/null 2>&1; then PY_RENDER="$cand"; break; fi
+  fi
+done
+if [ -z "$PY_RENDER" ]; then
+  echo "❌ 未找到带 playwright 的 python 解释器，渲染硬闸与门禁回归无法执行，部署中止"
+  echo "   请先安装：python3 -m pip install playwright && python3 -m playwright install chromium"
+  exit 1
+fi
+echo "📝 渲染闸解释器: $PY_RENDER"
+
 # 步骤1: 前置检查
 echo "📝 步骤1: 前置检查..."
 if [ ! -f index.html ]; then
@@ -406,7 +424,7 @@ fi
 # 线上白屏近7小时。此后凡部署必须无头浏览器实测：无 pageerror、统计数字=项目数、表格有行，
 # 任一不过即中止部署——curl/hash 只是文件层证据，不等于用户可见终态）
 echo "📝 步骤3.6: 渲染硬闸（Playwright 实测）..."
-python3 << 'RENDER_EOF'
+"$PY_RENDER" << 'RENDER_EOF'
 import json, re, sys
 html = open('index.html', encoding='utf-8').read()
 m = re.search(r'id="tender-data">(.*?)</script>', html, re.S)
@@ -445,8 +463,8 @@ fi
 # decide.html 已定型，禁重建；跨部署确定性由 .decide_salt 固定盐结构保证。未设密码的 OPEN 版跳过）
 echo "📝 步骤3.7: 决策页门禁+手机视口回归（Playwright 实测）..."
 if [ -f .decide_pwd ]; then
-    SKIP_REBUILD=1 python3 tools/test_gate_grace.py || { echo "❌ 部署被门禁回归测试中止"; exit 1; }
-    python3 tools/test_mobile_viewport.py || { echo "❌ 部署被手机视口回归测试中止"; exit 1; }
+    SKIP_REBUILD=1 "$PY_RENDER" tools/test_gate_grace.py || { echo "❌ 部署被门禁回归测试中止"; exit 1; }
+    "$PY_RENDER" tools/test_mobile_viewport.py || { echo "❌ 部署被手机视口回归测试中止"; exit 1; }
     echo "✅ 门禁+手机视口回归通过"
 else
     echo "⚠️ 未设 .decide_pwd（OPEN 版），跳过决策页回归"

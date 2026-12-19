@@ -289,6 +289,17 @@ def main():
         fixes.append(f"push {d['push_no']} 撤回：已从板上撤下")
     ps.sort(key=sort_key)
     data['total'] = len(ps)
+    # 2026-12-19 固化：决策执行路径自带日期刷新——晨任务缺席/延迟时（12-19 实证：05:47
+    # 未触发，板上 date 停留前一日，用户看到"未见更新"），决策部署必须顺手把 date/timePeriod
+    # 修正为当天，不再依赖晨任务单一来源（无锚正则禁令：走 JSON 解析改写，不碰其他文本）。
+    _now = datetime.datetime.now()
+    _today = f'{_now.year}年{_now.month:02d}月{_now.day:02d}日'.replace('月0', '月').replace('年0', '年')
+    _today = f'{_now.year}年{_now.month}月{_now.day}日'
+    _tp = '上午' if _now.hour < 12 else '下午'
+    if data.get('date') != _today or data.get('timePeriod') != _tp:
+        data['date'] = _today
+        data['timePeriod'] = _tp
+        fixes.append(f'看板日期刷新 {data.get("date")}→{_today} {_tp}（决策路径自愈）')
     save_board(root, html, m, data)
     # 2026-12-04 "组件又显示陈旧待确认"事故固化：台账回写必须先于 build_decide_page——
     # 决策页/晨报 Widget 脸的候选表与徽标都读 pending_candidates.json，旧顺序（部署后才回写）

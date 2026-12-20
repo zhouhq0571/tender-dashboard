@@ -1,17 +1,17 @@
 {
  "version": "v571",
  "date": "2026年12月21日",
- "timePeriod": "早上",
+ "timePeriod": "凌晨",
  "total": 60,
  "added": [],
- "removed_count": 7,
- "removed_note": "过期删除7条(截止≤12-16)；另5条12-17截止标已截止保留",
+ "removed_count": 15,
+ "removed_note": "15条过期删除(截止12-17/12-18)：工银理财/北京银行×2/建信信托×2/齐鲁银行/宁银理财/杭州工商信托/兴业银行/厦门国际银行/莱商银行/兴宝国际信托/中粮信托/渝农商理财/华润深国投信托；另宁银理财(12-20)标已截止",
  "candidates": 16,
  "pending_fill_count": 0,
- "filled_recent": [],
- "other_note": "用户已回写12-17批次(纳入12/不纳入13)及JSONL批次；kc url_id截断bug第7日人工补齐；中原银行民宿/中信容器云人天2条带裁决注记；甘肃/重庆method取其他(公告未明示)；送审11条达标；抽检3条一致无错配",
+ "filled_recent": 0,
+ "other_note": "sweep fresh44无需升级；快查url_id截断第8日靠API人工补齐(16条)；中信金控运维(二次)上送审；工行娄底装卸钞因无深链+无法核实联系放弃；12-18批次已由用户12-19裁决(纳入5/不纳入6)；vip_tb通道正常(ok)",
  "channel_stats": {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "added_total": 0,
   "by_channel": {
    "search": 0,

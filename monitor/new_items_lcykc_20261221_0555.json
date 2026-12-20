@@ -1,0 +1,53 @@
+{
+ "run_at": "20261221_0555",
+ "sources": [
+  {
+   "name": "乐采云兜底-A-浙江冠名机构",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 150,
+   "new_count": 2
+  },
+  {
+   "name": "乐采云兜底-B-轮转城商行:温州银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 12,
+   "new_count": 2
+  }
+ ],
+ "new_items": [
+  {
+   "title": "台州分行台州技师学院智慧校园金融社会化平台建设项目招标公告（中国建设银行股份有限公司浙江省分行）",
+   "date": "2026-12-18",
+   "deadline": "2026-12-25",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-A-浙江冠名机构"
+  },
+  {
+   "title": "中国建设银行股份有限公司浙江省分行浙江舟山旅游集团有限公司系统优化对接及定制开发科技金融及数字金融合作项目招标公告",
+   "date": "2026-12-18",
+   "deadline": "2026-12-25",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-A-浙江冠名机构"
+  },
+  {
+   "title": "温州银行股份有限公司关于应用数据动态脱敏系统项目采购公开招标公告",
+   "date": "2026-12-14",
+   "deadline": "2026-12-22",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-B-轮转城商行:温州银行"
+  },
+  {
+   "title": "温州银行股份有限公司关于人脸识别系统改造(2026年)采购公开招标公告",
+   "date": "2026-12-14",
+   "deadline": "2026-12-22",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-B-轮转城商行:温州银行"
+  }
+ ]
+}

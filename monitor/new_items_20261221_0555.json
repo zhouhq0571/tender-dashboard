@@ -1,0 +1,70 @@
+{
+ "run_at": "2026-12-21 05:55:46",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 8
+  }
+ ],
+ "new_items": [
+  {
+   "title": "河北省农村信用社联合社综合收单服务平台支付终端入围项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/19204511.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "四川农商联合银行研发安全智能化管控工具及智能协同治理工具技术交流公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/18212759.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "浙江农商联合银行网络安全公司人天服务采购（一年）中标结果公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/18212421.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "广西北部湾银行数字人民币反诈规则指标库及策略设计服务项目采购结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/18211042.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "承德银行新核心建设数据治理咨询项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/18202338.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "山西银行反欺诈中心系统账户分类分级项目结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/18201952.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "中信银行宁波分行商业收银管理系统采购项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/18195304.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "10中国光大银行智能体构建与运行平台新建项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/15164628.html",
+   "source": "移动支付网"
+  }
+ ]
+}

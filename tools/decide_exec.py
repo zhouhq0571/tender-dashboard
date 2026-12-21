@@ -296,10 +296,11 @@ def main():
     _today = f'{_now.year}年{_now.month:02d}月{_now.day:02d}日'.replace('月0', '月').replace('年0', '年')
     _today = f'{_now.year}年{_now.month}月{_now.day}日'
     _tp = '上午' if _now.hour < 12 else '下午'
+    _old_dt = (data.get('date'), data.get('timePeriod'))
     if data.get('date') != _today or data.get('timePeriod') != _tp:
         data['date'] = _today
         data['timePeriod'] = _tp
-        fixes.append(f'看板日期刷新 {data.get("date")}→{_today} {_tp}（决策路径自愈）')
+        fixes.append(f'看板日期刷新 {_old_dt[0]} {_old_dt[1]}→{_today} {_tp}（决策路径自愈）')
     save_board(root, html, m, data)
     # 2026-12-04 "组件又显示陈旧待确认"事故固化：台账回写必须先于 build_decide_page——
     # 决策页/晨报 Widget 脸的候选表与徽标都读 pending_candidates.json，旧顺序（部署后才回写）

@@ -9643,11 +9643,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-658923478.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 17
+    "push_no": 17,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】17不纳入"
   },
   {
     "company": "宁波银行",
@@ -9660,11 +9662,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-658870501.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 18
+    "push_no": 18,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】18不纳入"
   },
   {
     "company": "中国工商银行股份有限公司深圳市分行",
@@ -9677,11 +9681,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-658864195.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 19
+    "push_no": 19,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】19不纳入"
   },
   {
     "company": "苏州银行",
@@ -9689,16 +9695,19 @@
     "budget": "200.0万元",
     "deadline": "2026-12-29",
     "method": "竞争性磋商",
-    "contact": "-",
+    "contact": "【联系方式待补】",
     "tags": "公司金融",
-    "suggestion": "建议投标",
+    "suggestion": "⭐ ★★☆ 建议投标",
     "url": "https://www.qianlima.com/bid-658849849.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 20
+    "push_no": 20,
+    "board_id": 222,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】20纳入"
   },
   {
     "company": "北京农商银行",
@@ -9707,15 +9716,18 @@
     "deadline": "2026-12-24",
     "method": "供应商征集",
     "contact": "联系人 李老师；电话 010-89198834；邮箱 jhcw_gyszj@bjrcb.com",
-    "tags": "其他",
-    "suggestion": "建议投标",
+    "tags": "金市/资金/同业、风控合规",
+    "suggestion": "👀 ★☆☆ 可关注",
     "url": "https://www.qianlima.com/bid-658820602.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 2,
-    "push_no": 21
+    "push_no": 21,
+    "board_id": 223,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】21纳入"
   },
   {
     "company": "保定银行",
@@ -9723,16 +9735,19 @@
     "budget": "108.0万元",
     "deadline": "2027-01-12",
     "method": "公开招标",
-    "contact": "-",
-    "tags": "金市/资金/同业",
-    "suggestion": "建议投标",
+    "contact": "【联系方式待补】",
+    "tags": "公司金融",
+    "suggestion": "⭐ ★★☆ 建议投标",
     "url": "https://www.qianlima.com/bid-658486871.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 22
+    "push_no": 22,
+    "board_id": 224,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】22纳入"
   },
   {
     "company": "兴业银行",
@@ -9745,11 +9760,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-658457811.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 23
+    "push_no": 23,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】23不纳入"
   },
   {
     "company": "鄂尔多斯银行",
@@ -9762,11 +9779,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-658454444.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 24
+    "push_no": 24,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】24不纳入"
   },
   {
     "company": "赣州银行",
@@ -9779,12 +9798,14 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-658444540.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
     "push_no": 25,
-    "note": "上游 is_it=unsure：监管系统建设与咨询交付物边界不明（周报通道已按\"系统建设为主\"入库）；是否纳入请周老师裁决"
+    "note": "上游 is_it=unsure：监管系统建设与咨询交付物边界不明（周报通道已按\"系统建设为主\"入库）；是否纳入请周老师裁决",
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】25不纳入"
   },
   {
     "company": "招商银行金华分行",
@@ -9793,15 +9814,18 @@
     "deadline": "2026-12-24",
     "method": "供应商征集",
     "contact": "联系人 吴丹；电话 0579-82398675；邮箱 wudan623@cmbchina.com",
-    "tags": "风控合规、公司金融",
-    "suggestion": "建议投标",
+    "tags": "公司金融",
+    "suggestion": "👀 ★☆☆ 可关注",
     "url": "https://www.qianlima.com/bid-658412703.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 26
+    "push_no": 26,
+    "board_id": 225,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】26纳入"
   },
   {
     "company": "北京银行",
@@ -9809,16 +9833,19 @@
     "budget": "15.0万元",
     "deadline": "2026-12-28",
     "method": "公开招标",
-    "contact": "-",
+    "contact": "代理 中化商务有限公司",
     "tags": "财富管理",
-    "suggestion": "建议投标",
+    "suggestion": "🔥 ★★★ 强烈建议投标",
     "url": "https://www.qianlima.com/bid-658370102.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 27
+    "push_no": 27,
+    "board_id": 226,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】27纳入"
   },
   {
     "company": "青海省农村信用社联合社",
@@ -9831,11 +9858,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-658370025.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 28
+    "push_no": 28,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】28不纳入"
   },
   {
     "company": "招商银行绍兴分行诸暨支行",
@@ -9844,15 +9873,18 @@
     "deadline": "2026-12-25",
     "method": "供应商征集",
     "contact": "联系人 杨杰；电话 0575-88580219；邮箱 yangbamei@cmbchina.com",
-    "tags": "其他",
-    "suggestion": "建议投标",
+    "tags": "公司金融",
+    "suggestion": "👀 ★☆☆ 可关注",
     "url": "https://www.qianlima.com/bid-658339465.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 29
+    "push_no": 29,
+    "board_id": 227,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】29纳入"
   },
   {
     "company": "富滇银行股份有限公司信息技术部",
@@ -9865,11 +9897,13 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-658253118.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 30
+    "push_no": 30,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】30不纳入"
   },
   {
     "company": "北京银行",
@@ -9877,16 +9911,19 @@
     "budget": "80.68万元",
     "deadline": "2026-12-28",
     "method": "竞争性磋商",
-    "contact": "-",
-    "tags": "其他",
-    "suggestion": "建议投标",
+    "contact": "代理 江苏省招标中心有限公司",
+    "tags": "公司金融",
+    "suggestion": "⭐ ★★☆ 建议投标",
     "url": "https://www.qianlima.com/bid-658118337.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 31
+    "push_no": 31,
+    "board_id": 228,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】31纳入"
   },
   {
     "company": "杭州工商信托",
@@ -9896,14 +9933,17 @@
     "method": "其他",
     "contact": "联系人 陈翔宇；电话 0571-87225433；邮箱 chenxy@hztrust.com",
     "tags": "运维服务、资产服务信托、资产管理",
-    "suggestion": "可关注",
+    "suggestion": "🔥 ★★★ 强烈建议投标",
     "url": "https://www.qianlima.com/bid-658914325.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 1,
-    "push_no": 32
+    "push_no": 32,
+    "board_id": 229,
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】32纳入"
   },
   {
     "company": "建信养老金管理",
@@ -9935,12 +9975,14 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-658913116.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 2,
     "push_no": 34,
-    "note": "银企类 borderline（上游 is_it=borderline）：为集团客户（舟山旅游集团）定制司库/财务平台，项目名含科技金融合作；同批银校类先例本周一已由周老师纳入，银企类请裁决"
+    "note": "银企类 borderline（上游 is_it=borderline）：为集团客户（舟山旅游集团）定制司库/财务平台，项目名含科技金融合作；同批银校类先例本周一已由周老师纳入，银企类请裁决",
+    "decided_at": "2026-12-21 17:35",
+    "decision": "【候选决策 2026-12-21】34不纳入"
   },
   {
     "company": "北京银行",
@@ -9953,10 +9995,12 @@
     "suggestion": "建议投标",
     "url": "https://www.qianlima.com/bid-658154307.html",
     "source": "千里马招标网",
-    "status": "待确认",
+    "status": "不纳入",
     "batch": "2026-12-21",
     "date": "2026-12-21",
     "pkgs": 2,
-    "push_no": 35
+    "push_no": 35,
+    "decision": "【候选决策 2026-12-21】35不纳入（系统查重：板上已有相似项目，自动降级不入）",
+    "decided_at": "2026-12-21 17:35"
   }
 ]

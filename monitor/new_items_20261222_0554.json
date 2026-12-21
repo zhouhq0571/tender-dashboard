@@ -1,0 +1,40 @@
+{
+ "run_at": "2026-12-22 05:54:48",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 5,
+   "new_count": 3
+  }
+ ],
+ "new_items": [
+  {
+   "title": "临商银行信息科技通用测试人力服务框架协议采购项目结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/21190309.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "6中国光大银行智能体构建与运行平台新建项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/15164628.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "10浦发银行2027-2030年度数据智能分析服务外协框架入围供应商项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/15164237.html",
+   "source": "移动支付网"
+  }
+ ]
+}

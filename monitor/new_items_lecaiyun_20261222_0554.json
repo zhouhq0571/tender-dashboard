@@ -1,0 +1,122 @@
+{
+ "run_at": "20261222_0554",
+ "sources": [
+  {
+   "name": "乐采云-项目采购公告",
+   "mode": "fetch",
+   "status": "waf_blocked",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "乐采云WAF兜底-快查API定向补",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 102,
+   "new_count": 9,
+   "quota_calls": 6,
+   "window_days": 15
+  }
+ ],
+ "new_items": [
+  {
+   "title": "浙江中瑞工程管理有限公司关于湖州银行2026年度大数据平台底座软件采购项目的公开招标公告（湖州银行股份有限公司）",
+   "pubdate": "2026-12-09",
+   "deadline": "2026-12-29",
+   "url": "https://www.kuaicha365.com/?n=ccgp_lecaiyun_2051000015604159",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采",
+   "method": "公开招标",
+   "budget": 250.0,
+   "url_id": "ccgp_lecaiyun_2051000015604159"
+  },
+  {
+   "title": "关于杭州银行2026年电子式国债系统(信创版)采购项目的公开招标公告（杭州银行股份有限公司）",
+   "pubdate": "2026-12-16",
+   "deadline": "2026-12-23",
+   "url": "https://www.kuaicha365.com/?n=ccgp_zhongguozbfwpt_code_6a15fd2c4cd576f9746e30120f495771",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": 190.0,
+   "url_id": "ccgp_zhongguozbfwpt_code_6a15fd2c4cd576f9746e30120f495771"
+  },
+  {
+   "title": "宁波银行南京分行2027年度线下营销物品采购入围项目供应商召集公告",
+   "pubdate": "2026-12-21",
+   "deadline": "2027-01-01",
+   "url": "https://www.kuaicha365.com/?n=ccgp_jincaiwang_8a7585b1bed342669df1d6abe51d8f6f",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_jincaiwang_8a7585b1bed342669df1d6abe51d8f6f"
+  },
+  {
+   "title": "2026年基础软件(青藤云安全软件)正版化采购招标公告（宁波银行股份有限公司）",
+   "pubdate": "2026-12-21",
+   "deadline": "2026-12-29",
+   "url": "https://www.kuaicha365.com/?n=ccgp_jincaiwang_29915ac4184d4d1490d632ef9b398a2f",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_jincaiwang_29915ac4184d4d1490d632ef9b398a2f"
+  },
+  {
+   "title": "2026年基础软件(青藤云安全软件)正版化采购项目招标公告（宁波银行股份有限公司）",
+   "pubdate": "2026-12-21",
+   "deadline": "2026-12-29",
+   "url": "https://www.kuaicha365.com/?n=ccgp_lecaiyun_2051000015638000",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_lecaiyun_2051000015638000"
+  },
+  {
+   "title": "宁波银行安全运营平台应用运行时安全防护客户端许可扩容项目招标公告（宁波银行股份有限公司）",
+   "pubdate": "2026-12-21",
+   "deadline": "2026-12-28",
+   "url": "https://www.kuaicha365.com/?n=ccgp_lecaiyun_2051000015637778",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_lecaiyun_2051000015637778"
+  },
+  {
+   "title": "宁波银行测试手机采购项目招标公告（宁波银行股份有限公司）",
+   "pubdate": "2026-12-21",
+   "deadline": "2026-12-29",
+   "url": "https://www.kuaicha365.com/?n=ccgp_zhongguozbfwpt_code_e594c4e66255e199a72527f7d8b8b67e",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": "",
+   "url_id": "ccgp_zhongguozbfwpt_code_e594c4e66255e199a72527f7d8b8b67e"
+  },
+  {
+   "title": "(重发)2027年度礼仪监测外包项目招标公告（宁波银行股份有限公司）",
+   "pubdate": "2026-12-17",
+   "deadline": "2026-12-23",
+   "url": "https://www.kuaicha365.com/?n=ccgp_jyxtzwbningbo_uini_de9b88e348deea89b5d735c9163526ed",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": 55.0,
+   "url_id": "ccgp_jyxtzwbningbo_uini_de9b88e348deea89b5d735c9163526ed"
+  },
+  {
+   "title": "宁波银行核心系统等保三级加密机采购项目招标公告（宁波银行股份有限公司）",
+   "pubdate": "2026-12-17",
+   "deadline": "2026-12-24",
+   "url": "https://www.kuaicha365.com/?n=ccgp_zhongguozbfwpt_code_268fe716df181158c3d7efeafeddf401",
+   "source": "快查",
+   "channel": "乐采云WAF兜底补采-他源",
+   "method": "公开招标",
+   "budget": 80.0,
+   "url_id": "ccgp_zhongguozbfwpt_code_268fe716df181158c3d7efeafeddf401"
+  }
+ ]
+}

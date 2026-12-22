@@ -12,7 +12,7 @@
 <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0"/>
 <meta content="no-cache" http-equiv="Pragma"/>
 <meta content="0" http-equiv="Expires"/>
-<title>恒生银信招标资讯每日速递 | 2026年12月22日（更新）v577</title>
+<title>恒生银信招标资讯每日速递 | 2026年12月22日（更新）v578</title>
 <meta content="适合恒生银信LBO关注和参与的银行及理财子公司、信托公司近期公开发布的最新有效招标资讯信息/每日看板，可供行业销售/解决方案/产品售前人员日常工作参考了解。" name="description"/>
 <meta property="og:title" content="恒生银信招标资讯速递"/>
 <meta property="og:description" content="适合恒生银信LBO关注和参与的银行及理财子公司、信托公司近期公开发布的最新有效招标资讯信息/每日看板，可供行业销售/解决方案/产品售前人员日常工作参考了解。"/>
@@ -192,7 +192,7 @@ th,td{padding:4px 4px;font-size:10px}
 <select id="filter-province" onchange="applyFilters()"><option value="">全部省份</option></select>
 <select id="filter-method" onchange="applyFilters()"><option value="">全部招标方式</option></select>
 <select id="filter-rec" onchange="applyFilters()"><option value="">全部投标建议</option></select>
-<select id="filter-company" onchange="applyFilters()"><option value="">全部招标单位</option></select>
+<select id="filter-company" onchange="applyFilters()"><option value="">全部招标单位</option></select><input id="filter-company-kw" oninput="applyFilters()" placeholder="🔍 单位关键词（全称/简称模糊）..." type="text"/>
 <select id="filter-source" onchange="applyFilters()"><option value="">全部信息来源</option></select>
 <input id="filter-search" oninput="applyFilters()" placeholder="🔍 搜索项目名称..." type="text"/>
 <select id="filter-sort"><option value="">默认顺序</option><option value="deadline-asc">截止日：近→远</option><option value="deadline-desc">截止日：远→近</option><option value="budget-desc">预算：高→低</option><option value="budget-asc">预算：低→高</option><option value="company-asc">招标单位：A→Z</option><option value="rec-asc">投标建议：强→弱</option></select>
@@ -1946,7 +1946,7 @@ th,td{padding:4px 4px;font-size:10px}
     }
   ],
   "total": 85,
-  "version": "v577",
+  "version": "v578",
   "date": "2026年12月22日",
   "timePeriod": "上午"
 }</script>
@@ -2228,6 +2228,30 @@ function filterByTag(tag) {
   applyFilters();
 }
 
+// 2026-12-22 周老师需求：招标单位关键词模糊筛选——全称/归一化简称双匹配。
+// 归一化=剥空白与全半角括号 + 剥公司后缀（股份有限公司/有限责任公司/有限公司/集团），
+// 使"邮储""哈尔滨银行""北银理财"等简称与全称变体都能命中。
+// 常见银行简称→全称片段映射（仅扩展关键词侧，数据侧不动）
+const COMPANY_ALIAS = {邮储:'邮政储蓄',工行:'工商银行',建行:'建设银行',农行:'农业银行',中行:'中国银行',招行:'招商银行',交行:'交通银行',光大:'光大银行',兴业:'兴业银行',民生:'民生银行',中信:'中信银行',浦发:'浦发银行',平安:'平安银行',华夏:'华夏银行',广发:'广发银行',浙商:'浙商银行',渤海:'渤海银行',恒丰:'恒丰银行'};
+
+function normCompanyName(v) {
+  return (v || '').toLowerCase()
+    .replace(/[\s（）()]/g, '')
+    .replace(/股份有限公司|有限责任公司|有限公司|集团股份有限公司|集团$/g, '');
+}
+
+// 关键词展开：原名 + 别名展开（命中即任一匹配）
+function expandCompanyKw(kw) {
+  const kws = [kw];
+  for (const [alias, full] of Object.entries(COMPANY_ALIAS)) {
+    if (kw.includes(alias)) {
+      kws.push(kw.replace(alias, full));
+      kws.push(kw.replace(alias, full + '银行')); // 覆盖"邮储信用卡"→"邮政储蓄银行信用卡"形态
+    }
+  }
+  return kws.map(normCompanyName);
+}
+
 function applyFilters() {
   const province = document.getElementById('filter-province').value;
   const method = document.getElementById('filter-method').value;
@@ -2235,6 +2259,8 @@ function applyFilters() {
   const company = document.getElementById('filter-company').value;
   const source = document.getElementById('filter-source').value;
   const search = document.getElementById('filter-search').value.toLowerCase();
+  const companyKwRaw = document.getElementById('filter-company-kw').value;
+  const companyKws = expandCompanyKw(companyKwRaw);
   
   updateActiveFilters();
   
@@ -2263,6 +2289,7 @@ function applyFilters() {
     if (method && rMethod !== method) show = false;
     if (rec && rRec !== rec) show = false;
     if (company && rCompany !== company) show = false;
+    if (companyKws.length && companyKwRaw.trim() && !(companyKws.some(k => k && normCompanyName(rCompany).includes(k)) || rCompany.toLowerCase().includes(companyKwRaw.toLowerCase()))) show = false;
     if (source && rSource !== source) show = false;
     if (search && !rProject.toLowerCase().includes(search)) show = false;
     if (activeTags.length > 0) {
@@ -2313,6 +2340,8 @@ function updateActiveFilters() {
   if (method) { html += `<span class="filter-chip" onclick="clearFilter('method')">方式: ${method} <span class="remove">×</span></span>`; hasFilter = true; }
   if (rec) { html += `<span class="filter-chip" onclick="clearFilter('rec')">建议: ${rec} <span class="remove">×</span></span>`; hasFilter = true; }
   if (company) { html += `<span class="filter-chip" onclick="clearFilter('company')">单位: ${company} <span class="remove">×</span></span>`; hasFilter = true; }
+  const companyKwVal = document.getElementById('filter-company-kw').value;
+  if (companyKwVal) { html += `<span class="filter-chip" onclick="clearFilter('company-kw')">单位关键词: ${companyKwVal} <span class="remove">×</span></span>`; hasFilter = true; }
   if (source) { html += `<span class="filter-chip" onclick="clearFilter('source')">来源: ${source} <span class="remove">×</span></span>`; hasFilter = true; }
   if (search) { html += `<span class="filter-chip" onclick="clearFilter('search')">搜索: ${search} <span class="remove">×</span></span>`; hasFilter = true; }
   if (activeTags.length > 0) {
@@ -2327,6 +2356,7 @@ function updateActiveFilters() {
 
 function clearFilter(type) {
   if (type === 'search') document.getElementById('filter-search').value = '';
+  else if (type === 'company-kw') document.getElementById('filter-company-kw').value = '';
   else document.getElementById('filter-' + type).value = '';
   applyFilters();
 }
@@ -2340,6 +2370,7 @@ function resetFilters() {
   document.getElementById('filter-method').value = '';
   document.getElementById('filter-rec').value = '';
   document.getElementById('filter-company').value = '';
+  document.getElementById('filter-company-kw').value = '';
   document.getElementById('filter-source').value = '';
   document.getElementById('filter-search').value = '';
   activeTags = [];
@@ -2911,5 +2942,5 @@ document.addEventListener('DOMContentLoaded', function() {
 </body>
 </html>
 
-<!-- Deployed v577 at 2026-12-22 10:05:02 -->
+<!-- Deployed v578 at 2026-12-22 10:22:04 -->
 <!-- rebuild trigger 1784509489 -->

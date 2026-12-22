@@ -1,0 +1,37 @@
+{
+ "run_at": "20261223_0610",
+ "sources": [
+  {
+   "name": "乐采云兜底-A-浙江冠名机构",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 150,
+   "new_count": 1
+  },
+  {
+   "name": "乐采云兜底-B-轮转城商行:绍兴银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 11,
+   "new_count": 1
+  }
+ ],
+ "new_items": [
+  {
+   "title": "关于湖州分行监控指挥中心值守业务外包采购项目的公开招标公告（中国建设银行股份有限公司浙江省分行）",
+   "date": "2026-12-22",
+   "deadline": "2026-12-29",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-A-浙江冠名机构"
+  },
+  {
+   "title": "绍兴银行群贤路安全设备采购项目公开招标公告（绍兴银行股份有限公司）",
+   "date": "2026-12-17",
+   "deadline": "2026-12-28",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-B-轮转城商行:绍兴银行"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "run_at": "2026-12-23 05:57:14",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 10,
+   "new_count": 9
+  }
+ ],
+ "new_items": [
+  {
+   "title": "江西农商联合银行数据安全运营平台建设项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/22190940.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "蒙商银行2026年开发服务资源池项目竞争性磋商公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/22190040.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "邮储银行云南省分行2027年收单业务外包服务采购公开招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/22184852.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "兴业银行2026-2027年收单商户日常维护外包服务“一年一签”第二年合同续约谈判项目采购结果公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/22174413.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "嵊州农商银行商户收单业务运营维护项目评审结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/22174259.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "中信银行郑州分行对公收单业务外包服务采购项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/22171825.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "交通银行深圳分行2027年收单业务线下维护服务项目中标结果公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/22171157.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "浦发银行总行外卡收单能力建设项目采购销售结果公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/22170927.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "4上海农商银行信贷尽调智能辅助系统项目POC供应商征集公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/17084927.html",
+   "source": "移动支付网"
+  }
+ ]
+}

@@ -12,7 +12,7 @@
 <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0"/>
 <meta content="no-cache" http-equiv="Pragma"/>
 <meta content="0" http-equiv="Expires"/>
-<title>恒生银信招标资讯每日速递 | 2026年12月22日（更新）v578</title>
+<title>恒生银信招标资讯每日速递 | 2026年12月22日（更新）v579</title>
 <meta content="适合恒生银信LBO关注和参与的银行及理财子公司、信托公司近期公开发布的最新有效招标资讯信息/每日看板，可供行业销售/解决方案/产品售前人员日常工作参考了解。" name="description"/>
 <meta property="og:title" content="恒生银信招标资讯速递"/>
 <meta property="og:description" content="适合恒生银信LBO关注和参与的银行及理财子公司、信托公司近期公开发布的最新有效招标资讯信息/每日看板，可供行业销售/解决方案/产品售前人员日常工作参考了解。"/>
@@ -192,7 +192,7 @@ th,td{padding:4px 4px;font-size:10px}
 <select id="filter-province" onchange="applyFilters()"><option value="">全部省份</option></select>
 <select id="filter-method" onchange="applyFilters()"><option value="">全部招标方式</option></select>
 <select id="filter-rec" onchange="applyFilters()"><option value="">全部投标建议</option></select>
-<select id="filter-company" onchange="applyFilters()"><option value="">全部招标单位</option></select><input id="filter-company-kw" oninput="applyFilters()" placeholder="🔍 单位关键词（全称/简称模糊）..." type="text"/>
+<input id="filter-company" list="company-datalist" oninput="applyFilters()" placeholder="全部招标单位（可输关键词模糊）..." type="text" autocomplete="off"/><datalist id="company-datalist"></datalist>
 <select id="filter-source" onchange="applyFilters()"><option value="">全部信息来源</option></select>
 <input id="filter-search" oninput="applyFilters()" placeholder="🔍 搜索项目名称..." type="text"/>
 <select id="filter-sort"><option value="">默认顺序</option><option value="deadline-asc">截止日：近→远</option><option value="deadline-desc">截止日：远→近</option><option value="budget-desc">预算：高→低</option><option value="budget-asc">预算：低→高</option><option value="company-asc">招标单位：A→Z</option><option value="rec-asc">投标建议：强→弱</option></select>
@@ -1946,7 +1946,7 @@ th,td{padding:4px 4px;font-size:10px}
     }
   ],
   "total": 85,
-  "version": "v578",
+  "version": "v579",
   "date": "2026年12月22日",
   "timePeriod": "上午"
 }</script>
@@ -2166,7 +2166,10 @@ function populateFilters() {
   fillSelect('filter-province', provinces);
   fillSelect('filter-method', methods);
   fillSelect('filter-rec', recs);
-  fillSelect('filter-company', companies);
+  // 2026-12-22 可编辑下拉：datalist 承载全部单位建议，输入值驱动模糊匹配
+  window.__companySet = new Set(companies);
+  const dl = document.getElementById('company-datalist');
+  if (dl) dl.innerHTML = companies.map(c => `<option value="${c.replace(/"/g, '&quot;')}">`).join('');
   fillSelect('filter-source', sources);
 }
 
@@ -2256,11 +2259,13 @@ function applyFilters() {
   const province = document.getElementById('filter-province').value;
   const method = document.getElementById('filter-method').value;
   const rec = document.getElementById('filter-rec').value;
-  const company = document.getElementById('filter-company').value;
+  const companyRaw = document.getElementById('filter-company').value;
+  // 选中建议项（与某单位全称完全一致）→ 精确过滤；否则按关键词模糊匹配（全称/归一化简称/别名）
+  const company = (window.__companySet && window.__companySet.has(companyRaw)) ? companyRaw : '';
+  const companyKwRaw = company ? '' : companyRaw;
+  const companyKws = expandCompanyKw(companyKwRaw);
   const source = document.getElementById('filter-source').value;
   const search = document.getElementById('filter-search').value.toLowerCase();
-  const companyKwRaw = document.getElementById('filter-company-kw').value;
-  const companyKws = expandCompanyKw(companyKwRaw);
   
   updateActiveFilters();
   
@@ -2339,9 +2344,8 @@ function updateActiveFilters() {
   if (province) { html += `<span class="filter-chip" onclick="clearFilter('province')">省份: ${province} <span class="remove">×</span></span>`; hasFilter = true; }
   if (method) { html += `<span class="filter-chip" onclick="clearFilter('method')">方式: ${method} <span class="remove">×</span></span>`; hasFilter = true; }
   if (rec) { html += `<span class="filter-chip" onclick="clearFilter('rec')">建议: ${rec} <span class="remove">×</span></span>`; hasFilter = true; }
-  if (company) { html += `<span class="filter-chip" onclick="clearFilter('company')">单位: ${company} <span class="remove">×</span></span>`; hasFilter = true; }
-  const companyKwVal = document.getElementById('filter-company-kw').value;
-  if (companyKwVal) { html += `<span class="filter-chip" onclick="clearFilter('company-kw')">单位关键词: ${companyKwVal} <span class="remove">×</span></span>`; hasFilter = true; }
+  const companyInputVal = document.getElementById('filter-company').value;
+  if (companyInputVal) { html += `<span class="filter-chip" onclick="clearFilter('company')">单位: ${companyInputVal} <span class="remove">×</span></span>`; hasFilter = true; }
   if (source) { html += `<span class="filter-chip" onclick="clearFilter('source')">来源: ${source} <span class="remove">×</span></span>`; hasFilter = true; }
   if (search) { html += `<span class="filter-chip" onclick="clearFilter('search')">搜索: ${search} <span class="remove">×</span></span>`; hasFilter = true; }
   if (activeTags.length > 0) {
@@ -2356,7 +2360,6 @@ function updateActiveFilters() {
 
 function clearFilter(type) {
   if (type === 'search') document.getElementById('filter-search').value = '';
-  else if (type === 'company-kw') document.getElementById('filter-company-kw').value = '';
   else document.getElementById('filter-' + type).value = '';
   applyFilters();
 }
@@ -2370,7 +2373,6 @@ function resetFilters() {
   document.getElementById('filter-method').value = '';
   document.getElementById('filter-rec').value = '';
   document.getElementById('filter-company').value = '';
-  document.getElementById('filter-company-kw').value = '';
   document.getElementById('filter-source').value = '';
   document.getElementById('filter-search').value = '';
   activeTags = [];
@@ -2942,5 +2944,5 @@ document.addEventListener('DOMContentLoaded', function() {
 </body>
 </html>
 
-<!-- Deployed v578 at 2026-12-22 10:22:04 -->
+<!-- Deployed v579 at 2026-12-22 10:26:28 -->
 <!-- rebuild trigger 1784509489 -->

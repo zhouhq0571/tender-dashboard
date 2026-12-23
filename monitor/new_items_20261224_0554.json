@@ -1,0 +1,28 @@
+{
+ "run_at": "2026-12-24 05:54:55",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 3,
+   "new_count": 1
+  }
+ ],
+ "new_items": [
+  {
+   "title": "2浦发银行总行外卡收单能力建设项目采购销售结果公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/22170927.html",
+   "source": "移动支付网"
+  }
+ ]
+}

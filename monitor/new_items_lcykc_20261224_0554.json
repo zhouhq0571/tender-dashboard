@@ -1,0 +1,37 @@
+{
+ "run_at": "20261224_0554",
+ "sources": [
+  {
+   "name": "乐采云兜底-A-浙江冠名机构",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 150,
+   "new_count": 0
+  },
+  {
+   "name": "乐采云兜底-B-轮转城商行:金华银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 6,
+   "new_count": 2
+  }
+ ],
+ "new_items": [
+  {
+   "title": "金华银行影像管理平台国产化项目招标公告（金华银行股份有限公司）",
+   "date": "2026-12-21",
+   "deadline": "2026-12-28",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-B-轮转城商行:金华银行"
+  },
+  {
+   "title": "金华银行影像管理平台国产化项目公开招标公告（金华银行股份有限公司）",
+   "date": "2026-12-21",
+   "deadline": "2026-12-28",
+   "url": "https://www.kuaicha365.com/",
+   "source": "快查",
+   "channel": "乐采云兜底-B-轮转城商行:金华银行"
+  }
+ ]
+}

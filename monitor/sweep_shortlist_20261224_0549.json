@@ -1,0 +1,280 @@
+{
+ "run_at": "20261224_0549",
+ "window": 3,
+ "channels": {
+  "vip_tb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "OK 0/39 -> subscribe_items_tabbit_20261224_0549.json"
+  },
+  "kc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 20,
+   "tail": " KEEP: 恒丰理财有限责任公司2027年度中债数据采购项目单一来源公示 | 2026-12-28"
+  },
+  "qlsub": {
+   "status": "ok",
+   "files": 2,
+   "kept": 0,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/subscribe_items_20261224_0551.json"
+  },
+  "l1bank": {
+   "status": "ok",
+   "files": 1,
+   "kept": 5,
+   "tail": " KEEP: 交银金融大厦幕墙安全检查项目失败公告 |  | 交通银行智采平台 | https://bocom-gys.bankcomm.com/espuser/register/noticeDetail"
+  },
+  "ccb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 5,
+   "tail": " KEEP: 关于湖州分行监控指挥中心值守业务外包采购项目的公开招标公告 | 截止"
+  },
+  "lcy": {
+   "status": "ok",
+   "files": 1,
+   "kept": 2,
+   "tail": " KEEP: 金华银行影像管理平台国产化项目公开招标公告（金华银行股份有限公司） | 截止 2026-12-28 | 2026-12-21"
+  },
+  "lecaiyun": {
+   "status": "ok",
+   "files": 1,
+   "kept": 5,
+   "tail": " KEEP: 宁波银行测试手机采购项目招标公告（宁波银行股份有限公司） | 截止 2026-12-29 | 2026-12-21"
+  },
+  "sdicc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 26,
+   "tail": " KEEP: 2026-12-09 [结果公告] 数据安全管控平台二期建设项目_机构运营平台结果公告"
+  },
+  "sm": {
+   "status": "ok",
+   "files": 1,
+   "kept": 1,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_20261224_0554.json"
+  },
+  "qlsearch": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "qlsearch: 关键词1组 原始20 预筛保留0 -> /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_qlsearch_20261224_0"
+  },
+  "_scope_gate": {
+   "status": "ok",
+   "kept": 22,
+   "blocked": 0
+  },
+  "_biz_gate": {
+   "status": "ok",
+   "kept": 22,
+   "blocked": 0,
+   "sample": []
+  }
+ },
+ "merged": 64,
+ "pre_dedup": 59,
+ "fresh": 22,
+ "items": [
+  {
+   "title": "中国建设银行广东省分行建银大厦停车场管理系统设备维保服务项目供应商公开征集公告",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_0eb1da9d26294d3c70ff187a0df3dde2&type=AllBeacon",
+   "date": "2026-12-23",
+   "deadline": "2026-12-30",
+   "contact": "",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "兴业银行郑州分行个贷助理岗位外包服务项目",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_fb7929e8ccab49948abe859d52cd092c&type=AllBeacon",
+   "date": "2026-12-23",
+   "deadline": "2026-12-30",
+   "contact": "",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "中国建设银行股份有限公司福建省分行2027年业务辅助外包项目公告",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=jianhangcj_2135700749409882112&type=AllBeacon",
+   "date": "2026-12-23",
+   "deadline": "2026-12-30",
+   "contact": "代理 福建省机电设备招标有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "湖北银行营销活动运营服务商入围采购招标公告（湖北银行股份有限公司）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_08742c6982b2f70fdb2943f8c8a65052&type=AllBeacon",
+   "date": "2026-12-23",
+   "deadline": "2026-12-28",
+   "contact": "代理 湖北华中天地国际工程咨询有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "2026年贝壳开放平台数智产品服务项目（中国工商银行深圳市分行）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_918596f4953d48c29deaf1e0a3c3286b&type=AllBeacon",
+   "date": "2026-12-23",
+   "deadline": "2027-01-02",
+   "contact": "",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "中信银行地图资源数据项目供应商征集公告",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_a739da037b55497991a8546ad8ef8f3a&type=AllBeacon",
+   "date": "2026-12-23",
+   "deadline": "2026-12-31",
+   "contact": "代理 中信银行财务会计部采购管理中心",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "建行广西区分行融安县住建局住宅专项维修资金接口开发采购项目供应商征集公告（中国建设银行股份有限公司广西区分行）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_9741b1e633ab18dc7c9091fd0aa52754&type=AllBeacon",
+   "date": "2026-12-23",
+   "deadline": "2026-12-30",
+   "contact": "",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "建行广西区分行柳州市住宅专项维修资金管理中心住宅小区公共收益系统采购项目供应商征集公告（中国建设银行股份有限公司广西区分行）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_928c064896bee997dfc5e3a19d5eda36&type=AllBeacon",
+   "date": "2026-12-23",
+   "deadline": "2026-12-30",
+   "contact": "",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "雅安市商业银行移动金融客户端应用软件检测备案服务采购项目",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_tfygcgfw2_78bb25490dac356b9db60314a6652621&type=AllBeacon",
+   "date": "2026-12-23",
+   "deadline": "2026-12-29",
+   "contact": "",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "雅安市商业银行2027—2029年度信息系统网络安全等级保护测评服务采购项目",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_tfygcgfw2_9e3bba45e51e5821ed801e2139bc8e0f&type=AllBeacon",
+   "date": "2026-12-23",
+   "deadline": "2026-12-29",
+   "contact": "",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "金融数据服务项目供应商公开征集（建信理财有限责任公司）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=jianhangcj_2135665611454660609&type=AllBeacon",
+   "date": "2026-12-23",
+   "deadline": "2026-12-29",
+   "contact": "",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "浙江豪圣建设项目管理有限公司关于浙银理财有限责任公司浙银理财通用金融数据终端采购(第二次)项目的公开招标公告",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_9ad4a8bfba8b41d483ea1ac627984620&type=AllBeacon",
+   "date": "2026-12-22",
+   "deadline": "2027-01-13",
+   "contact": "代理 浙江豪圣建设项目管理有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "(询比采购)[以询比采购方式开展青岛财富中心绿植养护服务的采购/1601-PS202612220828]采购公告（中国对外经济贸易信托有限公司）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_scmsinochem_2135551227741978625&type=AllBeacon",
+   "date": "2026-12-23",
+   "deadline": "2026-12-28",
+   "contact": "",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "2026-ZH-0130 中信银行股份有限公司金融市场资产配置及组合管理软件及维保采购项目招标公告",
+   "url": "https://ebid.cfhc.citic/cms/default/webfile/ywgg1/20261223/1320423283140591616.html",
+   "date": "2026-12-23",
+   "deadline": "",
+   "contact": "",
+   "source": "中信金控采购共享平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "中信银行地图资源数据项目供应商征集公告",
+   "url": "https://ebid.cfhc.citic/cms/default/webfile/gyszj/20261223/1320452454688489472.html",
+   "date": "2026-12-23",
+   "deadline": "",
+   "contact": "",
+   "source": "中信金控采购共享平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "金华银行影像管理平台国产化项目招标公告（金华银行股份有限公司）",
+   "url": "https://www.kuaicha365.com/",
+   "date": "2026-12-21",
+   "deadline": "2026-12-28",
+   "contact": "",
+   "source": "快查",
+   "origin": "lcy"
+  },
+  {
+   "title": "衡泰投资交易管理系统对接中银理财事前公示",
+   "url": "https://www.sdicc.com.cn/cgxx/preNoticeDetail?guid=f237e41f-4fb4-4321-bb9c-b689bc7db7e9&fromType=10",
+   "date": "2026-12-23",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  },
+  {
+   "title": "资产估值核算系统对接中银理财事前公示",
+   "url": "https://www.sdicc.com.cn/cgxx/preNoticeDetail?guid=60dd8a7e-dc70-4b97-bdb8-b350a43bfec1&fromType=10",
+   "date": "2026-12-23",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  },
+  {
+   "title": "CFCA数字身份平台服务事前公示",
+   "url": "https://www.sdicc.com.cn/cgxx/preNoticeDetail?guid=9f23cb36-ad76-4aec-9ff7-f1d8d7961540&fromType=10",
+   "date": "2026-12-23",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  },
+  {
+   "title": "二代数据综合报送系统和征信查询管理系统2027年度维护服务候选人公示",
+   "url": "https://www.sdicc.com.cn/cgxx/zbhxrDetail?bdGuid=db0d0f9e-1998-4547-bafe-fa12feaece88&guid=5239848f-c6d6-481e-8df6-73d3c56c652f-0",
+   "date": "2026-12-23",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  },
+  {
+   "title": "客户关系管理系统（CRM）二期项目候选人公示",
+   "url": "https://www.sdicc.com.cn/cgxx/zbhxrDetail?bdGuid=96c171d5-2cb1-4241-84bd-09a07e1f78bf&guid=5f1c839c-915f-4f64-a346-59118a886264-0",
+   "date": "2026-12-23",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  },
+  {
+   "title": "增值税管理系统2026年度维护服务结果公告",
+   "url": "https://www.sdicc.com.cn/cgxx/zbjgDetail?bdGuid=fcb5f5c1-c6bc-451e-877d-bd8b0ddfd403&guid=b5260fb1-468d-41e9-81bd-5e04d6e5220a",
+   "date": "2026-12-23",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  }
+ ]
+}

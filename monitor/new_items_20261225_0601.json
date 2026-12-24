@@ -1,0 +1,52 @@
+{
+ "run_at": "2026-12-25 06:01:51",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 7,
+   "new_count": 5
+  }
+ ],
+ "new_items": [
+  {
+   "title": "建行广东省分行商户专业化服务外包项目供应商市场调研公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/24192740.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "桓台农商银行2027年权益平台及收单服务续签合同项目成交结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/24192641.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "江阴农商银行数字人民币对接联合银行2.0相关改造项目供应商征集公告",
+   "date": "2026-12-24",
+   "url": "https://www.mpaypass.com.cn/news/202612/24192358.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "厦门银行新一代反洗钱系统供应商寻源公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/24185902.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "盛京银行2026年零售业务催收系统建设项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/24184636.html",
+   "source": "移动支付网"
+  }
+ ]
+}

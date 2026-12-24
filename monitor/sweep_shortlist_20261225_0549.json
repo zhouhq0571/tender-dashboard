@@ -1,0 +1,201 @@
+{
+ "run_at": "20261225_0549",
+ "window": 3,
+ "channels": {
+  "vip_tb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 3,
+   "tail": "OK 3/40 -> subscribe_items_tabbit_20261225_0549.json"
+  },
+  "kc": {
+   "status": "timeout",
+   "files": 0,
+   "kept": 0,
+   "tail": ""
+  },
+  "qlsub": {
+   "status": "ok",
+   "files": 2,
+   "kept": 3,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/subscribe_items_20261225_0555.json"
+  },
+  "l1bank": {
+   "status": "ok",
+   "files": 1,
+   "kept": 7,
+   "tail": " KEEP: 交银金融大厦幕墙安全检查项目失败公告 |  | 交通银行智采平台 | https://bocom-gys.bankcomm.com/espuser/register/noticeDetail"
+  },
+  "ccb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 6,
+   "tail": " KEEP: 云南省分行2027-28年度专债及投融资咨询服务招标公告 | 截止"
+  },
+  "lcy": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "  乐采云兜底-B-轮转城商行:台州银行: error: HTTP Error 403: Forbidden 共0条 keep0"
+  },
+  "lecaiyun": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "  乐采云WAF兜底-快查API定向补: error: HTTP Error 403: Forbidden 共0条 keep0"
+  },
+  "sdicc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 26,
+   "tail": " KEEP: 2026-12-15 [结果公告] 2026-2027年度电子签章系统运维服务结果公告"
+  },
+  "sm": {
+   "status": "ok",
+   "files": 1,
+   "kept": 5,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_20261225_0601.json"
+  },
+  "qlsearch": {
+   "status": "ok",
+   "files": 1,
+   "kept": 1,
+   "tail": "qlsearch: 关键词1组 原始20 预筛保留1 -> /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_qlsearch_20261225_0"
+  },
+  "_scope_gate": {
+   "status": "ok",
+   "kept": 14,
+   "blocked": 0
+  },
+  "_biz_gate": {
+   "status": "ok",
+   "kept": 13,
+   "blocked": 1,
+   "sample": [
+    "中国邮政储蓄银行2027-2029年信用卡早期电话催收外包服"
+   ]
+  }
+ },
+ "merged": 51,
+ "pre_dedup": 43,
+ "fresh": 13,
+ "items": [
+  {
+   "title": "渤银理财估值系统续建需求建设项目（2026年第1批次）单一来源采购公示",
+   "url": "https://www.qianlima.com/bid-660427225.html",
+   "date": "2026-12-24",
+   "deadline": "",
+   "contact": "",
+   "source": "vip_tb",
+   "origin": "vip_tb"
+  },
+  {
+   "title": "长安银行股份有限公司综合代销业务系统（原财富管理平台）信创改造及功能升级项目-变更公告",
+   "url": "https://www.qianlima.com/bid-660445414.html",
+   "date": "2026-12-24",
+   "deadline": "",
+   "contact": "",
+   "source": "vip_tb",
+   "origin": "vip_tb"
+  },
+  {
+   "title": "长安银行股份有限公司综合代销业务系统（原财富管理平台）信创改造及功能升级项目招标公告",
+   "url": "https://www.qianlima.com/bid-660247557.html",
+   "date": "2026-12-24",
+   "deadline": "",
+   "contact": "",
+   "source": "vip_tb",
+   "origin": "vip_tb"
+  },
+  {
+   "title": "中国邮政储蓄银行运营数据中心合肥分中心2026年物理安全加固改造项目公开招标公告",
+   "url": "https://cg.psbc.com/cms/default/webfile/1ywgg2/20261224/1320804679935852544.html",
+   "date": "2026-12-24",
+   "deadline": "",
+   "contact": "",
+   "source": "中国邮政储蓄银行邮银易采平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "中信银行股份有限公司上海分行交易结算科技运维外包服务项目招标公告",
+   "url": "https://ebid.cfhc.citic/cms/default/webfile/ywgg1/20261224/1320687794393186304.html",
+   "date": "2026-12-24",
+   "deadline": "",
+   "contact": "",
+   "source": "中信金控采购共享平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "中信银行大连分行个人信贷业务信息科技外包服务采购项目招标公告",
+   "url": "https://ebid.cfhc.citic/cms/default/webfile/ywgg1/20261224/1320684412760752128.html",
+   "date": "2026-12-24",
+   "deadline": "",
+   "contact": "",
+   "source": "中信金控采购共享平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "2027年度中债数据服务候选人公示",
+   "url": "https://www.sdicc.com.cn/cgxx/zbhxrDetail?bdGuid=eaccf77e-f962-40d7-8643-cb7b5bedda8b&guid=0113d752-9ba1-458c-ab71-11a1a067bdc8-0",
+   "date": "2026-12-24",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  },
+  {
+   "title": "建行广东省分行商户专业化服务外包项目供应商市场调研公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/24192740.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "桓台农商银行2027年权益平台及收单服务续签合同项目成交结果公示",
+   "url": "https://www.mpaypass.com.cn/news/202612/24192641.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "江阴农商银行数字人民币对接联合银行2.0相关改造项目供应商征集公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/24192358.html",
+   "date": "2026-12-24",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "厦门银行新一代反洗钱系统供应商寻源公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/24185902.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "盛京银行2026年零售业务催收系统建设项目中标候选人公示",
+   "url": "https://www.mpaypass.com.cn/news/202612/24184636.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "青岛山大齐鲁医院青岛山大齐鲁医院DRG综合分析与运营管控系统采购项目( 信创 在正文中 )",
+   "url": "https://www.qianlima.com/bid-660581768.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "qlsearch",
+   "origin": "qlsearch"
+  }
+ ]
+}

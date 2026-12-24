@@ -1,0 +1,2788 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<!-- build-trigger 2026-07-19-2259 -->
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+<meta name="mobile-web-app-capable" content="yes"/>
+<link rel="manifest" href="/manifest.webmanifest"/>
+<meta name="theme-color" content="#0a2540"/>
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0"/>
+<meta content="no-cache" http-equiv="Pragma"/>
+<meta content="0" http-equiv="Expires"/>
+<title>恒生银信招标资讯每日速递 | 2026年12月24日（更新）v593</title>
+<meta content="适合恒生银信LBO关注和参与的银行及理财子公司、信托公司近期公开发布的最新有效招标资讯信息/每日看板，可供行业销售/解决方案/产品售前人员日常工作参考了解。" name="description"/>
+<meta property="og:title" content="恒生银信招标资讯速递"/>
+<meta property="og:description" content="适合恒生银信LBO关注和参与的银行及理财子公司、信托公司近期公开发布的最新有效招标资讯信息/每日看板，可供行业销售/解决方案/产品售前人员日常工作参考了解。"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://hstender.cn/"/>
+<meta property="og:image" content="https://hstender.cn/og-image.png"/>
+<meta property="og:locale" content="zh_CN"/>
+<style>
+:root { --primary: #0f2a4a; --primary-light: #1e4a7a; --primary-soft: #e8f0f8; --accent: #c41e3a; --accent-light: #e85d75; --accent-soft: #fef2f2; --gold: #b8860b; --gold-light: #d4a843; --gold-soft: #fffbeb; --bg: #f5f7fa; --card: #ffffff; --text: #1a202c; --text-light: #64748b; --text-muted: #94a3b8; --border: #e2e8f0; --border-light: #f1f5f9; --shadow: 0 4px 16px rgba(15, 42, 74, 0.08); --shadow-lg: 0 8px 30px rgba(15, 42, 74, 0.12); --radius: 10px; --radius-sm: 6px; }
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.cover{background:linear-gradient(145deg,#0a2540 0%,#1e3a5f 50%,#2c5282 100%);min-height:360px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:white;padding:40px 40px 56px;position:relative;overflow:hidden}
+.cover::before{content:"";position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(255,255,255,0.03) 1px,transparent 1px);background-size:40px 40px;opacity:0.5}
+.cover-content{position:relative;z-index:2;max-width:800px}
+.cover-brand{position:relative;z-index:2;display:flex;align-items:center;gap:14px;margin-bottom:24px;justify-content:center}
+.cover-brand div:first-child{font-size:56px !important;margin-bottom:0 !important;filter:drop-shadow(0 4px 16px rgba(212,168,67,0.4));animation:logoFloat 4s ease-in-out infinite}
+@keyframes logoFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.cover h1{font-size:42px;font-weight:900;margin-bottom:16px;letter-spacing:2px;line-height:1.2;text-shadow:0 2px 20px rgba(0,0,0,0.3);background:linear-gradient(135deg,#ffffff 0%,#f0e6d3 50%,#d4a843 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;position:relative;display:inline-block}
+.cover h1::after{content:"";position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);width:80px;height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent);border-radius:2px}
+.cover-subtitle{font-size:16px;opacity:0.9;margin-bottom:8px;font-weight:500;letter-spacing:3px;color:#e8d5b7}
+.cover-meta{font-size:14px;opacity:0.75;margin-bottom:10px;font-weight:400;letter-spacing:1px}
+.cover-author{font-size:14px;margin-top:24px;padding:12px 28px;background:rgba(255,255,255,0.1);border-radius:8px;border-left:3px solid var(--gold);display:inline-block;backdrop-filter:blur(10px);letter-spacing:1px}
+.cover-disclaimer{font-size:11px;opacity:0.5;margin-top:16px;letter-spacing:0.5px;max-width:600px;margin-left:auto;margin-right:auto;line-height:1.6}
+.stats-bar{display:flex;justify-content:center;gap:14px;padding:24px 20px;flex-wrap:wrap;max-width:1400px;margin:0 auto}
+.stat-card{background:var(--card);border-radius:var(--radius);padding:20px 28px;text-align:center;box-shadow:var(--shadow);min-width:150px;transition:all 0.3s;cursor:pointer;position:relative;overflow:hidden;border-top:3px solid transparent}
+.stat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-top-color:var(--primary-light)}
+.stat-card .number{font-size:32px;font-weight:700;color:var(--primary-light);margin-bottom:4px;transition:color 0.3s}
+.stat-card:hover .number{color:var(--primary)}
+.stat-card .label{font-size:12px;color:var(--text-light);font-weight:500}
+.stat-card.strong{border-top-color:var(--accent)}
+.stat-card.strong .number{color:var(--accent)}
+.stat-card.suggest{border-top-color:var(--gold)}
+.stat-card.suggest .number{color:var(--gold)}
+.filter-panel{background:var(--card);border-radius:var(--radius);padding:24px 24px 20px;margin:0 20px 16px;box-shadow:var(--shadow);max-width:1400px;margin-left:auto;margin-right:auto;border:1px solid var(--border-light)}
+.filter-panel h3{font-size:13px;color:var(--text-light);margin-bottom:10px;font-weight:500;display:flex;align-items:center;gap:6px}
+.filter-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.filter-row select{padding:7px 8px;border:1px solid var(--border);border-radius:var(--radius-sm);font-size:12px;background:white;min-width:0;flex:1 1 0;cursor:pointer;outline:none;transition:all 0.2s;color:var(--text);text-overflow:ellipsis}
+.filter-row select:focus{border-color:var(--primary-light);box-shadow:0 0 0 3px var(--primary-soft)}
+.filter-row input{padding:7px 10px;border:1px solid var(--border);border-radius:var(--radius-sm);font-size:12px;min-width:0;flex:1.3 1 0;outline:none;transition:all 0.2s}
+.filter-row input:focus{border-color:var(--primary-light);box-shadow:0 0 0 3px var(--primary-soft)}
+.msd{position:relative;min-width:0;flex:1 1 0}
+.msd-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:6px;padding:7px 10px;border:1px solid var(--border);border-radius:var(--radius-sm);font-size:12px;background:white;cursor:pointer;outline:none;transition:all 0.2s;color:var(--text)}
+.msd-btn:focus{border-color:var(--primary-light);box-shadow:0 0 0 3px var(--primary-soft)}
+.msd.msd-wide{flex:1.4 1 0}
+.msd-label{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.msd-btn.has-val{border-color:var(--primary-light);color:var(--primary)}
+.msd-arrow{color:var(--text-muted);font-size:10px;flex:0 0 auto}
+.msd-panel{display:none;position:absolute;top:calc(100% + 4px);left:0;min-width:100%;width:max-content;max-width:340px;background:white;border:1px solid var(--border);border-radius:var(--radius-sm);box-shadow:0 6px 20px rgba(0,0,0,.12);z-index:60;padding:6px;box-sizing:border-box}
+.msd.open .msd-panel{display:block}
+.msd-search{width:100%;padding:6px 8px;border:1px solid var(--border);border-radius:var(--radius-sm);font-size:12px;margin-bottom:4px;box-sizing:border-box;outline:none}
+.msd-search:focus{border-color:var(--primary-light)}
+.msd-tools{display:flex;gap:10px;padding:2px 4px 6px;font-size:11px}
+.msd-do{color:var(--primary-light);cursor:pointer;user-select:none}
+.msd-do:hover{text-decoration:underline}
+.msd-list{max-height:240px;overflow-y:auto}
+.msd-item{display:flex;align-items:center;gap:6px;padding:5px 6px;font-size:12px;cursor:pointer;border-radius:4px}
+.msd-item:hover{background:var(--primary-soft)}
+.msd-item input{pointer-events:none;margin:0;flex:0 0 auto}
+.msd-item span{overflow:hidden;text-overflow:ellipsis}
+.msd-empty{padding:8px;font-size:12px;color:var(--text-muted);text-align:center}
+.reset-btn{padding:7px 14px;background:var(--border-light);color:var(--text-light);border:none;border-radius:var(--radius-sm);font-size:12px;cursor:pointer;transition:all 0.2s;font-weight:500;flex:0 0 auto;white-space:nowrap}
+.reset-btn:hover{background:var(--border);color:var(--text)}
+@media(min-width:1025px){.filter-row{flex-wrap:nowrap}}
+.active-filters{display:none;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.active-filters.show{display:flex}
+.active-filters-label{font-size:12px;color:var(--text-muted);font-weight:500}
+.filter-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;background:var(--primary-soft);color:var(--primary-light);border-radius:20px;font-size:11px;font-weight:500;cursor:pointer;transition:all 0.2s}
+.filter-chip:hover{background:var(--primary-light);color:white}
+.filter-chip .remove{font-size:14px;line-height:1}
+.biz-tag-filter{display:flex;gap:6px;flex-wrap:wrap}
+.filter-tag-btn{padding:5px 12px;border:1px solid var(--border);border-radius:20px;background:white;font-size:11px;cursor:pointer;transition:all 0.2s;color:var(--text-light);font-weight:500}
+.filter-tag-btn:hover{background:var(--primary-soft);color:var(--primary);border-color:var(--primary-light)}
+.filter-tag-btn.active{background:var(--primary);color:white;border-color:var(--primary);box-shadow:0 2px 8px rgba(15,42,74,0.2)}
+.container{max-width:1400px;margin:0 auto;padding:0 20px 40px}
+.section{background:var(--card);border-radius:var(--radius);margin-bottom:20px;box-shadow:var(--shadow);overflow:hidden}
+.group-tabs{display:flex;gap:0;border-bottom:1px solid var(--border);background:#f8fafc;overflow-x:auto}
+.group-tab{padding:12px 24px;cursor:pointer;border-bottom:3px solid transparent;font-weight:500;font-size:13px;color:var(--text-light);transition:all 0.2s;white-space:nowrap;flex-shrink:0}
+.group-tab.active{border-bottom-color:var(--primary);color:var(--primary);background:white}
+.group-tab:hover{color:var(--primary);background:rgba(15,42,74,0.03)}
+.tab-content{display:none;padding:0;animation:fadeIn 0.3s ease}
+.tab-content.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.table-wrap{overflow:auto;padding:0;background:var(--card);max-height:620px}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px;min-width:1210px;table-layout:fixed}
+th{background:#f8fafc;padding:12px 10px;text-align:center;font-weight:600;color:var(--primary);border-bottom:2px solid var(--primary-light);white-space:nowrap;font-size:12px;position:sticky;top:0;z-index:10;letter-spacing:0.5px;text-transform:uppercase;box-shadow:0 2px 4px rgba(15,42,74,0.06)}
+th.sortable{cursor:pointer;user-select:none;transition:background 0.2s,color 0.2s}
+th.sortable:hover{background:var(--primary-soft)}
+th.sortable .sort-arrow{display:inline-block;margin-left:3px;font-size:12.5px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:#9db2c8;transition:color 0.2s}
+th.sortable.sorted{color:var(--primary-light)}
+th.sortable.sorted .sort-arrow{color:var(--gold);font-weight:700}
+@media(min-width:769px){#filter-sort{display:none}}
+td{padding:14px 10px;border-bottom:1px solid var(--border-light);vertical-align:middle;text-align:center;font-size:12.5px;transition:background 0.2s ease}
+tr.zebra td{background:#fafbfc}
+tr:hover td{background:var(--primary-soft)}
+tr{position:relative;transition:all 0.2s ease}
+tr::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:transparent;transition:background 0.2s}
+tr:hover::before{background:var(--primary-light)}
+.col-seq{width:36px;min-width:36px;color:var(--text-muted);font-weight:500}
+.col-region{width:48px;min-width:48px}
+.col-province{width:56px;min-width:56px;font-weight:500}
+.col-company{width:110px;min-width:110px}
+.col-project{width:150px;min-width:150px;font-weight:500;color:var(--primary)}
+.col-overview{width:260px;min-width:260px;color:var(--text-light);line-height:1.5}
+.col-budget{width:100px;min-width:100px;font-family:"SF Mono",Monaco,monospace;font-weight:600;color:var(--primary)}
+.col-deadline{width:100px;min-width:100px;font-weight:500}
+.col-method{width:90px;min-width:90px}
+.col-contact{width:185px;min-width:185px;font-size:11px;color:var(--text-light);line-height:1.4;word-wrap:break-word}
+.col-tags{width:130px;min-width:130px}
+.col-rec{width:120px;min-width:120px}
+.col-url{width:110px;min-width:110px}
+td.col-project,td.col-overview,td.col-contact,td.col-tags{text-align:left !important}
+td.col-company{text-align:center !important}
+th.col-seq,td.col-seq{position:sticky;left:0;z-index:11;background:inherit}
+th.col-region,td.col-region{position:sticky;left:36px;z-index:11;background:inherit}
+th.col-province,td.col-province{position:sticky;left:84px;z-index:11;background:inherit}
+th.col-company,td.col-company{position:sticky;left:140px;z-index:11;background:inherit}
+th.col-project,td.col-project{position:sticky;left:250px;z-index:11;background:inherit}
+th.col-seq,th.col-region,th.col-province,th.col-company,th.col-project{z-index:15;background:#f8fafc}
+td.col-seq,td.col-region,td.col-province,td.col-company,td.col-project{background:var(--card)}
+tr.zebra td.col-seq,tr.zebra td.col-region,tr.zebra td.col-province,tr.zebra td.col-company,tr.zebra td.col-project{background:#fafbfc}
+tr:hover td.col-seq,tr:hover td.col-region,tr:hover td.col-province,tr:hover td.col-company,tr:hover td.col-project{background:var(--primary-soft)}
+th.col-project,td.col-project{border-right:2px solid var(--primary-light)}
+.region-badge{display:inline-block;padding:3px 8px;border-radius:4px;font-size:10px;font-weight:600;background:var(--primary-soft);color:var(--primary);letter-spacing:0.5px}
+.method-badge{display:inline-block;padding:3px 8px;border-radius:4px;font-size:10px;font-weight:500;background:#f1f5f9;color:var(--text-light);border:1px solid var(--border)}
+.biz-tag{display:inline-block;padding:3px 10px;border-radius:12px;font-size:11px;margin:2px;cursor:pointer;transition:all 0.2s;background:#ebf8ff;color:#2b6cb0;border:1px solid #bee3f8;white-space:nowrap}
+.biz-tag:hover{background:#2b6cb0;color:white;transform:scale(1.05);box-shadow:0 2px 6px rgba(43,108,176,0.3)}
+.rec-strong{color:var(--accent);font-weight:700;background:var(--accent-soft);padding:4px 10px;border-radius:6px;display:inline-block;border:1px solid rgba(196,30,58,0.15);font-size:11.5px;border-left:3px solid var(--accent)}
+.rec-suggest{color:var(--gold);font-weight:700;background:var(--gold-soft);padding:4px 10px;border-radius:6px;display:inline-block;border:1px solid rgba(184,134,11,0.15);font-size:11.5px;border-left:3px solid var(--gold)}
+.rec-watch{color:var(--text-light);font-weight:500;background:#f7fafc;padding:4px 10px;border-radius:6px;display:inline-block;font-size:11.5px}
+.rec-no{color:var(--text-muted);font-weight:500;background:#f7fafc;padding:4px 10px;border-radius:6px;display:inline-block;font-size:11.5px;opacity:0.7}
+.rec-none{color:var(--text-muted);font-weight:500;background:#f0f0f0;padding:4px 10px;border-radius:6px;display:inline-block;font-size:11.5px;opacity:0.6;text-decoration:line-through}
+.url-link-colored{color:var(--primary-light);text-decoration:none;font-size:11px;font-weight:500;transition:all 0.2s;display:inline-block;padding:3px 8px;background:var(--primary-soft);border-radius:4px;line-height:1.4}
+.url-link-colored:hover{background:var(--primary-light);color:white}
+.result-count{padding:14px 20px;font-size:13px;color:var(--text-light);border-bottom:1px solid var(--border);background:#fafbfc;display:flex;align-items:center;gap:8px;font-weight:500}
+.result-count span{font-weight:700;color:var(--primary);font-size:15px;transition:all 0.3s}
+.result-count span.changed{color:var(--accent);transform:scale(1.2)}
+.empty-state{display:none;padding:60px 20px;text-align:center;color:var(--text-muted)}
+.empty-state.show{display:block}
+.empty-state-icon{font-size:48px;margin-bottom:16px;opacity:0.4}
+.empty-state-text{font-size:15px;margin-bottom:8px}
+.empty-state-hint{font-size:13px;opacity:0.7}
+.footer-section{background:linear-gradient(145deg,#0a2540 0%,#1e3a5f 50%,#2c5282 100%);color:white;padding:50px 40px;text-align:center;margin-top:30px;position:relative;overflow:hidden}
+.footer-section::before{content:"";position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(255,255,255,0.02) 1px,transparent 1px);background-size:40px 40px;opacity:0.5}
+/* 2026-11-19 封底个人签章（部署标准同金融要闻周报封底：高清透明PNG、右下、58px、不拦截点击） */
+.footer-seal{position:absolute;z-index:4;right:36px;bottom:26px;width:58px;height:auto;opacity:.95;pointer-events:none;user-select:none;transform:rotate(-6deg);filter:drop-shadow(0 1px 3px rgba(0,0,0,.25))}
+@media(max-width:768px){.footer-seal{right:18px;bottom:18px;width:44px}}
+.footer-content{position:relative;z-index:2;max-width:800px;margin:0 auto}
+.footer-brand{display:flex;align-items:center;gap:12px;justify-content:center;margin-bottom:20px}
+.footer-section h2{font-size:28px;margin-bottom:12px;font-weight:700;letter-spacing:1px}
+.footer-section p{font-size:13px;opacity:0.8;line-height:2}
+.footer-disclaimer{font-size:11px;opacity:0.5;margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,0.15);max-width:700px;margin-left:auto;margin-right:auto;line-height:1.8}
+@media(max-width:1024px){.cover h1{font-size:30px}.stats-bar{gap:10px}.stat-card{min-width:130px;padding:16px 20px}.filter-row{flex-wrap:wrap}}
+@media(max-width:768px){.cover{min-height:280px;padding:30px 20px 40px}.cover h1{font-size:26px}.stats-bar{gap:8px}.stat-card{min-width:100px;padding:14px 16px}.stat-card .number{font-size:24px}.filter-panel{padding:16px}.filter-row{flex-direction:column;align-items:stretch;gap:8px}.filter-row select,.filter-row input{width:100%}.group-tab{padding:10px 14px;font-size:12px}th,td{padding:8px 6px;font-size:11px}.col-overview{max-width:200px}th.col-seq,td.col-seq,th.col-region,td.col-region,th.col-province,td.col-province,th.col-company,td.col-company,th.col-project,td.col-project{position:static;left:auto;z-index:auto}th.col-project,td.col-project{border-right:none}}
+@media(max-width:480px){.cover h1{font-size:20px}.cover-subtitle{font-size:13px}.biz-tag-filter{overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.filter-tag-btn{flex-shrink:0}.table-wrap{max-height:500px}}
+/* ===== 2026-12-02 手机横屏阅读支持：原生横屏自动紧凑模式（周老师 12-02 定调：静默自动，无按钮）===== */
+@media (orientation:landscape) and (max-height:560px){
+.cover{min-height:130px;padding:14px 20px 18px}
+.cover-brand div:first-child{font-size:30px !important;margin-bottom:8px !important}
+.cover h1{font-size:20px;margin-bottom:6px}
+.cover h1::after{bottom:-4px;height:2px}
+.cover-subtitle{font-size:11px;margin-bottom:4px;letter-spacing:1px}
+.cover-meta{font-size:10px}
+.stats-bar{gap:6px;padding:0 10px}
+.stat-card{min-width:76px;padding:6px 8px}
+.stat-card .number{font-size:16px}
+.filter-panel{padding:8px 10px}
+.filter-row{gap:6px}
+.group-tab{padding:5px 9px;font-size:11px}
+th,td{padding:4px 4px;font-size:10px}
+.table-wrap{max-height:none}
+.footer-section{padding:16px 20px}
+}
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="cover-content">
+<div class="cover-brand">
+<div style="font-size:48px;margin-bottom:8px">🏦</div>
+</div>
+<h1>恒生银信招标资讯每日速递</h1>
+<div class="cover-subtitle">银行信托事业群&nbsp;&nbsp;销售代表/解决方案&amp;售前人员专用</div>
+<div class="cover-meta" id="cover-update-time">数据更新时间：2026年12月24日 下午</div>
+<div class="cover-author">编制单位：恒生电子银信解决方案部</div>
+<div class="cover-disclaimer">免责声明：本看板数据由AI辅助生成，仅供内部参考，具体以招标单位官方文件为准。</div>
+</div>
+</div>
+<div class="stats-bar">
+<div class="stat-card" onclick="showTab('all')"><div class="number" id="stat-all">0</div><div class="label">有效招标总数</div></div>
+<div class="stat-card" onclick="showTab('bank')"><div class="number" id="stat-bank">0</div><div class="label">银行行业</div></div>
+<div class="stat-card" onclick="showTab('trust')"><div class="number" id="stat-trust">0</div><div class="label">信托行业</div></div>
+<div class="stat-card strong" onclick="showTab('strong')"><div class="number" id="stat-strong">0</div><div class="label">强烈建议投标</div></div>
+<div class="stat-card suggest" onclick="showTab('suggest')"><div class="number" id="stat-suggest">0</div><div class="label">建议投标</div></div>
+</div>
+<div class="filter-panel">
+<div class="filter-row">
+<div class="msd" data-msd="province"><button type="button" class="msd-btn" onclick="toggleMsd('province')"><span class="msd-label">全部省份</span><span class="msd-arrow">▾</span></button><div class="msd-panel"><div class="msd-tools"><span class="msd-do" onclick="msdAll('province')">全选</span><span class="msd-do" onclick="msdClear('province')">清空</span></div><div class="msd-list"></div></div></div>
+<div class="msd" data-msd="method"><button type="button" class="msd-btn" onclick="toggleMsd('method')"><span class="msd-label">全部招标方式</span><span class="msd-arrow">▾</span></button><div class="msd-panel"><div class="msd-tools"><span class="msd-do" onclick="msdAll('method')">全选</span><span class="msd-do" onclick="msdClear('method')">清空</span></div><div class="msd-list"></div></div></div>
+<div class="msd" data-msd="rec"><button type="button" class="msd-btn" onclick="toggleMsd('rec')"><span class="msd-label">全部投标建议</span><span class="msd-arrow">▾</span></button><div class="msd-panel"><div class="msd-tools"><span class="msd-do" onclick="msdAll('rec')">全选</span><span class="msd-do" onclick="msdClear('rec')">清空</span></div><div class="msd-list"></div></div></div>
+<div class="msd msd-wide" data-msd="company"><button type="button" class="msd-btn" onclick="toggleMsd('company')"><span class="msd-label">全部招标单位</span><span class="msd-arrow">▾</span></button><div class="msd-panel"><input class="msd-search" oninput="msdFilterList('company',this.value)" placeholder="🔍 关键词过滤列表（支持简称：邮储/工行/建行...）"/><div class="msd-tools"><span class="msd-do" onclick="msdAll('company')">全选(列表内)</span><span class="msd-do" onclick="msdClear('company')">清空</span></div><div class="msd-list"></div></div></div>
+<div class="msd" data-msd="source"><button type="button" class="msd-btn" onclick="toggleMsd('source')"><span class="msd-label">全部信息来源</span><span class="msd-arrow">▾</span></button><div class="msd-panel"><div class="msd-tools"><span class="msd-do" onclick="msdAll('source')">全选</span><span class="msd-do" onclick="msdClear('source')">清空</span></div><div class="msd-list"></div></div></div>
+<input id="filter-search" oninput="applyFilters()" placeholder="🔍 搜索项目名称..." type="text"/>
+<select id="filter-sort"><option value="">默认顺序</option><option value="deadline-asc">截止日：近→远</option><option value="deadline-desc">截止日：远→近</option><option value="budget-desc">预算：高→低</option><option value="budget-asc">预算：低→高</option><option value="company-asc">招标单位：A→Z</option><option value="rec-asc">投标建议：强→弱</option></select>
+<button class="reset-btn" onclick="resetFilters()">↺ 重置筛选</button>
+</div>
+<div class="active-filters" id="active-filters">
+<span class="active-filters-label">已选条件：</span>
+<span id="active-filters-container"></span>
+</div>
+<h3>💡 点击业务标签快速筛选（支持组合筛选）：</h3>
+<div class="biz-tag-filter">
+<button class="filter-tag-btn active" data-tag="" onclick="filterByTag('')">全部</button>
+<button class="filter-tag-btn" data-tag="财富管理" onclick="filterByTag('财富管理')">财富管理</button>
+<button class="filter-tag-btn" data-tag="资产管理" onclick="filterByTag('资产管理')">资产管理</button>
+<button class="filter-tag-btn" data-tag="资产托管" onclick="filterByTag('资产托管')">资产托管</button>
+<button class="filter-tag-btn" data-tag="金市/资金/同业" onclick="filterByTag('金市/资金/同业')">金市/资金/同业</button>
+<button class="filter-tag-btn" data-tag="公司金融" onclick="filterByTag('公司金融')">公司金融</button>
+<button class="filter-tag-btn" data-tag="资产服务信托" onclick="filterByTag('资产服务信托')">资产服务信托</button>
+<button class="filter-tag-btn" data-tag="风控合规" onclick="filterByTag('风控合规')">风控合规</button>
+<button class="filter-tag-btn" data-tag="信创" onclick="filterByTag('信创')">信创</button>
+<button class="filter-tag-btn" data-tag="大模型应用" onclick="filterByTag('大模型应用')">大模型应用</button>
+<button class="filter-tag-btn" data-tag="渠道系统" onclick="filterByTag('渠道系统')">渠道系统</button>
+<button class="filter-tag-btn" data-tag="数据平台" onclick="filterByTag('数据平台')">数据平台</button>
+<button class="filter-tag-btn" data-tag="数据服务" onclick="filterByTag('数据服务')">数据服务</button>
+<button class="filter-tag-btn" data-tag="运维服务" onclick="filterByTag('运维服务')">运维服务</button>
+<button class="filter-tag-btn" data-tag="人力外包" onclick="filterByTag('人力外包')">人力外包</button>
+<button class="filter-tag-btn" data-tag="其他" onclick="filterByTag('其他')">其他</button>
+</div>
+</div>
+<div class="container">
+<div class="section">
+<div class="group-tabs">
+<div class="group-tab active" onclick="showTab('all')" id="tab-title-all">全部有效招标 (0)</div>
+<div class="group-tab" onclick="showTab('bank')" id="tab-title-bank">银行行业 (0)</div>
+<div class="group-tab" onclick="showTab('trust')" id="tab-title-trust">信托行业 (0)</div>
+<div class="group-tab" onclick="showTab('strong')" id="tab-title-strong">强烈建议投标 (0)</div>
+<div class="group-tab" onclick="showTab('suggest')" id="tab-title-suggest">建议投标 (0)</div>
+</div>
+<div class="tab-content active" id="tab-all">
+<div class="result-count">显示 <span id="count-all">0</span> 条记录</div>
+<div class="empty-state" id="empty-all">
+<div class="empty-state-icon">🔍</div>
+<div class="empty-state-text">未找到符合条件的招标信息</div>
+<div class="empty-state-hint">请尝试调整筛选条件或点击"重置筛选"</div>
+</div>
+<div class="table-wrap"><table><thead><tr><th class="col-seq">序号</th><th class="col-region">大区</th><th class="col-province">省份</th><th class="col-company">招标单位</th><th class="col-project">项目名称</th><th class="col-overview">项目概况和招标范围</th><th class="col-budget">预算金额</th><th class="col-deadline">投标截止日期</th><th class="col-method">招标方式</th><th class="col-contact">项目咨询/联系方式</th><th class="col-tags">业务标签</th><th class="col-rec">投标建议</th><th class="col-url">信息来源</th></tr></thead><tbody id="tbody-all"></tbody></table></div>
+</div>
+<div class="tab-content" id="tab-bank">
+<div class="result-count">显示 <span id="count-bank">0</span> 条记录</div>
+<div class="empty-state" id="empty-bank">
+<div class="empty-state-icon">🔍</div>
+<div class="empty-state-text">未找到符合条件的招标信息</div>
+<div class="empty-state-hint">请尝试调整筛选条件或点击"重置筛选"</div>
+</div>
+<div class="table-wrap"><table><thead><tr><th class="col-seq">序号</th><th class="col-region">大区</th><th class="col-province">省份</th><th class="col-company">招标单位</th><th class="col-project">项目名称</th><th class="col-overview">项目概况和招标范围</th><th class="col-budget">预算金额</th><th class="col-deadline">投标截止日期</th><th class="col-method">招标方式</th><th class="col-contact">项目咨询/联系方式</th><th class="col-tags">业务标签</th><th class="col-rec">投标建议</th><th class="col-url">信息来源</th></tr></thead><tbody id="tbody-bank"></tbody></table></div>
+</div>
+<div class="tab-content" id="tab-trust">
+<div class="result-count">显示 <span id="count-trust">0</span> 条记录</div>
+<div class="empty-state" id="empty-trust">
+<div class="empty-state-icon">🔍</div>
+<div class="empty-state-text">未找到符合条件的招标信息</div>
+<div class="empty-state-hint">请尝试调整筛选条件或点击"重置筛选"</div>
+</div>
+<div class="table-wrap"><table><thead><tr><th class="col-seq">序号</th><th class="col-region">大区</th><th class="col-province">省份</th><th class="col-company">招标单位</th><th class="col-project">项目名称</th><th class="col-overview">项目概况和招标范围</th><th class="col-budget">预算金额</th><th class="col-deadline">投标截止日期</th><th class="col-method">招标方式</th><th class="col-contact">项目咨询/联系方式</th><th class="col-tags">业务标签</th><th class="col-rec">投标建议</th><th class="col-url">信息来源</th></tr></thead><tbody id="tbody-trust"></tbody></table></div>
+</div>
+<div class="tab-content" id="tab-strong">
+<div class="result-count">显示 <span id="count-strong">0</span> 条记录</div>
+<div class="empty-state" id="empty-strong">
+<div class="empty-state-icon">🔍</div>
+<div class="empty-state-text">未找到符合条件的招标信息</div>
+<div class="empty-state-hint">请尝试调整筛选条件或点击"重置筛选"</div>
+</div>
+<div class="table-wrap"><table><thead><tr><th class="col-seq">序号</th><th class="col-region">大区</th><th class="col-province">省份</th><th class="col-company">招标单位</th><th class="col-project">项目名称</th><th class="col-overview">项目概况和招标范围</th><th class="col-budget">预算金额</th><th class="col-deadline">投标截止日期</th><th class="col-method">招标方式</th><th class="col-contact">项目咨询/联系方式</th><th class="col-tags">业务标签</th><th class="col-rec">投标建议</th><th class="col-url">信息来源</th></tr></thead><tbody id="tbody-strong"></tbody></table></div>
+</div>
+<div class="tab-content" id="tab-suggest">
+<div class="result-count">显示 <span id="count-suggest">0</span> 条记录</div>
+<div class="empty-state" id="empty-suggest">
+<div class="empty-state-icon">🔍</div>
+<div class="empty-state-text">未找到符合条件的招标信息</div>
+<div class="empty-state-hint">请尝试调整筛选条件或点击"重置筛选"</div>
+</div>
+<div class="table-wrap"><table><thead><tr><th class="col-seq">序号</th><th class="col-region">大区</th><th class="col-province">省份</th><th class="col-company">招标单位</th><th class="col-project">项目名称</th><th class="col-overview">项目概况和招标范围</th><th class="col-budget">预算金额</th><th class="col-deadline">投标截止日期</th><th class="col-method">招标方式</th><th class="col-contact">项目咨询/联系方式</th><th class="col-tags">业务标签</th><th class="col-rec">投标建议</th><th class="col-url">信息来源</th></tr></thead><tbody id="tbody-suggest"></tbody></table></div>
+</div>
+</div>
+</div>
+<div class="footer-section">
+<img class="footer-seal" src="img/zhou_hongqing_seal_hd.png" alt="周红青个人签章"/>
+<div class="footer-content">
+<div class="footer-brand">
+<div style="font-size:36px;margin-bottom:8px">🏦</div>
+<span style="font-size:16px;font-weight:600;opacity:0.9">恒生电子银信解决方案部</span>
+</div>
+<h2>恒生银信招标资讯每日速递</h2>
+<p>编制单位：恒生电子银信解决方案部<br/><span id="footer-update-time">2026年12月24日 下午</span></p>
+<div class="footer-disclaimer">
+<strong>重要声明：</strong>本看板所有数据和信息均由AI辅助生成，来源于公开招投标信息平台。信息可能存在滞后、不完整或偏差，仅供恒生电子内部销售、解决方案、售前团队研究参考使用，不构成任何投标决策依据或法律建议。具体招标信息、投标资格要求、截止日期等关键信息，请务必以各招标单位官方发布的最新招标文件为准。
+</div>
+</div>
+</div>
+
+<script type="application/json" id="tender-data">{
+  "projects": [
+    {
+      "id": 209,
+      "company": "哈尔滨银行",
+      "project": "哈尔滨银行智能反诈平台建设项目",
+      "overview": "哈尔滨银行哈尔滨银行智能反诈平台建设项目公开招标，预算298.0万元；截止2027-01-26 09:30。采购内容：哈尔滨银行智能反诈平台建设项目。",
+      "budget": "298.0万元",
+      "deadline": "2027-01-26 09:30",
+      "method": "公开招标",
+      "contact": "采购人 丛先生 0451-87792323（哈尔滨市道里区上江街888号）；代理中航招采科技（北京） 刘女士 0451-85860006转808 zhjhljfgs@avic.com",
+      "region": "东北",
+      "province": "黑龙江",
+      "tags": [
+        "风控合规",
+        "大模型应用"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://mp.weixin.qq.com/s/rl6dSSVjW18EVmbplcj-3A",
+      "source": "银行科技研究社（公众号）",
+      "date": "2026年12月24日"
+    },
+    {
+      "id": 138,
+      "company": "哈尔滨银行",
+      "project": "哈尔滨银行营销管理系统建设项目",
+      "overview": "哈尔滨银行哈尔滨银行营销管理系统建设项目公开招标，预算260.0万元；截止2026-12-30。采购内容：哈尔滨银行营销管理系统建设项目。",
+      "budget": "260.0万元",
+      "deadline": "2026-12-30",
+      "method": "公开招标",
+      "contact": "代理 公诚管理咨询有限公司",
+      "region": "东北",
+      "province": "黑龙江",
+      "tags": [
+        "财富管理"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.qianlima.com/bid-655280916.html",
+      "source": "千里马招标网",
+      "date": "2026年12月24日"
+    },
+    {
+      "id": 226,
+      "company": "北京银行",
+      "project": "北京银行机构代销私募优化-基金双录及私募改造项目（第二次）竞争性分散",
+      "overview": "北京银行北京银行机构代销私募优化-基金双录及私募改造项目（第二次）竞争性分散公开招标，预算15.0万元；截止2026-12-28。采购内容：北京银行机构代销私募优化-基金双录及私募改造项目（第二次）竞争性分散。",
+      "budget": "15.0万元",
+      "deadline": "2026-12-28",
+      "method": "公开招标",
+      "contact": "代理 中化商务有限公司",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "财富管理"
+      ],
+      "rec": "🔥 ★★★ 强烈建议投标",
+      "url": "https://www.qianlima.com/bid-658370102.html",
+      "source": "千里马招标网",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 116,
+      "company": "中银理财",
+      "project": "2027年银行理财数据产品采购项目",
+      "overview": "中银理财2027年银行理财数据产品采购项目竞争性磋商，预算未披露；截止2026-12-24。采购内容：2027年银行理财数据产品采购项目。",
+      "budget": "-",
+      "deadline": "2026-12-24",
+      "method": "竞争性磋商",
+      "contact": "【联系方式待补】",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "数据服务",
+        "资产管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-654736231.html",
+      "source": "千里马招标网",
+      "date": "2026-12-08"
+    },
+    {
+      "id": 207,
+      "company": "光大兴陇信托",
+      "project": "数据仓库及数据应用2027年度优化项目",
+      "overview": "光大兴陇信托数据仓库及数据应用2027年度优化项目公开招标，预算未披露；截止2026-12-24。采购内容：数据仓库及数据应用2027年度优化项目。",
+      "budget": "-",
+      "deadline": "2026-12-24",
+      "method": "公开招标",
+      "contact": "代理 中宝招标(北京)有限公司",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "数据平台",
+        "资产管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_b3dce3d683af92357afd1488bf35248f&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-18"
+    },
+    {
+      "id": 208,
+      "company": "光大兴陇信托",
+      "project": "CRM系统2027年度优化项目",
+      "overview": "光大兴陇信托CRM系统2027年度优化项目公开招标，预算未披露；截止2026-12-24。采购内容：CRM系统2027年度优化项目。",
+      "budget": "-",
+      "deadline": "2026-12-24",
+      "method": "公开招标",
+      "contact": "代理 中宝招标(北京)有限公司",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "财富管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_268e5abb97dfbd092852d6477a1a6f68&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-18"
+    },
+    {
+      "id": 202,
+      "company": "北京银行",
+      "project": "北京银行理财销售系统对接两家理财子公司以及养老理财业务测试（第二次）",
+      "overview": "北京银行北京银行理财销售系统对接两家理财子公司以及养老理财业务测试（第二次）竞争性磋商，预算24.6万元；截止2026-12-25。采购内容：北京银行理财销售系统对接两家理财子公司以及养老理财业务测试（第二次）。",
+      "budget": "24.6万元",
+      "deadline": "2026-12-25",
+      "method": "竞争性磋商",
+      "contact": "联系人 桑思文 杨洋 张磊 吴运锋 牟；电话 18311130746；邮箱 wangyuj.zgtj@chinaccs.cn；代理 中国通信建设集团有限公司",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "财富管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-656896108.html",
+      "source": "千里马招标网",
+      "date": "2026-12-17"
+    },
+    {
+      "id": 230,
+      "company": "中国对外经济贸易信托",
+      "project": "财富管理中心服务信托客户增值服务采购项目",
+      "overview": "中国对外经济贸易信托财富管理中心服务信托客户增值服务采购项目竞争性谈判，预算未披露；截止2026-12-25。采购内容：财富管理中心服务信托客户增值服务采购项目。",
+      "budget": "-",
+      "deadline": "2026-12-25",
+      "method": "竞争性谈判",
+      "contact": "联系人 马桐柳 18911998822",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "资产服务信托"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-659450008.html",
+      "source": "千里马招标网",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 156,
+      "company": "中信信托",
+      "project": "普惠金融风控系统信创改造项目",
+      "overview": "中信信托普惠金融风控系统信创改造项目公开招标，预算未披露；截止2026-12-28。采购内容：普惠金融风控系统信创改造项目。",
+      "budget": "-",
+      "deadline": "2026-12-28",
+      "method": "公开招标",
+      "contact": "代理 中信国际招标有限公司",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "风控合规"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_aef6857e36ba43018e597508bd9e21b7&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-11"
+    },
+    {
+      "id": 228,
+      "company": "北京银行",
+      "project": "北京银行2026年公司客户管理平台—对公营销拓客类系统收敛项目（二次）",
+      "overview": "北京银行北京银行2026年公司客户管理平台—对公营销拓客类系统收敛项目（二次）竞争性磋商，预算80.68万元；截止2026-12-28。采购内容：北京银行2026年公司客户管理平台—对公营销拓客类系统收敛项目（二次）。",
+      "budget": "80.68万元",
+      "deadline": "2026-12-28",
+      "method": "竞争性磋商",
+      "contact": "代理 江苏省招标中心有限公司",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-658118337.html",
+      "source": "千里马招标网",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 203,
+      "company": "北京银行",
+      "project": "2026年国际结算及贸易融资系统全面升级-数据底座共性数据处理系统改造(数据类)项目(第二次)",
+      "overview": "北京银行2026年国际结算及贸易融资系统全面升级-数据底座共性数据处理系统改造(数据类)项目(第二次)竞争性磋商，预算73.2万元；截止2026-12-29。采购内容：2026年国际结算及贸易融资系统全面升级-数据底座共性数据处理系统改造(数据类)项目(第二次)。",
+      "budget": "73.2万元",
+      "deadline": "2026-12-29",
+      "method": "竞争性磋商",
+      "contact": "代理 中国通信建设集团有限公司 吴亚楠 17801051121",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "公司金融",
+        "数据平台"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-658154288.html",
+      "source": "千里马招标网",
+      "date": "2026-12-18"
+    },
+    {
+      "id": 218,
+      "company": "中银理财",
+      "project": "大模型词元及工具采购项目",
+      "overview": "中银理财大模型词元及工具采购项目其他，预算未披露；截止2026-12-30。采购内容：大模型词元及工具采购项目。",
+      "budget": "-",
+      "deadline": "2026-12-30",
+      "method": "其他",
+      "contact": "代理 中招国际招标有限公司 010-61954016 wangyunwei@cntcitc.com.cn",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "大模型应用"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_01e6616d6f290c011c0e41b230794001&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 250,
+      "company": "中国光大银行",
+      "project": "2026年财富管理开放生态运营-养老金融线上线下联合运营子项目变更公告",
+      "overview": "中国光大银行2026年财富管理开放生态运营-养老金融线上线下联合运营子项目变更公告其他，预算未披露；截止2027-01-08。采购内容：2026年财富管理开放生态运营-养老金融线上线下联合运营子项目变更公告。",
+      "budget": "-",
+      "deadline": "2027-01-08",
+      "method": "其他",
+      "contact": "联系人 冯鸿飞；电话 010-53393796；代理 天恒招标有限公司",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "财富管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-660164438.html",
+      "source": "千里马招标网",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 159,
+      "company": "中国人民银行征信中心",
+      "project": "2026年AI开发管理平台采购项目",
+      "overview": "中国人民银行征信中心2026年AI开发管理平台采购项目公开招标，预算260万元；截止2027-01-11。采购内容：2026年AI开发管理平台采购项目。",
+      "budget": "260万元",
+      "deadline": "2027-01-11",
+      "method": "公开招标",
+      "contact": "周女士（文件发放）/李女士（开评标） 66194632",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "大模型应用"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://mp.weixin.qq.com/s/c_KoRyMu6rzsaEbT01geNw",
+      "source": "中国人民银行集中采购中心（人行电子采购交易系统 jzcg.pbc.gov.cn）",
+      "date": "2026-12-12"
+    },
+    {
+      "id": 223,
+      "company": "北京农商银行",
+      "project": "北京农商银行金融市场业务集中风控平台建设项目（共2个标包）",
+      "overview": "北京农商银行北京农商银行金融市场业务集中风控平台建设项目（共2个标包）供应商征集，预算未披露；截止2026-12-24。采购内容：北京农商银行金融市场业务集中风控平台建设项目（共2个标包）。",
+      "budget": "-",
+      "deadline": "2026-12-24",
+      "method": "供应商征集",
+      "contact": "联系人 李老师；电话 010-89198834；邮箱 jhcw_gyszj@bjrcb.com",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "金市/资金/同业",
+        "风控合规"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.qianlima.com/bid-658820602.html",
+      "source": "千里马招标网",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 123,
+      "company": "中信信托",
+      "project": "员工持股系统建设项目（二次）",
+      "overview": "中信信托员工持股系统建设项目（二次）公开招标，预算未披露；截止2026-12-28。采购内容：员工持股系统建设项目（二次）。",
+      "budget": "-",
+      "deadline": "2026-12-28",
+      "method": "公开招标",
+      "contact": "代理 中信国际招标有限公司",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "其他"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_0404bf913e7646318d26a945aa2ceb6f&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-09"
+    },
+    {
+      "id": 187,
+      "company": "中信信托",
+      "project": "综合业务报表管理系统2026年建设项目(二次)",
+      "overview": "中信信托综合业务报表管理系统2026年建设项目(二次)公开招标，预算未披露；截止2026-12-23。采购内容：综合业务报表管理系统2026年建设项目(二次)。",
+      "budget": "-",
+      "deadline": "2026-12-23",
+      "method": "公开招标",
+      "contact": "代理 中信国际招标有限公司",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "数据平台",
+        "资产管理"
+      ],
+      "rec": "☆☆☆ 已截止",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_9082a63a9350aecd002d1a897326fe30&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-16"
+    },
+    {
+      "id": 216,
+      "company": "北银理财",
+      "project": "投资交易系统交易端功能优化升级项目",
+      "overview": "北银理财投资交易系统交易端功能优化升级项目竞争性磋商，预算未披露；截止2026-12-23。采购内容：投资交易系统交易端功能优化升级项目。",
+      "budget": "-",
+      "deadline": "2026-12-23",
+      "method": "竞争性磋商",
+      "contact": "代理 中化商务有限公司",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "资产管理"
+      ],
+      "rec": "☆☆☆ 已截止",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=quanguoggzy_0067e4e03535fb74422d8f78ca7322069796&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 133,
+      "company": "北京银行",
+      "project": "2026年理财业务保障、理财可回溯、理财业务发展需求项目",
+      "overview": "北京银行2026年理财业务保障、理财可回溯、理财业务发展需求项目竞争性磋商，预算未披露；截止2026-12-23。采购内容：2026年理财业务保障、理财可回溯、理财业务发展需求项目。",
+      "budget": "-",
+      "deadline": "2026-12-23",
+      "method": "竞争性磋商",
+      "contact": "王宇杰 18311130746（中金招标）",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "财富管理"
+      ],
+      "rec": "☆☆☆ 已截止",
+      "url": "https://login-cpm-xt.bankofbeijing.com.cn/cms/default/webfile/1ywgg1/20261209/1315397657954353152.html",
+      "source": "北京银行集中采购管理平台",
+      "date": "2026-12-10"
+    },
+    {
+      "id": 204,
+      "company": "中国银行邯郸分行",
+      "project": "邯郸市住房公积金管理中心数据服务平台项目",
+      "overview": "中国银行邯郸分行邯郸市住房公积金管理中心数据服务平台项目公开招标，预算未披露；截止2026-12-23。采购内容：邯郸市住房公积金管理中心数据服务平台项目。",
+      "budget": "-",
+      "deadline": "2026-12-23",
+      "method": "公开招标",
+      "contact": "代理 瑞和安惠项目管理集团有限公司",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "数据平台",
+        "公司金融"
+      ],
+      "rec": "☆☆☆ 已截止",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_89a0b39b71ed72d32c46117a1c18487a&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-18"
+    },
+    {
+      "id": 217,
+      "company": "北银理财",
+      "project": "投资交易系统策略优化改造项目",
+      "overview": "北银理财投资交易系统策略优化改造项目竞争性磋商，预算未披露；截止2026-12-23。采购内容：投资交易系统策略优化改造项目。",
+      "budget": "-",
+      "deadline": "2026-12-23",
+      "method": "竞争性磋商",
+      "contact": "代理 中化商务有限公司",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "资产管理"
+      ],
+      "rec": "☆☆☆ 已截止",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=quanguoggzy_006752a694f7ed1c49358baaae009c70acac&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 23,
+      "company": "中国光大银行",
+      "project": "中国光大银行零售客户私域运营管理系统开发服务选型入围项目",
+      "overview": "采购单位：中国光大银行；项目名称：中国光大银行零售客户私域运营管理系统开发服务选型入围项目；采购方式：公开招标；预算：未披露；投标/报名截止：2026-12-23。",
+      "budget": "-",
+      "deadline": "2026-12-23",
+      "method": "公开招标",
+      "contact": "电话 010-85343412",
+      "region": "华北",
+      "province": "北京",
+      "tags": [
+        "财富管理"
+      ],
+      "rec": "☆☆☆ 已截止",
+      "url": "https://www.qianlima.com/bid-651722769.html",
+      "source": "千里马招标网",
+      "date": "2026-11-30"
+    },
+    {
+      "id": 224,
+      "company": "保定银行",
+      "project": "保定银行财政社保资金信息管理系统涉银业务项目",
+      "overview": "保定银行保定银行财政社保资金信息管理系统涉银业务项目公开招标，预算108.0万元；截止2027-01-12。采购内容：保定银行财政社保资金信息管理系统涉银业务项目。",
+      "budget": "108.0万元",
+      "deadline": "2027-01-12",
+      "method": "公开招标",
+      "contact": "【联系方式待补】",
+      "region": "华北",
+      "province": "河北",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-658486871.html",
+      "source": "千里马招标网",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 114,
+      "company": "威海银行",
+      "project": "威海银行股份有限公司资产池建设项目",
+      "overview": "威海银行威海银行股份有限公司资产池建设项目公开招标，预算未披露；截止2026-12-29。采购内容：威海银行股份有限公司资产池建设项目。",
+      "budget": "-",
+      "deadline": "2026-12-29",
+      "method": "公开招标",
+      "contact": "联系人 王冠绅；电话 0631-5202993；邮箱 sddqzb2018@163.com；代理 山东德勤招标评估造价咨询有限公司",
+      "region": "华东",
+      "province": "山东",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-654131574.html",
+      "source": "千里马招标网",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 140,
+      "company": "江苏苏州农村商业银行",
+      "project": "江苏苏州农村商业银行股份有限公司代销系统升级（新增商业养老金产品）的采购（共2个标包）",
+      "overview": "江苏苏州农村商业银行江苏苏州农村商业银行股份有限公司代销系统升级（新增商业养老金产品）的采购（共2个标包）公开招标，预算未披露；截止2027-01-12。采购内容：江苏苏州农村商业银行股份有限公司代销系统升级（新增商业养老金产品）的采购（共2个标包）。",
+      "budget": "-",
+      "deadline": "2027-01-12",
+      "method": "公开招标",
+      "contact": "联系人 钱女士；电话 0512-63969785",
+      "region": "华东",
+      "province": "江苏",
+      "tags": [
+        "财富管理"
+      ],
+      "rec": "🔥 ★★★ 强烈建议投标",
+      "url": "https://www.qianlima.com/bid-655221144.html",
+      "source": "千里马招标网",
+      "date": "2026-12-10"
+    },
+    {
+      "id": 210,
+      "company": "中国建设银行江苏省分行",
+      "project": "南京机电职业技术学院智慧校园项目-AI智慧校园信息化系统项目",
+      "overview": "中国建设银行江苏省分行南京机电职业技术学院智慧校园项目-AI智慧校园信息化系统项目公开招标，预算未披露；截止2026-12-25。采购内容：南京机电职业技术学院智慧校园项目-AI智慧校园信息化系统项目。",
+      "budget": "-",
+      "deadline": "2026-12-25",
+      "method": "公开招标",
+      "contact": "代理 江苏省招标中心有限公司",
+      "region": "华东",
+      "province": "江苏",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_ygcgw_rjfl_288300275e9d9d8fadad5c8ee08dc3d6&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 222,
+      "company": "苏州银行",
+      "project": "苏州银行股份有限公司2026年苏州银行“苏心财智+”司库系统二期建设服务采购项目",
+      "overview": "苏州银行苏州银行股份有限公司2026年苏州银行“苏心财智+”司库系统二期建设服务采购项目竞争性磋商，预算200.0万元；截止2026-12-29。采购内容：苏州银行股份有限公司2026年苏州银行“苏心财智+”司库系统二期建设服务采购项目。",
+      "budget": "200.0万元",
+      "deadline": "2026-12-29",
+      "method": "竞争性磋商",
+      "contact": "【联系方式待补】",
+      "region": "华东",
+      "province": "江苏",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-658849849.html",
+      "source": "千里马招标网",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 235,
+      "company": "中国工商银行南京分行",
+      "project": "江苏某省属企业智慧财务业务系统建设项目(智能资金平台)",
+      "overview": "中国工商银行南京分行江苏某省属企业智慧财务业务系统建设项目(智能资金平台)公开招标，预算495.105万元；截止2026-12-31。采购内容：江苏某省属企业智慧财务业务系统建设项目(智能资金平台)。",
+      "budget": "495.105万元",
+      "deadline": "2026-12-31",
+      "method": "公开招标",
+      "contact": "代理 中邮通建设咨询有限公司 李鹏程/周世欣/皇甫东/田利平 19952411591 133827928",
+      "region": "华东",
+      "province": "江苏",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-659268423.html",
+      "source": "千里马招标网",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 166,
+      "company": "中国工商银行股份有限公司南京分行",
+      "project": "中国工商银行南京分行江苏某省属企业2026年“智慧财务”业务系统建设项目（智慧财务项目）",
+      "overview": "中国工商银行股份有限公司南京分行中国工商银行南京分行江苏某省属企业2026年“智慧财务”业务系统建设项目（智慧财务项目）公开招标，预算1119.28万元；截止2026-12-31。采购内容：中国工商银行南京分行江苏某省属企业2026年“智慧财务”业务系统建设项目（智慧财务项目）。",
+      "budget": "1119.28万元",
+      "deadline": "2026-12-31",
+      "method": "公开招标",
+      "contact": "代理 中邮通建设咨询有限公司",
+      "region": "华东",
+      "province": "江苏",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.qianlima.com/bid-656518644.html",
+      "source": "千里马招标网",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 229,
+      "company": "杭州工商信托",
+      "project": "杭州工商信托股份有限公司综合业务管理系统2026年维保服务采购项目",
+      "overview": "杭州工商信托杭州工商信托股份有限公司综合业务管理系统2026年维保服务采购项目其他，预算270.0万元；截止2026-12-25。采购内容：杭州工商信托股份有限公司综合业务管理系统2026年维保服务采购项目。",
+      "budget": "270.0万元",
+      "deadline": "2026-12-25",
+      "method": "其他",
+      "contact": "联系人 陈翔宇；电话 0571-87225433；邮箱 chenxy@hztrust.com",
+      "region": "华东",
+      "province": "浙江",
+      "tags": [
+        "运维服务",
+        "资产服务信托",
+        "资产管理"
+      ],
+      "rec": "🔥 ★★★ 强烈建议投标",
+      "url": "https://www.qianlima.com/bid-658914325.html",
+      "source": "千里马招标网",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 211,
+      "company": "中国建设银行浙江省分行",
+      "project": "台州技师学院智慧校园金融社会化平台建设项目",
+      "overview": "中国建设银行浙江省分行台州技师学院智慧校园金融社会化平台建设项目公开招标，预算未披露；截止2026-12-25。采购内容：台州技师学院智慧校园金融社会化平台建设项目。",
+      "budget": "-",
+      "deadline": "2026-12-25",
+      "method": "公开招标",
+      "contact": "代理 江苏省招标中心有限公司",
+      "region": "华东",
+      "province": "浙江",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=jianhangcj_2133896586053062656&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 220,
+      "company": "杭州工商信托",
+      "project": "2027年度金融数据服务采购项目",
+      "overview": "杭州工商信托2027年度金融数据服务采购项目竞争性磋商，预算未披露；截止2026-12-25。采购内容：2027年度金融数据服务采购项目。",
+      "budget": "-",
+      "deadline": "2026-12-25",
+      "method": "竞争性磋商",
+      "contact": "代理 浙江省成套招标代理有限公司",
+      "region": "华东",
+      "province": "浙江",
+      "tags": [
+        "数据服务",
+        "资产管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhaobidezb_f6b5303d-b1ca-48fd-aec8-c02182ce1c81dfcca32d-0474-4935-a1f0-f59e0e23590c&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 219,
+      "company": "杭州工商信托",
+      "project": "智能信息披露系统采购项目",
+      "overview": "杭州工商信托智能信息披露系统采购项目竞争性磋商，预算未披露；截止2026-12-28。采购内容：智能信息披露系统采购项目。",
+      "budget": "-",
+      "deadline": "2026-12-28",
+      "method": "竞争性磋商",
+      "contact": "代理 浙江省成套招标代理有限公司",
+      "region": "华东",
+      "province": "浙江",
+      "tags": [
+        "资产管理",
+        "风控合规"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhaobidezb_59b8ab9d-e5b6-429b-a47b-bcc0d93c71df365e5bea-ca22-49a5-aeec-3b15b44f09b1&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 240,
+      "company": "浙银理财",
+      "project": "通用金融数据终端采购项目(第二次)",
+      "overview": "浙银理财通用金融数据终端采购项目(第二次)公开招标，预算未披露；截止2027-01-13。采购内容：通用金融数据终端采购项目(第二次)。",
+      "budget": "-",
+      "deadline": "2027-01-13",
+      "method": "公开招标",
+      "contact": "代理 浙江豪圣建设项目管理有限公司",
+      "region": "华东",
+      "province": "浙江",
+      "tags": [
+        "数据服务",
+        "资产管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_9ad4a8bfba8b41d483ea1ac627984620&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 161,
+      "company": "浙银理财",
+      "project": "数据治理能力提升采购",
+      "overview": "浙银理财数据治理能力提升采购公开招标，预算未披露；截止2026-12-24。采购内容：数据治理能力提升采购。",
+      "budget": "-",
+      "deadline": "2026-12-24",
+      "method": "公开招标",
+      "contact": "代理 公诚管理咨询有限公司",
+      "region": "华东",
+      "province": "浙江",
+      "tags": [
+        "资产管理",
+        "数据平台"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_b8524308e168463097cdfb39dc3f7423&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 225,
+      "company": "招商银行金华分行",
+      "project": "招商银行金华分行存量房资金监管公积金模块接口对接功能服务项目",
+      "overview": "招商银行金华分行招商银行金华分行存量房资金监管公积金模块接口对接功能服务项目供应商征集，预算未披露；截止2026-12-24。采购内容：招商银行金华分行存量房资金监管公积金模块接口对接功能服务项目。",
+      "budget": "-",
+      "deadline": "2026-12-24",
+      "method": "供应商征集",
+      "contact": "联系人 吴丹；电话 0579-82398675；邮箱 wudan623@cmbchina.com",
+      "region": "华东",
+      "province": "浙江",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.qianlima.com/bid-658412703.html",
+      "source": "千里马招标网",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 162,
+      "company": "宁银理财",
+      "project": "财务管理系统信创改造及功能升级项目",
+      "overview": "宁银理财财务管理系统信创改造及功能升级项目供应商征集，预算未披露；截止2026-12-25。采购内容：财务管理系统信创改造及功能升级项目。",
+      "budget": "-",
+      "deadline": "2026-12-25",
+      "method": "供应商征集",
+      "contact": "宁银理财有限责任公司（征集，联系方式见公告）",
+      "region": "华东",
+      "province": "浙江",
+      "tags": [
+        "资产管理",
+        "信创"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_3dc5a16108cd4793968671f016b4b9c5&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 201,
+      "company": "宁波银行",
+      "project": "宁波银行股份有限公司互联网积存金项目测试",
+      "overview": "宁波银行宁波银行股份有限公司互联网积存金项目测试公开招标，预算未披露；截止2026-12-25。采购内容：宁波银行股份有限公司互联网积存金项目测试。",
+      "budget": "-",
+      "deadline": "2026-12-25",
+      "method": "公开招标",
+      "contact": "电话 0574-87821427",
+      "region": "华东",
+      "province": "浙江",
+      "tags": [
+        "财富管理"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.qianlima.com/bid-657576450.html",
+      "source": "千里马招标网",
+      "date": "2026-12-17"
+    },
+    {
+      "id": 227,
+      "company": "招商银行绍兴分行诸暨支行",
+      "project": "招商银行绍兴分行诸暨支行诸暨市天然气交易管家接口开发项目",
+      "overview": "招商银行绍兴分行诸暨支行招商银行绍兴分行诸暨支行诸暨市天然气交易管家接口开发项目供应商征集，预算未披露；截止2026-12-25。采购内容：招商银行绍兴分行诸暨支行诸暨市天然气交易管家接口开发项目。",
+      "budget": "-",
+      "deadline": "2026-12-25",
+      "method": "供应商征集",
+      "contact": "联系人 杨杰；电话 0575-88580219；邮箱 yangbamei@cmbchina.com",
+      "region": "华东",
+      "province": "浙江",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.qianlima.com/bid-658339465.html",
+      "source": "千里马招标网",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 198,
+      "company": "杭州银行",
+      "project": "2026年电子式国债系统(信创版)采购项目",
+      "overview": "杭州银行2026年电子式国债系统(信创版)采购项目公开招标，预算未披露；截止2026-12-23。采购内容：2026年电子式国债系统(信创版)采购项目。",
+      "budget": "-",
+      "deadline": "2026-12-23",
+      "method": "公开招标",
+      "contact": "代理 华诚工程咨询集团有限公司",
+      "region": "华东",
+      "province": "浙江",
+      "tags": [
+        "财富管理",
+        "信创"
+      ],
+      "rec": "☆☆☆ 已截止",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_6a15fd2c4cd576f9746e30120f495771&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-17"
+    },
+    {
+      "id": 246,
+      "company": "兴业银行",
+      "project": "兴业银行关于境外贸融系统五期项目",
+      "overview": "兴业银行兴业银行关于境外贸融系统五期项目供应商征集，预算未披露；截止2026-12-29。采购内容：兴业银行关于境外贸融系统五期项目。",
+      "budget": "-",
+      "deadline": "2026-12-29",
+      "method": "供应商征集",
+      "contact": "电话 38308999-665021；邮箱 wush@cib.com.cn",
+      "region": "华东",
+      "province": "福建",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-659669351.html",
+      "source": "千里马招标网",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 247,
+      "company": "兴业银行",
+      "project": "兴业银行关于兴银理财产品估值管理六期项目",
+      "overview": "兴业银行兴业银行关于兴银理财产品估值管理六期项目供应商征集，预算未披露；截止2026-12-29。采购内容：兴业银行关于兴银理财产品估值管理六期项目。",
+      "budget": "-",
+      "deadline": "2026-12-29",
+      "method": "供应商征集",
+      "contact": "电话 20567666-671024；邮箱 peiyw@cib.com.cn",
+      "region": "华东",
+      "province": "福建",
+      "tags": [
+        "资产管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-659667409.html",
+      "source": "千里马招标网",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 242,
+      "company": "厦门银行",
+      "project": "厦门银行AI赋能对公业务与营销项目供应商寻源",
+      "overview": "厦门银行厦门银行AI赋能对公业务与营销项目供应商寻源供应商征集，预算未披露；截止2027-01-04 17:30。采购内容：厦门银行AI赋能对公业务与营销项目供应商寻源。",
+      "budget": "-",
+      "deadline": "2027-01-04 17:30",
+      "method": "供应商征集",
+      "contact": "陈先生 15980997259 chenyule@xmbankonline.com；李女士 17746078135 liying@xmbankonline.com",
+      "region": "华东",
+      "province": "福建",
+      "tags": [
+        "大模型应用",
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://mp.weixin.qq.com/s/IklQfuyDkXP-YRmTKLMyNg",
+      "source": "智探AI应用（公众号）",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 232,
+      "company": "广银理财",
+      "project": "投资交易系统国产化建设软件采购项目",
+      "overview": "广银理财投资交易系统国产化建设软件采购项目公开招标，预算348.0万元；截止2026-12-28。采购内容：投资交易系统国产化建设软件采购项目。",
+      "budget": "348.0万元",
+      "deadline": "2026-12-28",
+      "method": "公开招标",
+      "contact": "联系人 021-68298828 whp@tjpm.com.cn",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "资产管理"
+      ],
+      "rec": "🔥 ★★★ 强烈建议投标",
+      "url": "https://www.qianlima.com/bid-659267084.html",
+      "source": "千里马招标网",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 231,
+      "company": "广银理财",
+      "project": "2027年估值核算系统国产化建设采购项目",
+      "overview": "广银理财2027年估值核算系统国产化建设采购项目公开招标，预算未披露；截止2027-01-05。采购内容：2027年估值核算系统国产化建设采购项目。",
+      "budget": "-",
+      "deadline": "2027-01-05",
+      "method": "公开招标",
+      "contact": "代理 中捷通信有限公司",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "资产管理",
+        "信创"
+      ],
+      "rec": "🔥 ★★★ 强烈建议投标",
+      "url": "https://www.qianlima.com/bid-659270753.html",
+      "source": "千里马招标网",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 176,
+      "company": "中核财务",
+      "project": "中核财务有限责任公司2026-2027年司库门户及用户管理平台功能升级及信创改造项目（中核财务委托）",
+      "overview": "中核财务中核财务有限责任公司2026-2027年司库门户及用户管理平台功能升级及信创改造项目（中核财务委托）公开招标，预算未披露；截止2026-12-25。采购内容：中核财务有限责任公司2026-2027年司库门户及用户管理平台功能升级及信创改造项目（中核财务委托）。",
+      "budget": "-",
+      "deadline": "2026-12-25",
+      "method": "公开招标",
+      "contact": "联系人 杨正辉/010",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "信创",
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-656594392.html",
+      "source": "千里马招标网",
+      "date": "2026-12-14"
+    },
+    {
+      "id": 212,
+      "company": "恒丰理财",
+      "project": "2027年度理财数据服务采购项目",
+      "overview": "恒丰理财2027年度理财数据服务采购项目竞争性磋商，预算未披露；截止2026-12-25。采购内容：2027年度理财数据服务采购项目。",
+      "budget": "-",
+      "deadline": "2026-12-25",
+      "method": "竞争性磋商",
+      "contact": "代理 盛和招标代理有限公司",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "数据服务",
+        "资产管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_ed8176e07923c2793f358ccc8dd598bb&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 213,
+      "company": "恒丰理财",
+      "project": "信用评级数据服务采购项目",
+      "overview": "恒丰理财信用评级数据服务采购项目竞争性磋商，预算未披露；截止2026-12-25。采购内容：信用评级数据服务采购项目。",
+      "budget": "-",
+      "deadline": "2026-12-25",
+      "method": "竞争性磋商",
+      "contact": "代理 盛和招标代理有限公司",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "数据服务",
+        "资产管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_78a4686a93772aaff95bb785f4cb75ec&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 214,
+      "company": "恒丰理财",
+      "project": "五篇大文章报送外部数据采购项目",
+      "overview": "恒丰理财五篇大文章报送外部数据采购项目竞争性磋商，预算未披露；截止2026-12-25。采购内容：五篇大文章报送外部数据采购项目。",
+      "budget": "-",
+      "deadline": "2026-12-25",
+      "method": "竞争性磋商",
+      "contact": "代理 盛和招标代理有限公司",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "数据服务",
+        "资产管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_058945261b388741b46d9089cdad6aac&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 185,
+      "company": "九江银行抚州分行",
+      "project": "抚州驾培资金监管项目平台",
+      "overview": "九江银行抚州分行抚州驾培资金监管项目平台公开招标，预算未披露；截止2026-12-28。采购内容：抚州驾培资金监管项目平台。",
+      "budget": "-",
+      "deadline": "2026-12-28",
+      "method": "公开招标",
+      "contact": "代理 江西省机电设备招标有限公司",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_e414b73aacb849252b1176eed8b762b3&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-16"
+    },
+    {
+      "id": 233,
+      "company": "汉口银行",
+      "project": "国际结算系统建设项目-展业风险管理及监测信息系统",
+      "overview": "汉口银行国际结算系统建设项目-展业风险管理及监测信息系统竞争性磋商，预算未披露；截止2026-12-28。采购内容：国际结算系统建设项目-展业风险管理及监测信息系统。",
+      "budget": "-",
+      "deadline": "2026-12-28",
+      "method": "竞争性磋商",
+      "contact": "代理 湖北博信众城招标咨询有限公司",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_a74015ba27655bac4bfada2da2f21870&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 234,
+      "company": "浦银理财",
+      "project": "CRM系统三期建设项目",
+      "overview": "浦银理财CRM系统三期建设项目公开招标，预算未披露；截止2026-12-28。采购内容：CRM系统三期建设项目。",
+      "budget": "-",
+      "deadline": "2026-12-28",
+      "method": "公开招标",
+      "contact": "代理 江苏省招标中心有限公司",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "资产管理",
+        "财富管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_17040ca8e63346bdabbca70a0983d58b&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-22"
+    },
+    {
+      "id": 249,
+      "company": "上海农商银行",
+      "project": "上海农商银行国结业务智能审单系统项目POC",
+      "overview": "上海农商银行上海农商银行国结业务智能审单系统项目POC供应商征集，预算未披露；截止2026-12-28。采购内容：上海农商银行国结业务智能审单系统项目POC。",
+      "budget": "-",
+      "deadline": "2026-12-28",
+      "method": "供应商征集",
+      "contact": "联系人 傅晓华；电话 021-61898992；邮箱 fuxh@shrcb.com",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "公司金融",
+        "大模型应用"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-659232881.html",
+      "source": "千里马招标网",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 181,
+      "company": "光大银行",
+      "project": "中国光大银行智能体构建与运行平台新建项目",
+      "overview": "光大银行中国光大银行智能体构建与运行平台新建项目公开招标，预算未披露；截止2027-01-06 13:30。采购内容：中国光大银行智能体构建与运行平台新建项目。",
+      "budget": "-",
+      "deadline": "2027-01-06 13:30",
+      "method": "公开招标",
+      "contact": "代理中招国际招标有限公司 刘鹏/艾寒/马静/金妍妍/白羽飞/陆欣/赵宏卫 010-62108159、62108284、62108157、62108163 cntcitc9@cntcitc.com.cn；平台热线400-903-3175",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "大模型应用"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.cntcitc.com.cn/more/article.html?gContentId=6cf2c9683c9d45289697fc9eb45423d5",
+      "source": "中招国际招标（官网直链）",
+      "date": "2026-12-15"
+    },
+    {
+      "id": 243,
+      "company": "徽商银行",
+      "project": "徽商银行数字人民币硬钱包管理系统采购项目",
+      "overview": "徽商银行徽商银行数字人民币硬钱包管理系统采购项目公开招标，预算70.0万元；截止2027-01-12 09:30。采购内容：徽商银行数字人民币硬钱包管理系统采购项目。",
+      "budget": "70.0万元",
+      "deadline": "2027-01-12 09:30",
+      "method": "公开招标",
+      "contact": "代理安徽省招标集团 方蕾/常玲 0551-66061278、0551-66061273、15255163136 邮箱249221230@qq.com；徽商银行 合肥市滨湖新区云谷路1699号徽银大厦",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://hxsh.hsbank.com.cn:20300/cggl/cms/cmszbgg/94e98a019f034e26957aedcd362ad337.html",
+      "source": "徽商银行采购系统",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 205,
+      "company": "交通银行",
+      "project": "2026年-2029年诚信数据采购项目",
+      "overview": "交通银行2026年-2029年诚信数据采购项目公开招标，预算未披露；截止2026-12-24。采购内容：2026年-2029年诚信数据采购项目。",
+      "budget": "-",
+      "deadline": "2026-12-24",
+      "method": "公开招标",
+      "contact": "代理 上海中世建设咨询有限公司",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "数据服务"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_e1b8d80d5369471284f821b15c485012&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-18"
+    },
+    {
+      "id": 248,
+      "company": "龙江银行",
+      "project": "龙江银行新一代国际结算系统建设项目-电证系统、集中申报系统、人民币跨境收付信息管理系统配合改造人力外包服务采购项目（二次）",
+      "overview": "龙江银行龙江银行新一代国际结算系统建设项目-电证系统、集中申报系统、人民币跨境收付信息管理系统配合改造人力外包服务采购项目（二次）公开招标，预算93.0万元；截止2027-01-12。采购内容：龙江银行新一代国际结算系统建设项目-电证系统、集中申报系统、人民币跨境收付信息管理系统配合改造人力外包服务采购项目（二次）。",
+      "budget": "93.0万元",
+      "deadline": "2027-01-12",
+      "method": "公开招标",
+      "contact": "联系人 李慧；电话 0451-85706557；邮箱 fujiahui1022@126.com；代理 黑龙江省招标有限公司",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "人力外包",
+        "公司金融"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.qianlima.com/bid-659555129.html",
+      "source": "千里马招标网",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 241,
+      "company": "中信银行",
+      "project": "金融市场资产配置及组合管理软件及维保采购项目",
+      "overview": "中信银行金融市场资产配置及组合管理软件及维保采购项目公开招标，预算未披露；截止2027-01-14 09:30。采购内容：金融市场资产配置及组合管理软件及维保采购项目。",
+      "budget": "-",
+      "deadline": "2027-01-14 09:30",
+      "method": "公开招标",
+      "contact": "代理 中信国际招标有限公司 赵妙/原菲/石辛迪/王璟琳 010-56502999-573/575 zhaomiao@ck.citic.com",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "金市/资金/同业"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://ebid.cfhc.citic/cms/default/webfile/ywgg1/20261223/1320423283140591616.html",
+      "source": "中信金控采购共享平台",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 197,
+      "company": "中诚信托",
+      "project": "2026年度邮箱信创改造项目",
+      "overview": "中诚信托2026年度邮箱信创改造项目比选采购，预算未披露；截止2026-12-23。采购内容：2026年度邮箱信创改造项目。",
+      "budget": "-",
+      "deadline": "2026-12-23",
+      "method": "比选采购",
+      "contact": "代理 公诚管理咨询有限公司",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "资产管理",
+        "信创"
+      ],
+      "rec": "☆☆☆ 已截止",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_549316abfaf148849c731b56805dbb5b&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-17"
+    },
+    {
+      "id": 215,
+      "company": "信银理财",
+      "project": "印花税计提优化等财务系统功能建设项目",
+      "overview": "信银理财印花税计提优化等财务系统功能建设项目其他，预算未披露；截止2026-12-23。采购内容：印花税计提优化等财务系统功能建设项目。",
+      "budget": "-",
+      "deadline": "2026-12-23",
+      "method": "其他",
+      "contact": "代理 江苏省招标中心有限公司",
+      "region": "华东",
+      "province": "上海",
+      "tags": [
+        "资产管理"
+      ],
+      "rec": "☆☆☆ 已截止",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_5b15ba8bae9b4ce689d44beaa016a729&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 144,
+      "company": "河南农村商业银行",
+      "project": "河南农村商业银行股份有限公司外呼营销系统与客服中心大模型能力升级项目（标段二客服中心）",
+      "overview": "河南农村商业银行河南农村商业银行股份有限公司外呼营销系统与客服中心大模型能力升级项目（标段二客服中心）公开招标，预算426.0万元；截止2026-12-29。采购内容：河南农村商业银行股份有限公司外呼营销系统与客服中心大模型能力升级项目（标段二客服中心）。",
+      "budget": "426.0万元",
+      "deadline": "2026-12-29",
+      "method": "公开招标",
+      "contact": "联系人 陈继文；电话 0371-67508137；邮箱 hyhahn@163.com",
+      "region": "华中",
+      "province": "河南",
+      "tags": [
+        "大模型应用",
+        "渠道系统"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.qianlima.com/bid-654797480.html",
+      "source": "千里马招标网",
+      "date": "2026-12-10"
+    },
+    {
+      "id": 244,
+      "company": "中国建设银行湖北分行",
+      "project": "中国建设银行湖北分行黄冈职业技术大学智慧校园一期项目银校通私有云计算平台升级与改造项目",
+      "overview": "中国建设银行湖北分行中国建设银行湖北分行黄冈职业技术大学智慧校园一期项目银校通私有云计算平台升级与改造项目供应商征集，预算未披露；截止2026-12-29。采购内容：中国建设银行湖北分行黄冈职业技术大学智慧校园一期项目银校通私有云计算平台升级与改造项目。",
+      "budget": "-",
+      "deadline": "2026-12-29",
+      "method": "供应商征集",
+      "contact": "联系人 李经理；电话 4009181908",
+      "region": "华中",
+      "province": "湖北",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-660163577.html",
+      "source": "千里马招标网",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 190,
+      "company": "重庆银行",
+      "project": "数字人民币系统2026年信创及优化改造项目",
+      "overview": "重庆银行数字人民币系统2026年信创及优化改造项目公开招标，预算188万元；截止2027-01-13。采购内容：数字人民币系统2026年信创及优化改造项目。",
+      "budget": "188万元",
+      "deadline": "2027-01-13",
+      "method": "公开招标",
+      "contact": "朱老师 023-63367107 / 代理 重庆招标采购（集团）有限责任公司",
+      "region": "西南",
+      "province": "重庆",
+      "tags": [
+        "信创",
+        "公司金融"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.mpaypass.com.cn/news/202612/15183155.html",
+      "source": "移动支付网",
+      "date": "2026-12-16"
+    },
+    {
+      "id": 245,
+      "company": "成都银行",
+      "project": "成都银行银保通系统适当性改造采购项目项目（共2个标包）",
+      "overview": "成都银行成都银行银保通系统适当性改造采购项目项目（共2个标包）公开招标，预算72.0万元；截止2026-12-31。采购内容：成都银行银保通系统适当性改造采购项目项目（共2个标包）。",
+      "budget": "72.0万元",
+      "deadline": "2026-12-31",
+      "method": "公开招标",
+      "contact": "联系人 徐老师（商务部分）；电话 028-86160165",
+      "region": "西南",
+      "province": "四川",
+      "tags": [
+        "财富管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-660069914.html",
+      "source": "千里马招标网",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 221,
+      "company": "四川天府信托",
+      "project": "邮件系统国产化替换建设项目(第二次)",
+      "overview": "四川天府信托邮件系统国产化替换建设项目(第二次)公开招标，预算未披露；截止2026-12-26。采购内容：邮件系统国产化替换建设项目(第二次)。",
+      "budget": "-",
+      "deadline": "2026-12-26",
+      "method": "公开招标",
+      "contact": "代理 四川新永一集团有限公司",
+      "region": "西南",
+      "province": "四川",
+      "tags": [
+        "信创",
+        "资产管理"
+      ],
+      "rec": "👀 ★☆☆ 可关注",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_67c68e63407ab58913325f4b57768373&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-21"
+    },
+    {
+      "id": 236,
+      "company": "广东封开农村商业银行",
+      "project": "校园餐智慧监管平台建设项目合作服务商",
+      "overview": "广东封开农村商业银行校园餐智慧监管平台建设项目合作服务商公开招标，预算未披露；截止2026-12-29。采购内容：校园餐智慧监管平台建设项目合作服务商。",
+      "budget": "-",
+      "deadline": "2026-12-29",
+      "method": "公开招标",
+      "contact": "代理 佛山市盛领领工程管理有限公司",
+      "region": "华南",
+      "province": "广东",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_870027072ad41fdcb8c831ed6f22ce17&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-23"
+    },
+    {
+      "id": 239,
+      "company": "建信理财",
+      "project": "金融数据服务项目供应商公开征集",
+      "overview": "建信理财金融数据服务项目供应商公开征集供应商征集，预算未披露；截止2026-12-29。采购内容：金融数据服务项目供应商公开征集。",
+      "budget": "-",
+      "deadline": "2026-12-29",
+      "method": "供应商征集",
+      "contact": "联系人 高老师 0755-88338612 chensichang@wealthccb.com",
+      "region": "华南",
+      "province": "广东",
+      "tags": [
+        "数据服务",
+        "资产管理"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.qianlima.com/bid-660116241.html",
+      "source": "千里马招标网",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 134,
+      "company": "广州银行",
+      "project": "资产池系统建设采购项目",
+      "overview": "广州银行资产池系统建设采购项目公开招标，预算未披露；截止2026-12-31 09:30。采购内容：资产池系统建设采购项目。",
+      "budget": "-",
+      "deadline": "2026-12-31 09:30",
+      "method": "公开招标",
+      "contact": "廖小姐 020-87554268；代理 广东志正招标",
+      "region": "华南",
+      "province": "广东",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.mpaypass.com.cn/news/202612/09183348.html",
+      "source": "移动支付网",
+      "date": "2026-12-10"
+    },
+    {
+      "id": 112,
+      "company": "广州银行",
+      "project": "人民币跨境支付系统建设采购项目",
+      "overview": "广州银行人民币跨境支付系统建设采购项目公开招标，预算未披露；截止2027-01-04。采购内容：人民币跨境支付系统建设采购项目。",
+      "budget": "-",
+      "deadline": "2027-01-04",
+      "method": "公开招标",
+      "contact": "代理 广东志正招标有限公司；陈小姐（收件）/廖小姐 020-87554268",
+      "region": "华南",
+      "province": "广东",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.mpaypass.com.cn/news/202612/04200039.html",
+      "source": "移动支付网",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 237,
+      "company": "中国建设银行广西区分行",
+      "project": "融安县住建局住宅专项维修资金接口开发项目供应商征集",
+      "overview": "中国建设银行广西区分行融安县住建局住宅专项维修资金接口开发项目供应商征集供应商征集，预算未披露；截止2026-12-30。采购内容：融安县住建局住宅专项维修资金接口开发项目供应商征集。",
+      "budget": "-",
+      "deadline": "2026-12-30",
+      "method": "供应商征集",
+      "contact": "联系人 付经理 0771-5513165 gx_jczx.gx@ccb.com",
+      "region": "华南",
+      "province": "广西",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=jianhangcj_2135680999681241089&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-24"
+    },
+    {
+      "id": 238,
+      "company": "中国建设银行广西区分行",
+      "project": "柳州市住宅小区公共收益系统采购项目供应商征集",
+      "overview": "中国建设银行广西区分行柳州市住宅小区公共收益系统采购项目供应商征集供应商征集，预算未披露；截止2026-12-30。采购内容：柳州市住宅小区公共收益系统采购项目供应商征集。",
+      "budget": "-",
+      "deadline": "2026-12-30",
+      "method": "供应商征集",
+      "contact": "联系人 付经理 0771-5513165 gx_jczx.gx@ccb.com",
+      "region": "华南",
+      "province": "广西",
+      "tags": [
+        "公司金融"
+      ],
+      "rec": "⭐ ★★☆ 建议投标",
+      "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_928c064896bee997dfc5e3a19d5eda36&type=AllBeacon",
+      "source": "快查",
+      "date": "2026-12-24"
+    }
+  ],
+  "total": 71,
+  "version": "v593",
+  "date": "2026年12月24日",
+  "timePeriod": "下午"
+}</script>
+
+<script>
+// ==================== 数据驱动渲染引擎 ====================
+// 核心原则：所有统计数字由JS自动计算，不再硬编码在HTML中
+// 增删项目只需修改JSON数据，统计数字自动同步
+
+const REC_PRIORITY = {
+  '🔥 ★★★ 强烈建议投标': 1,
+  '⭐ ★★☆ 建议投标': 2,
+  '★☆☆ 可关注': 3,
+  '☆☆☆ 已截止': 4,
+  '☆☆☆ 不建议': 5,
+};
+
+// 地理区域从北到南排序权重
+const REGION_ORDER = {
+  '东北': 1,
+  '华北': 2,
+  '西北': 3,
+  '华东': 4,
+  '华中': 5,
+  '西南': 6,
+  '华南': 7,
+  '其他': 8,
+};
+
+// 省份从北到南排序权重（同大区内按纬度从高到低）
+const PROVINCE_ORDER = {
+  // 东北
+  '黑龙江': 1, '吉林': 2, '辽宁': 3,
+  // 华北
+  '内蒙古': 4, '北京': 5, '天津': 6, '河北': 7, '山西': 8,
+  // 西北
+  '陕西': 9, '甘肃': 10, '宁夏': 11, '青海': 12, '新疆': 13,
+  // 华东
+  '山东': 14, '江苏': 15, '浙江': 16, '安徽': 17, '福建': 18, '江西': 19, '上海': 20,
+  // 华中
+  '河南': 21, '湖北': 22, '湖南': 23,
+  // 西南
+  '重庆': 24, '四川': 25, '贵州': 26, '云南': 27, '西藏': 28,
+  // 华南
+  '广东': 29, '广西': 30, '海南': 31,
+};
+
+const REC_CLASS = {
+  '🔥 ★★★ 强烈建议投标': 'rec-strong',
+  '⭐ ★★☆ 建议投标': 'rec-suggest',
+  '👀 ★☆☆ 可关注': 'rec-watch',
+  '★☆☆ 可关注': 'rec-watch',
+  '☆☆☆ 已截止': 'rec-none',
+  '☆☆☆ 不建议': 'rec-no',
+};
+
+// 读取JSON数据
+let allProjects = [];
+try {
+  const dataEl = document.getElementById('tender-data');
+  if (dataEl) {
+    allProjects = JSON.parse(dataEl.textContent).projects;
+  }
+} catch (e) {
+  console.error('Failed to parse tender data:', e);
+}
+
+// 解析截止日期
+function parseDeadline(d) {
+  if (!d) return new Date('2099-12-31');
+  try {
+    if (d.includes(' ')) return new Date(d.replace(/-/g, '/'));
+    return new Date(d.replace(/-/g, '/') + ' 23:59');
+  } catch {
+    return new Date('2099-12-31');
+  }
+}
+
+// 排序规则：地理区域从北到南 → 省份从北到南 → 公司名（同公司连续）→ 投标建议从高到低 → 截止日期从早到晚
+function sortProjects(projects) {
+  return [...projects].sort((a, b) => {
+    const ra = REGION_ORDER[a.region] || 99;
+    const rb = REGION_ORDER[b.region] || 99;
+    if (ra !== rb) return ra - rb;
+    const pa = PROVINCE_ORDER[a.province] || 99;
+    const pb = PROVINCE_ORDER[b.province] || 99;
+    if (pa !== pb) return pa - pb;
+    if (a.company !== b.company) return a.company.localeCompare(b.company);
+    const recA = REC_PRIORITY[a.rec] || 99;
+    const recB = REC_PRIORITY[b.rec] || 99;
+    if (recA !== recB) return recA - recB;
+    return parseDeadline(a.deadline) - parseDeadline(b.deadline);
+  });
+}
+
+// 生成单行HTML
+function renderRow(p, seq, tabPrefix) {
+  const zebraClass = (seq % 2 === 0) ? ' zebra' : '';
+  const recClass = REC_CLASS[p.rec] || 'rec-watch';
+  const tagsHtml = p.tags.map(t => 
+    `<span class="biz-tag" data-tag="${t}" onclick="filterByTag('${t}')">${t}</span>`
+  ).join(' ');
+  const budgetDisplay = p.budget || '';
+  
+  return `<tr class="${zebraClass}" data-company="${p.company}" data-method="${p.method}" data-project="${p.project}" data-tags="${p.tags.join(',')}" data-province="${p.province}" data-rec="${p.rec}" id="${tabPrefix}-row-${seq}">
+    <td class="col-seq">${seq}</td>
+    <td class="col-region"><span class="region-badge">${p.region}</span></td>
+    <td class="col-province">${p.province}</td>
+    <td class="col-company"><strong>${p.company}</strong></td>
+    <td class="col-project">${p.project}</td>
+    <td class="col-overview" title="${p.overview}">${p.overview}</td>
+    <td class="col-budget">${budgetDisplay}</td>
+    <td class="col-deadline">${p.deadline}</td>
+    <td class="col-method"><span class="method-badge">${p.method}</span></td>
+    <td class="col-contact">${p.contact}</td>
+    <td class="col-tags">${tagsHtml}</td>
+    <td class="col-rec"><span class="${recClass}">${p.rec}</span></td>
+    <td class="col-url"><a href="${p.url}" target="_blank" class="url-link-colored" title="${p.source}">${p.source}</a></td>
+  </tr>`;
+}
+
+// 渲染指定tab的tbody
+function renderTabBody(tbodyId, projects, tabPrefix) {
+  const tbody = document.getElementById(tbodyId);
+  if (!tbody) return;
+  const sorted = sortProjects(projects);
+  tbody.innerHTML = sorted.map((p, i) => renderRow(p, i + 1, tabPrefix)).join('');
+  return sorted.length;
+}
+
+// 更新统计数字（核心函数：所有数字从此处统一计算）
+function updateStats() {
+  // 按推荐等级分类
+  const strong = allProjects.filter(p => p.rec === '🔥 ★★★ 强烈建议投标');
+  const suggest = allProjects.filter(p => p.rec === '⭐ ★★☆ 建议投标');
+  const trust = allProjects.filter(p => {
+    const c = p.company;
+    return (c.includes('信托') && !c.includes('银行')) || c === '中信登';
+  });
+  const bank = allProjects.filter(p => !trust.includes(p));
+  
+  const total = allProjects.length;
+  const bankCount = bank.length;
+  const trustCount = trust.length;
+  const strongCount = strong.length;
+  const suggestCount = suggest.length;
+  
+  // 更新封面统计卡片
+  document.getElementById('stat-all').textContent = total;
+  document.getElementById('stat-bank').textContent = bankCount;
+  document.getElementById('stat-trust').textContent = trustCount;
+  document.getElementById('stat-strong').textContent = strongCount;
+  document.getElementById('stat-suggest').textContent = suggestCount;
+  
+  // 更新Tab标题
+  document.getElementById('tab-title-all').textContent = `全部有效招标 (${total})`;
+  document.getElementById('tab-title-bank').textContent = `银行行业 (${bankCount})`;
+  document.getElementById('tab-title-trust').textContent = `信托行业 (${trustCount})`;
+  document.getElementById('tab-title-strong').textContent = `强烈建议投标 (${strongCount})`;
+  document.getElementById('tab-title-suggest').textContent = `建议投标 (${suggestCount})`;
+  
+  // 更新result-count（初始值，筛选后会重新计算）
+  document.getElementById('count-all').textContent = total;
+  document.getElementById('count-bank').textContent = bankCount;
+  document.getElementById('count-trust').textContent = trustCount;
+  document.getElementById('count-strong').textContent = strongCount;
+  document.getElementById('count-suggest').textContent = suggestCount;
+  
+  // 渲染各tab tbody
+  renderTabBody('tbody-all', allProjects, 'tab-all');
+  renderTabBody('tbody-bank', bank, 'tab-bank');
+  renderTabBody('tbody-trust', trust, 'tab-trust');
+  renderTabBody('tbody-strong', strong, 'tab-strong');
+  renderTabBody('tbody-suggest', suggest, 'tab-suggest');
+  
+  // 更新空状态显示
+  updateEmptyState('all', total);
+  updateEmptyState('bank', bankCount);
+  updateEmptyState('trust', trustCount);
+  updateEmptyState('strong', strongCount);
+  updateEmptyState('suggest', suggestCount);
+  
+  // 更新封面和封底时间（从JSON数据读取，反映数据实际更新时间）
+  const dataEl = document.getElementById('tender-data');
+  if (dataEl) {
+    try {
+      const data = JSON.parse(dataEl.textContent);
+      const date = data.date || '2026年06月15日';
+      const timePeriod = data.timePeriod || '上午';
+      const timeStr = `${date} ${timePeriod}`;
+      const coverEl = document.getElementById('cover-update-time');
+      if (coverEl) coverEl.textContent = `数据更新时间：${timeStr}`;
+      const footerEl = document.getElementById('footer-update-time');
+      if (footerEl) footerEl.textContent = timeStr;
+    } catch (e) {
+      // 静默失败，保持HTML中的静态时间
+    }
+  }
+
+  // 填充筛选下拉框
+  populateFilters();
+}
+
+function updateEmptyState(tabId, count) {
+  const empty = document.getElementById('empty-' + tabId);
+  if (empty) empty.classList.toggle('show', count === 0);
+}
+
+// 填充筛选下拉框选项
+function populateFilters() {
+  const provinces = [...new Set(allProjects.map(p => p.province))].sort();
+  const methods = [...new Set(allProjects.map(p => p.method))].sort();
+  const recs = [...new Set(allProjects.map(p => p.rec))].sort();
+  const companies = [...new Set(allProjects.map(p => p.company))].sort();
+  const sources = [...new Set(allProjects.map(p => p.source))].sort();
+  
+  buildMsd('province', provinces);
+  buildMsd('method', methods);
+  buildMsd('rec', recs);
+  buildMsd('company', companies);
+  buildMsd('source', sources);
+}
+
+function fillSelect(id, items) {
+  const sel = document.getElementById(id);
+  if (!sel) return;
+  const first = sel.options[0];
+  sel.innerHTML = '';
+  sel.appendChild(first);
+  items.forEach(item => {
+    const opt = document.createElement('option');
+    opt.value = item;
+    opt.textContent = item;
+    sel.appendChild(opt);
+  });
+}
+
+// ==================== Tab切换 ====================
+let currentTab = 'all';
+let activeTags = [];
+
+function showTab(tabId) {
+  document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.group-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('tab-' + tabId).classList.add('active');
+  event.target.classList.add('active');
+  currentTab = tabId;
+  applyFilters();
+}
+
+document.querySelectorAll('.group-tab').forEach(tab => {
+  tab.addEventListener('click', function() {
+    const text = this.textContent;
+    if (text.includes('全部')) currentTab = 'all';
+    else if (text.includes('银行行业')) currentTab = 'bank';
+    else if (text.includes('信托')) currentTab = 'trust';
+    else if (text.includes('强烈')) currentTab = 'strong';
+    else if (text.includes('建议投标')) currentTab = 'suggest';
+  });
+});
+
+// ==================== 筛选逻辑 ====================
+function filterByTag(tag) {
+  if (tag === '') {
+    activeTags = [];
+    document.querySelectorAll('.filter-tag-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.tag === '');
+    });
+  } else {
+    const index = activeTags.indexOf(tag);
+    if (index > -1) { activeTags.splice(index, 1); }
+    else { activeTags.push(tag); }
+    document.querySelectorAll('.filter-tag-btn').forEach(btn => {
+      const btnTag = btn.dataset.tag;
+      if (btnTag === '') { btn.classList.toggle('active', activeTags.length === 0); }
+      else { btn.classList.toggle('active', activeTags.includes(btnTag)); }
+    });
+  }
+  applyFilters();
+}
+
+// 2026-12-22 周老师需求：招标单位关键词模糊筛选——全称/归一化简称双匹配。
+// 归一化=剥空白与全半角括号 + 剥公司后缀（股份有限公司/有限责任公司/有限公司/集团），
+// 使"邮储""哈尔滨银行""北银理财"等简称与全称变体都能命中。
+// 常见银行简称→全称片段映射（仅扩展关键词侧，数据侧不动）
+const COMPANY_ALIAS = {邮储:'邮政储蓄',工行:'工商银行',建行:'建设银行',农行:'农业银行',中行:'中国银行',招行:'招商银行',交行:'交通银行',光大:'光大银行',兴业:'兴业银行',民生:'民生银行',中信:'中信银行',浦发:'浦发银行',平安:'平安银行',华夏:'华夏银行',广发:'广发银行',浙商:'浙商银行',渤海:'渤海银行',恒丰:'恒丰银行'};
+
+function normCompanyName(v) {
+  return (v || '').toLowerCase()
+    .replace(/[\s（）()]/g, '')
+    .replace(/股份有限公司|有限责任公司|有限公司|集团股份有限公司|集团$/g, '');
+}
+
+// 关键词展开：原名 + 别名展开（命中即任一匹配）
+function expandCompanyKw(kw) {
+  const kws = [kw];
+  for (const [alias, full] of Object.entries(COMPANY_ALIAS)) {
+    if (kw.includes(alias)) {
+      kws.push(kw.replace(alias, full));
+      kws.push(kw.replace(alias, full + '银行')); // 覆盖"邮储信用卡"→"邮政储蓄银行信用卡"形态
+    }
+  }
+  return kws.map(normCompanyName);
+}
+
+// ===== 2026-12-22 Excel 式多选筛选组件 =====
+window.__msd = {province:new Set(), method:new Set(), rec:new Set(), company:new Set(), source:new Set()};
+window.__msdItems = {};   // key -> 全量选项数组
+window.__msdFilter = {};  // key -> 当前列表过滤词
+
+function msdEl(key, sel) { return document.querySelector(`.msd[data-msd="${key}"] ${sel}`); }
+
+function buildMsd(key, items) {
+  window.__msdItems[key] = items;
+  window.__msdFilter[key] = '';
+  renderMsdList(key);
+  refreshMsdBtn(key);
+}
+
+function renderMsdList(key) {
+  const items = window.__msdItems[key] || [];
+  const kw = (window.__msdFilter[key] || '').trim();
+  // company 列表过滤走归一化+别名匹配，其余字段普通包含
+  const kws = key === 'company' ? expandCompanyKw(kw) : [kw.toLowerCase()];
+  const shown = kw ? items.filter(it => kws.some(k => k && (normCompanyName(it).includes(k) || it.toLowerCase().includes(kw.toLowerCase())))) : items;
+  const list = msdEl(key, '.msd-list');
+  if (!list) return;
+  if (!shown.length) { list.innerHTML = '<div class="msd-empty">无匹配项</div>'; return; }
+  const set = window.__msd[key];
+  list.innerHTML = shown.map(v => {
+    const safe = String(v).replace(/"/g, '&quot;');
+    return `<label class="msd-item"><input type="checkbox" ${set.has(v) ? 'checked' : ''} onchange="msdToggle('${key}','${safe.replace(/'/g, '')}')"/><span title="${safe}">${v}</span></label>`;
+  }).join('');
+}
+
+function msdToggle(key, value) {
+  const set = window.__msd[key];
+  const real = (window.__msdItems[key] || []).find(v => String(v).replace(/'/g, '') === value) || value;
+  if (set.has(real)) set.delete(real); else set.add(real);
+  refreshMsdBtn(key);
+  renderMsdList(key);
+  applyFilters();
+}
+
+function uncheckMsd(key, value) {
+  const real = (window.__msdItems[key] || []).find(v => String(v).replace(/'/g, '') === value);
+  if (real) window.__msd[key].delete(real);
+  refreshMsdBtn(key);
+  renderMsdList(key);
+  applyFilters();
+}
+
+function msdAll(key) {
+  const items = window.__msdItems[key] || [];
+  const kw = (window.__msdFilter[key] || '').trim();
+  const kws = key === 'company' && kw ? expandCompanyKw(kw) : [kw.toLowerCase()];
+  const shown = kw ? items.filter(it => kws.some(k => k && (normCompanyName(it).includes(k) || it.toLowerCase().includes(kw.toLowerCase())))) : items;
+  // 有列表过滤词时只全选列表内；无过滤词时全选=等价清空筛选（集合置空更直观）
+  if (!kw) { window.__msd[key].clear(); } else { shown.forEach(v => window.__msd[key].add(v)); }
+  refreshMsdBtn(key);
+  renderMsdList(key);
+  applyFilters();
+}
+
+function msdClear(key) {
+  window.__msd[key].clear();
+  window.__msdFilter[key] = '';
+  const si = msdEl(key, '.msd-search');
+  if (si) si.value = '';
+  refreshMsdBtn(key);
+  renderMsdList(key);
+  applyFilters();
+}
+
+function msdFilterList(key, val) {
+  window.__msdFilter[key] = val;
+  renderMsdList(key);
+}
+
+function refreshMsdBtn(key) {
+  const btn = msdEl(key, '.msd-btn');
+  const label = msdEl(key, '.msd-label');
+  if (!btn || !label) return;
+  const n = window.__msd[key].size;
+  const defaults = {province:'全部省份', method:'全部招标方式', rec:'全部投标建议', company:'全部招标单位', source:'全部信息来源'};
+  if (!n) { label.textContent = defaults[key]; btn.classList.remove('has-val'); }
+  else {
+    const first = [...window.__msd[key]][0];
+    label.textContent = n === 1 ? first : `${first} 等 ${n} 项`;
+    btn.classList.add('has-val');
+  }
+}
+
+function toggleMsd(key) {
+  const box = document.querySelector(`.msd[data-msd="${key}"]`);
+  const wasOpen = box.classList.contains('open');
+  document.querySelectorAll('.msd.open').forEach(m => m.classList.remove('open'));
+  if (!wasOpen) box.classList.add('open');
+}
+
+// 点击组件外部自动收起
+document.addEventListener('click', e => {
+  if (!e.target.closest('.msd')) document.querySelectorAll('.msd.open').forEach(m => m.classList.remove('open'));
+});
+
+function applyFilters() {
+  // 2026-12-22 Excel 式多选：空集合=不筛选；集合内任一值命中即显示
+  const provinces = (window.__msd && window.__msd.province) || new Set();
+  const methods = (window.__msd && window.__msd.method) || new Set();
+  const recs = (window.__msd && window.__msd.rec) || new Set();
+  const companies = (window.__msd && window.__msd.company) || new Set();
+  const sources = (window.__msd && window.__msd.source) || new Set();
+  const search = document.getElementById('filter-search').value.toLowerCase();
+  
+  updateActiveFilters();
+  
+  // 获取当前tab的所有行
+  const tabBodyId = 'tbody-' + currentTab;
+  const tbody = document.getElementById(tabBodyId);
+  if (!tbody) return;
+  
+  const rows = tbody.querySelectorAll('tr');
+  let visibleCount = 0;
+  
+  rows.forEach(row => {
+    const rProvince = row.dataset.province || '';
+    const rMethod = row.dataset.method || '';
+    const rRec = row.dataset.rec || '';
+    const rCompany = row.dataset.company || '';
+    const rTags = row.dataset.tags || '';
+    const rProject = row.dataset.project || '';
+    
+    // 从URL链接的title属性获取source（简化处理）
+    const link = row.querySelector('.url-link-colored');
+    const rSource = link ? link.getAttribute('title') || '' : '';
+    
+    let show = true;
+    if (provinces.size && !provinces.has(rProvince)) show = false;
+    if (methods.size && !methods.has(rMethod)) show = false;
+    if (recs.size && !recs.has(rRec)) show = false;
+    if (companies.size && !companies.has(rCompany)) show = false;
+    if (sources.size && !sources.has(rSource)) show = false;
+    if (search && !rProject.toLowerCase().includes(search)) show = false;
+    if (activeTags.length > 0) {
+      const rowTags = rTags.split(',');
+      const hasTag = activeTags.some(t => rowTags.includes(t));
+      if (!hasTag) show = false;
+    }
+    
+    row.style.display = show ? '' : 'none';
+    if (show) visibleCount++;
+  });
+  
+  // 重新编号可见行
+  let seq = 1;
+  rows.forEach(row => {
+    if (row.style.display !== 'none') {
+      const seqCell = row.querySelector('.col-seq');
+      if (seqCell) seqCell.textContent = seq;
+      // 更新zebra类
+      row.classList.toggle('zebra', seq % 2 === 0);
+      seq++;
+    }
+  });
+  
+  // 更新result-count
+  const countEl = document.getElementById('count-' + currentTab);
+  if (countEl) {
+    countEl.textContent = visibleCount;
+    countEl.classList.add('changed');
+    setTimeout(() => countEl.classList.remove('changed'), 300);
+  }
+  
+  // 更新空状态
+  updateEmptyState(currentTab, visibleCount);
+}
+
+function updateActiveFilters() {
+  const search = document.getElementById('filter-search').value;
+  const container = document.getElementById('active-filters-container');
+  const panel = document.getElementById('active-filters');
+  let html = ''; let hasFilter = false;
+  // 2026-12-22 Excel 式多选：每个选中值一个 chip，点 × 单项取消
+  const msdLabels = {province:'省份', method:'方式', rec:'建议', company:'单位', source:'来源'};
+  ['province','method','rec','company','source'].forEach(k => {
+    const set = (window.__msd && window.__msd[k]) || new Set();
+    set.forEach(v => {
+      const safe = String(v).replace(/'/g, '');
+      html += `<span class="filter-chip" onclick="uncheckMsd('${k}','${safe}')">${msdLabels[k]}: ${v} <span class="remove">×</span></span>`;
+      hasFilter = true;
+    });
+  });
+  if (search) { html += `<span class="filter-chip" onclick="clearFilter('search')">搜索: ${search} <span class="remove">×</span></span>`; hasFilter = true; }
+  if (activeTags.length > 0) {
+    activeTags.forEach(tag => {
+      html += `<span class="filter-chip" onclick="removeTagFilter('${tag}')">标签: ${tag} <span class="remove">×</span></span>`;
+    });
+    hasFilter = true;
+  }
+  container.innerHTML = html;
+  panel.classList.toggle('show', hasFilter);
+}
+
+function clearFilter(type) {
+  if (type === 'search') { document.getElementById('filter-search').value = ''; applyFilters(); return; }
+  // 多选字段：清空整个集合
+  if (window.__msd && type in window.__msd) { msdClear(type); return; }
+  applyFilters();
+}
+
+function removeTagFilter(tag) {
+  filterByTag(tag);
+}
+
+function resetFilters() {
+  // 2026-12-22 多选组件：清空全部集合与按钮态
+  if (window.__msd) Object.keys(window.__msd).forEach(k => window.__msd[k].clear());
+  document.querySelectorAll('.msd').forEach(m => { m.classList.remove('open'); refreshMsdBtn(m.dataset.msd); });
+  document.getElementById('filter-search').value = '';
+  activeTags = [];
+  document.querySelectorAll('.filter-tag-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.tag === '');
+  });
+  applyFilters();
+}
+
+// ==================== 表头排序（方案A）+ 移动端排序下拉（方案C） ====================
+const SORTABLE_COLS = {
+  'col-region':   {key:'region',   type:'text'},
+  'col-province': {key:'province', type:'text'},
+  'col-company':  {key:'company',  type:'text'},
+  'col-budget':   {key:'budget',   type:'budget'},
+  'col-deadline': {key:'deadline', type:'deadline'},
+  'col-method':   {key:'method',   type:'text'},
+  'col-rec':      {key:'rec',      type:'rec'}
+};
+const SORT_CONF_BY_KEY = {};
+Object.values(SORTABLE_COLS).forEach(c => { SORT_CONF_BY_KEY[c.key] = c; });
+let sortState = {key: null, dir: 0}; // dir: 0默认顺序 1升序 2降序
+
+function parseDeadlineVal(text) {
+  if (!text || text.trim() === '-') return Infinity;
+  const m = text.trim().match(/^(\d{4})-(\d{1,2})-(\d{1,2})(?:\s+(\d{1,2}):(\d{2}))?/);
+  if (!m) return Infinity;
+  const h = m[4] ? parseInt(m[4], 10) : 23;
+  const mi = m[5] ? parseInt(m[5], 10) : 59;
+  return new Date(+m[1], +m[2] - 1, +m[3], h, mi).getTime();
+}
+function parseBudgetVal(text) {
+  if (!text || text.trim() === '-') return Infinity;
+  const m = text.replace(/,/g, '').match(/([\d.]+)\s*(亿|万)?元/);
+  if (!m) return Infinity;
+  let v = parseFloat(m[1]);
+  if (m[2] === '亿') v *= 10000; // 统一换算为万元
+  return v;
+}
+function recWeight(text) {
+  if (!text) return 9;
+  const t = text.trim();
+  if (t.indexOf('强烈建议') !== -1) return 1;
+  if (t.indexOf('可关注') !== -1) return 3;
+  if (t.indexOf('不建议') !== -1) return 4;
+  if (t.indexOf('已截止') !== -1) return 5;
+  if (t.indexOf('建议投标') !== -1) return 2;
+  return 9;
+}
+function getRowSortVal(row, key, type) {
+  if (type === 'deadline') { const c = row.querySelector('.col-deadline'); return parseDeadlineVal(c ? c.textContent : ''); }
+  if (type === 'budget') { const c = row.querySelector('.col-budget'); return parseBudgetVal(c ? c.textContent : ''); }
+  if (type === 'rec') return recWeight(row.dataset.rec || '');
+  return (row.dataset[key] || '');
+}
+function compareRows(a, b, key, type, dir) {
+  const va = getRowSortVal(a, key, type);
+  const vb = getRowSortVal(b, key, type);
+  const ia = va === Infinity, ib = vb === Infinity; // 未披露/无法解析恒沉底
+  if (ia && ib) return a._origIdx - b._origIdx;
+  if (ia) return 1;
+  if (ib) return -1;
+  let cmp;
+  if (typeof va === 'number' && typeof vb === 'number') cmp = va - vb;
+  else cmp = String(va).localeCompare(String(vb), 'zh');
+  if (cmp === 0) cmp = a._origIdx - b._origIdx;
+  return dir === 2 ? -cmp : cmp;
+}
+function applySort() {
+  ['all','bank','trust','strong','suggest'].forEach(tab => {
+    const tbody = document.getElementById('tbody-' + tab);
+    if (!tbody) return;
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+    if (sortState.dir === 0 || !sortState.key) {
+      rows.sort((a, b) => a._origIdx - b._origIdx);
+    } else {
+      const conf = SORT_CONF_BY_KEY[sortState.key];
+      rows.sort((a, b) => compareRows(a, b, conf.key, conf.type, sortState.dir));
+    }
+    rows.forEach(r => tbody.appendChild(r));
+  });
+  document.querySelectorAll('th.sortable').forEach(th => {
+    const cls = Object.keys(SORTABLE_COLS).find(k => th.classList.contains(k));
+    const conf = SORTABLE_COLS[cls];
+    const arrow = th.querySelector('.sort-arrow');
+    const active = sortState.key === conf.key && sortState.dir !== 0;
+    th.classList.toggle('sorted', active);
+    if (arrow) arrow.textContent = active ? (sortState.dir === 1 ? '↑' : '↓') : '⇅';
+  });
+  const sel = document.getElementById('filter-sort');
+  if (sel) sel.value = sortState.dir === 0 ? '' : sortState.key + '-' + (sortState.dir === 1 ? 'asc' : 'desc');
+  applyFilters();
+}
+function cycleSort(key) {
+  if (sortState.key === key) sortState.dir = (sortState.dir + 1) % 3;
+  else sortState = {key: key, dir: 1};
+  applySort();
+}
+function initTableSort() {
+  document.querySelectorAll('tbody').forEach(tbody => {
+    Array.from(tbody.querySelectorAll('tr')).forEach((r, i) => { r._origIdx = i; });
+  });
+  Object.keys(SORTABLE_COLS).forEach(cls => {
+    document.querySelectorAll('th.' + cls).forEach(th => {
+      th.classList.add('sortable');
+      th.title = '点击排序（升序→降序→默认）';
+      const arrow = document.createElement('span');
+      arrow.className = 'sort-arrow';
+      arrow.textContent = '⇅';
+      th.appendChild(arrow);
+      th.addEventListener('click', function() { cycleSort(SORTABLE_COLS[cls].key); });
+    });
+  });
+  const sel = document.getElementById('filter-sort');
+  if (sel) {
+    sel.addEventListener('change', function() {
+      const v = this.value;
+      if (!v) { sortState = {key: null, dir: 0}; }
+      else {
+        const parts = v.split('-');
+        sortState = {key: parts[0], dir: parts[1] === 'asc' ? 1 : 2};
+      }
+      applySort();
+    });
+  }
+}
+
+// ==================== 初始化 ====================
+document.addEventListener('DOMContentLoaded', function() {
+  updateStats();
+  initTableSort();
+});
+
+// ==================== 开发者模式 ====================
+let devPanelOpen = false;
+let devFiles = [];
+let devUrls = [];
+
+// 方案A: 在页面任意位置输入 "dev" 序列触发（Konami Code风格）
+let keySequence = [];
+const DEV_CODE = ['d','e','v'];
+document.addEventListener('keydown', function(e) {
+  const key = e.key.toLowerCase();
+  keySequence.push(key);
+  if (keySequence.length > 3) keySequence.shift();
+  if (keySequence.join('') === 'dev') {
+    keySequence = [];
+    toggleDevPanel();
+  }
+});
+
+// 方案B: 连按5次 ~ 键触发（备用）
+let tildeCount = 0;
+let tildeTimer = null;
+document.addEventListener('keydown', function(e) {
+  if (e.key === '~' || e.key === '`') {
+    tildeCount++;
+    clearTimeout(tildeTimer);
+    tildeTimer = setTimeout(() => { tildeCount = 0; }, 1000);
+    if (tildeCount >= 5) {
+      tildeCount = 0;
+      toggleDevPanel();
+    }
+  }
+});
+
+function toggleDevPanel() {
+  const panel = document.getElementById('dev-panel');
+  if (!panel) return;
+  devPanelOpen = !devPanelOpen;
+  panel.style.display = devPanelOpen ? 'flex' : 'none';
+  if (devPanelOpen) {
+    updateDevStatus();
+    document.getElementById('dev-dropzone').classList.remove('dragover');
+  }
+}
+
+function updateDevStatus() {
+  const total = allProjects.length;
+  const today = new Date().toLocaleDateString('zh-CN');
+  const dataEl = document.getElementById('tender-data');
+  let version = 'v24';
+  if (dataEl) {
+    try {
+      const data = JSON.parse(dataEl.textContent);
+      version = data.version || 'v24';
+    } catch (e) {
+      version = 'v24';
+    }
+  }
+  document.getElementById('dev-status-text').textContent = 
+    `${total}个项目 | ${today} | 当前版本: ${version}`;
+}
+
+// 文件拖放处理
+function initDevDropzone() {
+  const dz = document.getElementById('dev-dropzone');
+  if (!dz) return;
+  
+  ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+    dz.addEventListener(eventName, preventDefaults, false);
+  });
+  
+  function preventDefaults(e) {
+    e.preventDefault();
+    e.stopPropagation();
+  }
+  
+  dz.addEventListener('dragenter', () => dz.classList.add('dragover'));
+  dz.addEventListener('dragleave', () => dz.classList.remove('dragover'));
+  
+  dz.addEventListener('drop', function(e) {
+    dz.classList.remove('dragover');
+    const files = Array.from(e.dataTransfer.files);
+    handleDevFiles(files);
+  });
+  
+  // 点击选择文件
+  dz.addEventListener('click', function() {
+    const input = document.createElement('input');
+    input.type = 'file';
+    input.multiple = true;
+    input.accept = '.xlsx,.xls,.doc,.docx,.png,.jpg,.jpeg,.gif,.bmp,.webp';
+    input.onchange = function() {
+      handleDevFiles(Array.from(this.files));
+    };
+    input.click();
+  });
+}
+
+function handleDevFiles(files) {
+  const allowed = ['xlsx','xls','doc','docx','png','jpg','jpeg','gif','bmp','webp'];
+  const validFiles = files.filter(f => {
+    const ext = f.name.split('.').pop().toLowerCase();
+    return allowed.includes(ext);
+  });
+  
+  if (validFiles.length === 0) {
+    alert('不支持的文件类型。仅支持: Excel, Word, 图片');
+    return;
+  }
+  
+  // 简单记录文件名和大小
+  const fileObjs = validFiles.map(f => ({
+    name: f.name,
+    size: f.size
+  }));
+  
+  devFiles = devFiles.concat(fileObjs);
+  renderDevFileList();
+}
+
+function renderDevFileList() {
+  const list = document.getElementById('dev-file-list');
+  if (!list) return;
+  
+  if (devFiles.length === 0) {
+    list.innerHTML = '<p style="color:#999; font-size:12px;">暂无文件，请拖放或点击上方区域添加</p>';
+    return;
+  }
+  
+  list.innerHTML = devFiles.map((item, i) => {
+    const icon = item.name.match(/\.(xlsx|xls)$/i) ? '📊' : 
+                 item.name.match(/\.(doc|docx)$/i) ? '📝' : '🖼️';
+    return `<div class="dev-file-item" style="display:flex; justify-content:space-between; align-items:center; padding:6px 10px; background:#f1f5f9; border-radius:6px; margin-bottom:4px; font-size:12px;">
+      <span>${icon} ${item.name} (${(item.size/1024).toFixed(1)}KB)</span>
+      <button onclick="removeDevFile(${i})" title="移除" style="background:#fee2e2; color:#dc2626; border:none; width:22px; height:22px; border-radius:50%; cursor:pointer; font-size:14px; line-height:1; padding:0;">×</button>
+    </div>`;
+  }).join('');
+}
+
+function removeDevFile(index) {
+  devFiles.splice(index, 1);
+  renderDevFileList();
+}
+
+// 添加网址
+function addDevUrl() {
+  const input = document.getElementById('dev-url-input');
+  const url = input.value.trim();
+  if (!url) return;
+  if (!url.match(/^https?:\/\//i)) {
+    alert('网址必须以 http:// 或 https:// 开头');
+    return;
+  }
+  devUrls.push(url);
+  input.value = '';
+  renderDevUrlList();
+}
+
+function renderDevUrlList() {
+  const list = document.getElementById('dev-url-list');
+  if (!list) return;
+  
+  if (devUrls.length === 0) {
+    list.innerHTML = '<p style="color:#999; font-size:12px;">暂无网址</p>';
+    return;
+  }
+  
+  list.innerHTML = devUrls.map((u, i) => 
+    `<div class="dev-url-item">
+      <span>🔗 ${u.substring(0, 60)}${u.length>60?'...':''}</span>
+      <button onclick="removeDevUrl(${i})" title="移除">×</button>
+    </div>`
+  ).join('');
+}
+
+function removeDevUrl(index) {
+  devUrls.splice(index, 1);
+  renderDevUrlList();
+}
+
+// 生成导入指令
+function generateImportCommand() {
+  const textContent = document.getElementById('dev-text-input').value.trim();
+  const operationType = document.getElementById('dev-operation-type')?.value || 'add';
+  
+  if (devFiles.length === 0 && devUrls.length === 0 && !textContent) {
+    alert('请先添加文件、网址或文字内容');
+    return;
+  }
+  
+  const now = new Date().toLocaleString('zh-CN');
+  let cmd = `=== 招标信息处理任务 ===\n生成时间: ${now}\n\n`;
+  
+  // 操作类型说明
+  const opMap = {
+    'add': '【操作】新增招标项目到看板',
+    'remove': '【操作】删除看板中的过期/无效项目',
+    'update': '【操作】修正看板中现有项目的信息',
+    'full': '【操作】全量更新（删除过期 + 新增 + 重新排序）'
+  };
+  cmd += `${opMap[operationType] || opMap['add']}\n\n`;
+  
+  // 文件部分
+  if (devFiles.length > 0) {
+    cmd += `【待上传文件清单】(${devFiles.length}个，请逐一上传)\n`;
+    devFiles.forEach((item, i) => {
+      cmd += `${i+1}. ${item.name}\n`;
+    });
+    cmd += `\n⚠️ 重要：请先在对话中上传以上所有文件，再粘贴此指令\n\n`;
+  }
+  
+  // 网址部分
+  if (devUrls.length > 0) {
+    cmd += `【待抓取网址】(${devUrls.length}个)\n`;
+    devUrls.forEach((u, i) => {
+      cmd += `${i+1}. ${u}\n`;
+    });
+    cmd += `\n`;
+  }
+  
+  // 文字部分
+  if (textContent) {
+    cmd += `【补充说明】\n${textContent}\n\n`;
+  }
+  
+  cmd += `=== 处理要求 ===\n`;
+  cmd += `1. 按 tender-daily-dispatch Skill 规则处理\n`;
+  cmd += `2. 提取有效招标项目（银行/信托/理财子公司，排除信贷/支付/行政/硬件等）\n`;
+  cmd += `3. 删除已过期项目（截止日期早于当天）\n`;
+  cmd += `4. 业务标签归类（14个标准标签）\n`;
+  cmd += `5. 按完整排序规则排序：大区从北到南→省份从北到南→公司名→投标建议→截止日期\n`;
+  cmd += `6. 生成新版本看板并部署到 https://hstender.cn/\n`;
+  cmd += `7. 更新封面数据更新时间\n`;
+  
+  document.getElementById('dev-command-output').value = cmd;
+}
+
+// 复制到剪贴板
+function copyDevCommand() {
+  const textarea = document.getElementById('dev-command-output');
+  if (!textarea.value.trim()) {
+    alert('请先生成导入指令');
+    return;
+  }
+  textarea.select();
+  document.execCommand('copy');
+  
+  const btn = document.getElementById('dev-copy-btn');
+  const original = btn.textContent;
+  btn.textContent = '✅ 已复制!';
+  btn.style.background = '#10b981';
+  setTimeout(() => {
+    btn.textContent = original;
+    btn.style.background = '';
+  }, 2000);
+}
+
+// 导出当前数据为JSON
+function exportCurrentData() {
+  const data = {
+    exportTime: new Date().toISOString(),
+    projectCount: allProjects.length,
+    projects: allProjects
+  };
+  const blob = new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `tender_data_export_${new Date().toISOString().slice(0,10)}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+// 清空所有
+function clearDevAll() {
+  devFiles = [];
+  devUrls = [];
+  document.getElementById('dev-text-input').value = '';
+  document.getElementById('dev-command-output').value = '';
+  renderDevFileList();
+  renderDevUrlList();
+}
+
+// 初始化开发者模式
+document.addEventListener('DOMContentLoaded', function() {
+  initDevDropzone();
+});
+</script>
+
+<!-- ==================== 开发者面板 ==================== -->
+<div id="dev-panel" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); z-index:99999; justify-content:center; align-items:center; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;">
+  <div style="background:#fff; width:850px; max-width:95vw; max-height:92vh; border-radius:16px; box-shadow:0 25px 80px rgba(0,0,0,0.4); display:flex; flex-direction:column; overflow:hidden;">
+    
+    <!-- 头部 -->
+    <div style="background:linear-gradient(135deg,#0a2540 0%,#1e3a5f 100%); color:#fff; padding:18px 24px; display:flex; justify-content:space-between; align-items:center;">
+      <div>
+        <h2 style="margin:0; font-size:20px; font-weight:700;">🔧 开发者工具</h2>
+        <p style="margin:4px 0 0; font-size:12px; opacity:0.8;">仅开发者使用 | 页面输入"dev" 或 连按5次~键</p>
+      </div>
+      <button onclick="toggleDevPanel()" style="background:rgba(255,255,255,0.15); border:none; color:#fff; width:36px; height:36px; border-radius:50%; cursor:pointer; font-size:18px; line-height:1;">×</button>
+    </div>
+    
+    <!-- 状态栏 -->
+    <div style="background:#f0f4f8; padding:10px 24px; font-size:13px; color:#475569; border-bottom:1px solid #e2e8f0;">
+      <span id="dev-status-text">加载中...</span>
+    </div>
+    
+    <!-- 内容区 -->
+    <div style="padding:20px 24px; overflow-y:auto; flex:1;">
+      
+      <!-- 操作类型选择 -->
+      <div style="margin-bottom:12px; padding:12px; background:#f0f9ff; border:1px solid #bae6fd; border-radius:8px;">
+        <label style="display:block; font-size:13px; font-weight:600; color:#0369a1; margin-bottom:6px;">🎯 操作类型</label>
+        <select id="dev-operation-type" style="width:100%; padding:10px 12px; border:1px solid #7dd3fc; border-radius:8px; font-size:13px; background:#fff; cursor:pointer;">
+          <option value="add">📥 新增招标项目到看板</option>
+          <option value="remove">🗑️ 删除看板中的过期/无效项目</option>
+          <option value="update">✏️ 修正看板中现有项目的信息</option>
+          <option value="full">🔄 全量更新（删除过期 + 新增 + 重新排序）</option>
+        </select>
+        <p style="margin:6px 0 0; font-size:11px; color:#0ea5e9;">💡 选择操作类型后，生成对应的标准化处理指令</p>
+      </div>
+      
+      <!-- 文件拖放区 -->
+      <div style="margin-bottom:16px;">
+        <label style="display:block; font-size:13px; font-weight:600; color:#334155; margin-bottom:6px;">📁 待上传文件清单（仅记录文件名，生成指令后需在对话中上传）</label>
+        <div id="dev-dropzone" style="border:2px dashed #cbd5e1; border-radius:10px; padding:28px; text-align:center; cursor:pointer; transition:all 0.2s; background:#f8fafc;">
+          <div style="font-size:32px; margin-bottom:8px;">📂</div>
+          <p style="margin:0; font-size:14px; color:#64748b;">拖放 Excel / Word / 图片 到这里</p>
+          <p style="margin:4px 0 0; font-size:12px; color:#94a3b8;">仅用于生成文件清单，实际处理需在对话中上传文件</p>
+        </div>
+        <div id="dev-file-list" style="margin-top:8px; max-height:120px; overflow-y:auto;">
+          <p style="color:#999; font-size:12px;">暂无文件</p>
+        </div>
+      </div>
+      
+      <!-- 网址输入 -->
+      <div style="margin-bottom:16px;">
+        <label style="display:block; font-size:13px; font-weight:600; color:#334155; margin-bottom:6px;">🔗 招标网址</label>
+        <div style="display:flex; gap:8px;">
+          <input type="text" id="dev-url-input" placeholder="https://..." style="flex:1; padding:10px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:13px;">
+          <button onclick="addDevUrl()" style="padding:10px 16px; background:#0a2540; color:#fff; border:none; border-radius:8px; cursor:pointer; font-size:13px; font-weight:600;">添加</button>
+        </div>
+        <div id="dev-url-list" style="margin-top:8px; max-height:80px; overflow-y:auto;">
+          <p style="color:#999; font-size:12px;">暂无网址</p>
+        </div>
+      </div>
+      
+      <!-- 文字粘贴 -->
+      <div style="margin-bottom:16px;">
+        <label style="display:block; font-size:13px; font-weight:600; color:#334155; margin-bottom:6px;">📝 文字描述 / 招标信息</label>
+        <textarea id="dev-text-input" placeholder="粘贴招标公告文字、项目描述、或任何需要处理的文字内容..." style="width:100%; height:100px; padding:10px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:13px; resize:vertical; box-sizing:border-box;"></textarea>
+      </div>
+      
+      <!-- 操作按钮 -->
+      <div style="display:flex; gap:10px; margin-bottom:16px;">
+        <button onclick="generateImportCommand()" style="flex:1; padding:12px; background:linear-gradient(135deg,#0a2540,#1e3a5f); color:#fff; border:none; border-radius:8px; cursor:pointer; font-size:14px; font-weight:700;">🚀 生成导入指令</button>
+        <button onclick="exportCurrentData()" style="padding:12px 16px; background:#f1f5f9; color:#334155; border:1px solid #cbd5e1; border-radius:8px; cursor:pointer; font-size:13px; font-weight:600;">📥 导出当前JSON</button>
+        <button onclick="clearDevAll()" style="padding:12px 16px; background:#fee2e2; color:#dc2626; border:1px solid #fecaca; border-radius:8px; cursor:pointer; font-size:13px; font-weight:600;">🗑️ 清空</button>
+      </div>
+      
+      <!-- 输出区 -->
+      <div>
+        <label style="display:block; font-size:13px; font-weight:600; color:#334155; margin-bottom:6px;">📋 生成的指令（复制后，在对话中上传文件并粘贴此指令）</label>
+        <textarea id="dev-command-output" readonly placeholder="点击"生成导入指令"后，这里会显示标准化的处理请求..." style="width:100%; height:180px; padding:10px 12px; border:1px solid #cbd5e1; border-radius:8px; font-size:12px; font-family:'SF Mono', Monaco, monospace; background:#f8fafc; resize:vertical; box-sizing:border-box;"></textarea>
+        <div style="text-align:right; margin-top:8px;">
+          <button id="dev-copy-btn" onclick="copyDevCommand()" style="padding:10px 20px; background:#0a2540; color:#fff; border:none; border-radius:8px; cursor:pointer; font-size:13px; font-weight:600;">📋 复制到剪贴板</button>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<style>
+#dev-dropzone.dragover {
+  border-color: #0a2540 !important;
+  background: #e0e7ff !important;
+  transform: scale(1.01);
+}
+.dev-file-item, .dev-url-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 10px;
+  background: #f1f5f9;
+  border-radius: 6px;
+  margin-bottom: 4px;
+  font-size: 12px;
+}
+.dev-file-item button, .dev-url-item button {
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+  padding: 0;
+}
+.dev-file-item button:hover, .dev-url-item button:hover {
+  background: #dc2626;
+  color: #fff;
+}
+</style>
+
+<script>
+/* 版本看门狗：绕过 max-age=600 边缘/浏览器缓存，发现新版本自动刷新（2026-10-20 根治"看板不刷新"问题） */
+(function () {
+  var localMatch = document.getElementById('tender-data') ? document.getElementById('tender-data').textContent.match(/"version"\s*:\s*"(v\d+)"/) : null;
+  var localVer = localMatch ? parseInt(localMatch[1].slice(1), 10) : 0;
+  var lastReload = 0;
+  function checkVersion() {
+    if (document.hidden) return;
+    fetch(location.pathname + '?_v=' + Date.now(), { cache: 'no-store', credentials: 'omit' })
+      .then(function (r) { return r.text(); })
+      .then(function (t) {
+        var m = t.match(/"version"\s*:\s*"(v\d+)"/);
+        if (!m) return;
+        var remoteVer = parseInt(m[1].slice(1), 10);
+        var now = Date.now();
+        if (remoteVer > localVer && now - lastReload > 60000) {
+          lastReload = now;
+          location.reload();
+        }
+      })
+      .catch(function () {});
+  }
+  setTimeout(checkVersion, 3000);
+  setInterval(checkVersion, 120000);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) checkVersion(); });
+})();
+</script>
+
+
+</body>
+</html>
+
+<!-- Deployed v593 at 2026-12-24 17:11:43 -->
+<!-- rebuild trigger 1784509489 -->

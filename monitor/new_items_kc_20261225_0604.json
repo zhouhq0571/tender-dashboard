@@ -1,0 +1,62 @@
+{
+ "run_at": "20261225_0604",
+ "sources": [
+  {
+   "name": "快查-数据×银行",
+   "mode": "api",
+   "status": "error: HTTP Error 403: Forbidden",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "快查-大模型×银行",
+   "mode": "api",
+   "status": "error: HTTP Error 403: Forbidden",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "快查-信创×银行",
+   "mode": "api",
+   "status": "error: HTTP Error 403: Forbidden",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "快查-智能体×银行",
+   "mode": "api",
+   "status": "error: HTTP Error 403: Forbidden",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "快查-财富×银行",
+   "mode": "api",
+   "status": "error: HTTP Error 403: Forbidden",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "快查-托管×银行",
+   "mode": "api",
+   "status": "error: HTTP Error 403: Forbidden",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "快查-×理财有限责任公司",
+   "mode": "api",
+   "status": "error: HTTP Error 403: Forbidden",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "快查-×信托公司",
+   "mode": "api",
+   "status": "error: HTTP Error 403: Forbidden",
+   "total_items": 0,
+   "new_count": 0
+  }
+ ],
+ "new_items": []
+}

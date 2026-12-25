@@ -1,0 +1,20 @@
+{
+ "run_at": "20261225_0630",
+ "sources": [
+  {
+   "name": "乐采云兜底-A-浙江冠名机构",
+   "mode": "api",
+   "status": "error: HTTP Error 403: Forbidden",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "乐采云兜底-B-轮转城商行:台州银行",
+   "mode": "api",
+   "status": "error: HTTP Error 403: Forbidden",
+   "total_items": 0,
+   "new_count": 0
+  }
+ ],
+ "new_items": []
+}

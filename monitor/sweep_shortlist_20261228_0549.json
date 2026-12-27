@@ -1,0 +1,208 @@
+{
+ "run_at": "20261228_0549",
+ "window": 4,
+ "channels": {
+  "vip_tb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 1,
+   "tail": "OK 1/20 -> subscribe_items_tabbit_20261228_0549.json"
+  },
+  "kc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "  快查-×信托公司: error: HTTP Error 403: Forbidden 命中0 keep0"
+  },
+  "qlsub": {
+   "status": "ok",
+   "files": 2,
+   "kept": 1,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/subscribe_items_20261228_0550.json"
+  },
+  "l1bank": {
+   "status": "ok",
+   "files": 1,
+   "kept": 4,
+   "tail": " KEEP: 交银金融大厦幕墙安全检查项目招标公告 |  | 交通银行智采平台 | https://bocom-gys.bankcomm.com/espuser/register/noticeDetail"
+  },
+  "ccb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 4,
+   "tail": " KEEP: 中国药科大学“智慧化校园”校园卡平台核心系统升级项目招标公告 | 截止"
+  },
+  "lcy": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "  乐采云兜底-B-轮转城商行:宁波银行: error: HTTP Error 403: Forbidden 共0条 keep0"
+  },
+  "lecaiyun": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "  乐采云WAF兜底-快查API定向补: error: HTTP Error 403: Forbidden 共0条 keep0"
+  },
+  "sdicc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 26,
+   "tail": " KEEP: 2026-12-15 [结果公告] 2026-2027年度电子签章系统运维服务结果公告"
+  },
+  "sm": {
+   "status": "ok",
+   "files": 1,
+   "kept": 6,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_20261228_0553.json"
+  },
+  "qlsearch": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "qlsearch: 关键词1组 原始20 预筛保留0 -> /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_qlsearch_20261228_0"
+  },
+  "_scope_gate": {
+   "status": "ok",
+   "kept": 14,
+   "blocked": 1
+  },
+  "_biz_gate": {
+   "status": "ok",
+   "kept": 14,
+   "blocked": 0,
+   "sample": []
+  }
+ },
+ "merged": 42,
+ "pre_dedup": 38,
+ "fresh": 14,
+ "items": [
+  {
+   "title": "徽商银行财富管理服务信托系统升级改造项目交流公告",
+   "url": "https://www.qianlima.com/bid-661037270.html",
+   "date": "2026-12-27",
+   "deadline": "",
+   "contact": "",
+   "source": "vip_tb",
+   "origin": "vip_tb"
+  },
+  {
+   "title": "中国邮政储蓄银行股份有限公司呼和浩特市住房公积金中心信息管理系统对接采购项目公开招标公告",
+   "url": "https://cg.psbc.com/cms/default/webfile/1ywgg2/20261225/1321148087560830976.html",
+   "date": "2026-12-25",
+   "deadline": "",
+   "contact": "",
+   "source": "中国邮政储蓄银行邮银易采平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "中信银行成都分行2027-2029年个贷资料代传递服务外包项目（第二次）公开招标采购公告",
+   "url": "https://ebid.cfhc.citic/cms/default/webfile/ywgg1/20261225/1321178102818144256.html",
+   "date": "2026-12-25",
+   "deadline": "",
+   "contact": "",
+   "source": "中信金控采购共享平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "2026-ZH-0121 中信银行股份有限公司“融盾”终端安全一体化管控建设所需终端网络准入软件采购项目（二次招标）招标公告",
+   "url": "https://ebid.cfhc.citic/cms/default/webfile/ywgg1/20261225/1321168116889157632.html",
+   "date": "2026-12-25",
+   "deadline": "",
+   "contact": "",
+   "source": "中信金控采购共享平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "2026万得估值数据服务候选人公示",
+   "url": "https://www.sdicc.com.cn/cgxx/zbhxrDetail?bdGuid=ca9a9f06-4b61-4bbf-9979-44e61d205261&guid=b21c7a3a-70c6-4b6f-aabe-6d549fcc6ab3-0",
+   "date": "2026-12-25",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  },
+  {
+   "title": "大数据集群信创部署及巡检技术服务(三次)候选人公示",
+   "url": "https://www.sdicc.com.cn/cgxx/zbhxrDetail?bdGuid=852cd622-f022-4efe-943b-6fef75e4265e&guid=3f0e201f-a1eb-42c4-b4a6-4fe72d204741-0",
+   "date": "2026-12-25",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  },
+  {
+   "title": "2026财汇数据服务候选人公示",
+   "url": "https://www.sdicc.com.cn/cgxx/zbhxrDetail?bdGuid=79a2525f-60a4-4056-8c52-884e3ae8f5c0&guid=2327119a-17e7-45f2-a1de-5ac986c50a2b-0",
+   "date": "2026-12-25",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  },
+  {
+   "title": "数据安全管控平台新增加密字段授权结果公告",
+   "url": "https://www.sdicc.com.cn/cgxx/zbjgDetail?bdGuid=820385ce-9b92-48af-b721-bdbf9962f487&guid=9f046a61-cb18-46f1-8b53-1e17aa560453",
+   "date": "2026-12-25",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  },
+  {
+   "title": "客户关系管理系统（CRM）二期项目结果公告",
+   "url": "https://www.sdicc.com.cn/cgxx/zbjgDetail?bdGuid=96c171d5-2cb1-4241-84bd-09a07e1f78bf&guid=396e0d2e-1149-482e-8f62-dce3cc3d8974",
+   "date": "2026-12-25",
+   "deadline": "",
+   "contact": "",
+   "source": "国投集团电子采购平台",
+   "origin": "sdicc"
+  },
+  {
+   "title": "甘肃农商银行2026年数据安全体系建设项目中标候选人公示",
+   "url": "https://www.mpaypass.com.cn/news/202612/25200143.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "上海华瑞银行2027年全年安全服务及重保安全服务项目采购供应商招募公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/25195134.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "北京农商银行2027年应用动态安全测试服务项目供应商征集公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/25194846.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "建设银行江苏省分行商户收单用扫码终端采购项目中标候选人公示",
+   "url": "https://www.mpaypass.com.cn/news/202612/25193944.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "兴业银行杭州分行2027-2028年第三方支付公司合作收单项目招标公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/25193817.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  }
+ ]
+}

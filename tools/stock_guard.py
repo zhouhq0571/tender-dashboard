@@ -297,6 +297,8 @@ def _cmd_collect(deploy=False, max_details=18, n_words=12):
 
     # 按日轮换偏移取补充词，避免每天只搜同一组
     off = (today.toordinal() * 7) % len(EXTRA_WORD_POOL)
+    if '--kw-offset' in sys.argv:
+        off = int(sys.argv[sys.argv.index('--kw-offset') + 1]) % len(EXTRA_WORD_POOL)
     kws = [EXTRA_WORD_POOL[(off + i) % len(EXTRA_WORD_POOL)] for i in range(n_words)]
 
     reuse_path = None

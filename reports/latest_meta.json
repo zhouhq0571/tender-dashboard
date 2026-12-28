@@ -1,12 +1,12 @@
 {
- "version": "v602",
+ "version": "v603",
  "date": "2026年12月28日",
  "timePeriod": "上午",
  "total": 46,
  "added": [],
  "removed_count": 21,
  "removed_note": "21条过期删除(截止12-24~12-26跨周末集中到期)：北京银行/外贸信托/中银理财/光大兴陇×2/北京农商/建行江苏浙江/杭工商信托×2/宁银理财/宁波银行/招行绍兴诸暨/浙银理财/招行金华/中核财务/恒丰理财×3/交行/四川天府信托；66→45(-31.8%)均为到期规则内删除非异常",
- "candidates": 3,
+ "candidates": 2,
  "pending_fill_count": 0,
  "filled_recent": 0,
  "other_note": "快查API 403连续第2个执行日(12-25起)，kc fresh=0；L1两轮0有效/L2两次0有效(旧文)/补跑fresh0，KPI 4/10缺口6；vip_tb补跑时单次rc2(首轮ok)；12-25批次(含遗留86)已由用户12-25全部裁决(86已纳入)",
@@ -21,12 +21,12 @@
   }
  },
  "stock": {
-  "checked_at": "2026-12-28 09:46:57",
+  "checked_at": "2026-12-28 09:48:24",
   "threshold": 70,
   "total": 46,
   "expiring_3d": 29,
   "projected_3d": 25,
-  "pending_candidates": 3,
+  "pending_candidates": 2,
   "status": "low_stock",
   "need_find_work": true,
   "message": "看板在招 46 条 < 下限 70 条，立即启动主动找活"

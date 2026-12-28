@@ -232,6 +232,8 @@ def normalize_company(c):
         return COMPANY_SHORT_MAP[s]
     if t in COMPANY_SHORT_MAP:
         return COMPANY_SHORT_MAP[t]
+    # 通用机构形态规律：农村商业联合银行→农商联合银行；农村商业银行→农商银行（全国通用，无需逐地名枚举）
+    t = t.replace('农村商业联合银行', '农商联合银行').replace('农村商业银行', '农商银行')
     for k in sorted(COMPANY_PREFIX_MAP, key=len, reverse=True):
         if t.startswith(k):
             t = COMPANY_PREFIX_MAP[k] + t[len(k):]

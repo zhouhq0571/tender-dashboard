@@ -184,6 +184,7 @@ def check_company_short_name(data):
     for p in data['projects']:
         s = (p.get('company') or '').strip()
         if ('股份有限公司' in s or '有限责任公司' in s or s.endswith('有限公司')
+                or '农村商业银行' in s or '农村商业联合银行' in s
                 or not s or normalize_company(s) != s):
             bad.append((p.get('id'), s, normalize_company(s)))
     return {

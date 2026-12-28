@@ -20,7 +20,7 @@ TOOLS = BASE / 'tools'
 sys.path.insert(0, str(BASE))
 sys.path.insert(0, str(TOOLS))
 
-from config import BOARD_MIN_STOCK, BOARD_NORMAL_MIN, BOARD_NORMAL_MAX, company_board_scope, is_bpo  # noqa: E402
+from config import normalize_company, BOARD_MIN_STOCK, BOARD_NORMAL_MIN, BOARD_NORMAL_MAX, company_board_scope, is_bpo  # noqa: E402
 
 PENDING = BASE / 'pending_candidates.json'
 ALERT_JSON = BASE / 'reports' / 'stock_alert.json'
@@ -263,7 +263,7 @@ def _collect_kc_window(win_days, today, today_s, deploy):
             notes.append('信托/理财主体豁免商业银行反洗钱排除')
         if d <= today + timedelta(days=3):
             notes.append('窗口仅剩2-3天请速裁决')
-        e = {'push_no': max_no, 'company': comp[:40], 'project': proj[:90], 'budget': '-',
+        e = {'push_no': max_no, 'company': normalize_company(comp)[:40], 'project': proj[:90], 'budget': '-',
              'deadline': x['deadline'][:10], 'tags': tags, 'rec': rec, 'suggestion': rec,
              'method': _method_of(proj), 'contact': contact[:120], 'url': x['url'],
              'source': '快查', 'status': '待确认', 'batch': today_s, 'date': today_s,
@@ -396,7 +396,7 @@ def _cmd_collect(deploy=False, max_details=18, n_words=12):
                 max_no += 1
                 entry = {
                     'push_no': max_no,
-                    'company': company[:40],
+                    'company': normalize_company(company)[:40],
                     'project': re.sub(r'\s+收藏.*$', '', it['title']).strip()[:90],
                     'budget': budget,
                     'deadline': dl,

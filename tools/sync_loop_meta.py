@@ -68,6 +68,12 @@ def main():
     elif meta.get("date") == date and not meta.get("added"):
         pass  # 保持自动化写入的 added
 
+    # 2026-12-28 库存守卫挂载：每次 decide 构建/部署前自动刷新 <70 库存预警状态（零 token）
+    import stock_guard as _sg
+    stock_st = _sg.attach_to_meta(meta, projects, pend)
+    if stock_st.get("need_find_work"):
+        print("【库存预警】" + stock_st["message"])
+
     META.write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     if changed:
         print("meta 自愈:" + "；".join(changed))

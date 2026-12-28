@@ -1,3 +1,4 @@
+import re
 #!/usr/bin/env python3
 """
 招标看板 - 统一配置文件
@@ -203,6 +204,10 @@ def normalize_company(c):
     if s in COMPANY_SHORT_MAP:
         return COMPANY_SHORT_MAP[s]
     t = s
+    # 2026-12-28 根治：中段法人后缀（XX股份有限公司XX分行）原 endswith 逻辑漏剥，
+    # 且校验器与归一函数同源形成自证盲区。先剥中段公司后缀再剥尾部后缀，保证幂等。
+    t = t.replace('股份有限公司', '').replace('有限责任公司', '')
+    t = re.sub(r'有限公司(?=(?:分行|支行|营业部|中心))', '', t)
     for tail in COMPANY_CENTER_TAILS:
         if t.endswith(tail):
             t = t[:-len(tail)]

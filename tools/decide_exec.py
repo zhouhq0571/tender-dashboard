@@ -233,6 +233,7 @@ def main():
         if not tags:
             tags = ['其他']
         comp = normalize_company((src.get('company') or '').strip())
+        assert '股份有限公司' not in comp and '有限责任公司' not in comp and not comp.endswith('有限公司'), f'公司归一未净: {comp}'
         proj = (src.get('project') or '').strip()
         rec = norm_rec(proj, d.get('rec'), src.get('suggestion'))
         region, province = geo(comp)

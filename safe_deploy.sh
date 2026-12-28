@@ -128,6 +128,15 @@ if bad_co:
     sys.exit(1)
 print('✅ 招标单位简称归一化检查通过')
 
+# 2026-12-28 独立兜底硬检：不依赖 normalize_company（防归一函数退化后自证通过）
+bad_co2 = [(p.get('id'), p.get('company')) for p in projects
+           if ('股份有限公司' in (p.get('company') or '') or '有限责任公司' in (p.get('company') or '')
+               or (p.get('company') or '').strip().endswith('有限公司'))]
+if bad_co2:
+    print(f'❌ 独立硬检拦截非规范法人全称 {len(bad_co2)} 条: {bad_co2[:8]}')
+    sys.exit(1)
+print('✅ 招标单位法人后缀独立硬检通过')
+
 # 2026-11-20 新增：机构范围硬检（步骤2.5条件1代码化，根治 JSONL 批次直接信上游 is_fin_inst
 # 宽口径致保险/证券/基金条目混入送审，用户 00:09 抓包；口径见 config.company_board_scope）
 try:

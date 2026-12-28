@@ -176,6 +176,22 @@ def check_region_province_consistency(data):
         'detail': f'全部一致' if not issues else f'{len(issues)} 个不一致: {issues[:3]}'
     }
 
+def check_company_short_name(data):
+    """2026-12-28 周老师抓包全称分行上板后固化：独立判据（不调用 normalize_company，防自证盲区），
+    板上 company 禁止出现 股份有限公司/有限责任公司 或以 有限公司 结尾，且须与 normalize_company 幂等结果一致。"""
+    from config import normalize_company
+    bad = []
+    for p in data['projects']:
+        s = (p.get('company') or '').strip()
+        if ('股份有限公司' in s or '有限责任公司' in s or s.endswith('有限公司')
+                or not s or normalize_company(s) != s):
+            bad.append((p.get('id'), s, normalize_company(s)))
+    return {
+        'check': '招标单位简称独立硬检',
+        'status': 'PASS' if not bad else 'FAIL',
+        'detail': '全部规范简称' if not bad else f'{len(bad)} 条非规范简称: {bad[:5]}'
+    }
+
 def check_bpo_free(data):
     """2026-12-10 BPO 混入事故固化：板上不得存在纯业务外包项目（config.is_bpo 单源）。
     系统建设/维保/软件类即使含客服、外呼等词也不拦截（判据内置除外规则）。"""
@@ -367,6 +383,7 @@ def run_all_checks():
     results.append(check_geo_consistency(data))
     results.append(check_budget_unit(data))
     results.append(check_bpo_free(data))
+    results.append(check_company_short_name(data))
     results.append(check_tags_validity(data))
     results.append(check_deadline_format(data))
     results.append(check_stale_projects(data))

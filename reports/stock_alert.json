@@ -1,0 +1,16 @@
+{
+ "checked_at": "2026-12-29 05:59:26",
+ "threshold": 70,
+ "normal_range": [
+  80,
+  120
+ ],
+ "severity": "critical",
+ "total": 62,
+ "expiring_3d": 23,
+ "projected_3d": 34,
+ "pending_candidates": 10,
+ "status": "low_stock",
+ "need_find_work": true,
+ "message": "异常告警：库存 62 条跌破红线 70（正常区间 80-120），须查主采集/清理根因并强力找活"
+}

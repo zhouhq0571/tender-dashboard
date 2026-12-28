@@ -2,24 +2,25 @@
  "中招联合招标采购平台": {
   "keys": [],
   "hits": 427,
-  "runs": 87,
+  "runs": 88,
   "last_status": "ok",
-  "last_ok": "2026-12-28 06:04:00"
+  "last_ok": "2026-12-29 05:52:34"
  },
  "移动支付网": {
   "keys": [
-   "f937c391663e",
-   "e893c4fc71f4",
-   "0a49c6d72dc3",
-   "1361abb8409b",
-   "3ad18c6a6b97",
+   "82029dce5710",
+   "59ae23b53c13",
+   "f2dcaa07aeb3",
+   "fe94381892d1",
+   "ad5d4d38635e",
+   "a02bc533b9ac",
    "66cca651fd83",
    "e2f0f0e0658c"
   ],
-  "hits": 420,
-  "runs": 94,
-  "last_status": "fetch_failed:-1",
-  "last_ok": "2026-12-28 05:53:29"
+  "hits": 426,
+  "runs": 95,
+  "last_status": "ok",
+  "last_ok": "2026-12-29 05:52:34"
  },
  "甘肃经济信息网": {
   "keys": [

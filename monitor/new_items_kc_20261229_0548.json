@@ -1,0 +1,87 @@
+{
+ "run_at": "20261229_0548",
+ "sources": [
+  {
+   "name": "快查-数据×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-大模型×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 26,
+   "new_count": 3
+  },
+  {
+   "name": "快查-信创×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 37,
+   "new_count": 0
+  },
+  {
+   "name": "快查-智能体×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 45,
+   "new_count": 0
+  },
+  {
+   "name": "快查-财富×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 11,
+   "new_count": 0
+  },
+  {
+   "name": "快查-托管×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-×理财有限责任公司",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0
+  },
+  {
+   "name": "快查-×信托公司",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0
+  }
+ ],
+ "new_items": [
+  {
+   "title": "数字人民币测试服务招标公告（江苏农村商业联合银行股份有限公司）",
+   "date": "2026-12-26",
+   "deadline": "2027-01-04",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=jszbtb_org_13490a0e545f99e52d244ed6a639b10e&type=AllBeacon",
+   "contact": "代理 江苏省招标中心有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "中国银行股份有限公司陕西省分行西安电子科技大学财务一体化业务协同平台项目公开招标公告",
+   "date": "2026-12-26",
+   "deadline": "2027-01-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_sntbanew_8f7347a48c8da0de38fab44c7bd67495&type=AllBeacon",
+   "contact": "",
+   "source": "快查"
+  },
+  {
+   "title": "中国银行股份有限公司陕西省分行西安电子科技大学国际合作项目收费服务系统升级建设项目公开招标公告",
+   "date": "2026-12-26",
+   "deadline": "2027-01-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_sntbanew_9e66e6d49ecb8314744b5820f7584de2&type=AllBeacon",
+   "contact": "代理 华睿诚项目管理有限公司",
+   "source": "快查"
+  }
+ ]
+}

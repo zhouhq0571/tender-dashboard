@@ -1,0 +1,58 @@
+{
+ "run_at": "2026-12-29 05:52:34",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 8,
+   "new_count": 6
+  }
+ ],
+ "new_items": [
+  {
+   "title": "昆山农商银行2027年收单设备采购项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/28194659.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "华夏银行重庆分行收单服务外包项目结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/28194454.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "达州银行联合收单业务采购项目公开招标中标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/28194154.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "中国农业银行2026年全行实战网络攻防平台项目中标结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/28194050.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "西安银行2027-2028年度信息科技通用外包供应商服务采购项目，涉开发和测试类资源池",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/28192853.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "中国银联2026年支持PQC算法的终端原型开发采购项目采购公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/28185401.html",
+   "source": "移动支付网"
+  }
+ ]
+}

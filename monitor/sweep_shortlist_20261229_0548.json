@@ -1,0 +1,211 @@
+{
+ "run_at": "20261229_0548",
+ "window": 3,
+ "channels": {
+  "vip_tb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 6,
+   "tail": "OK 6/40 -> subscribe_items_tabbit_20261229_0548.json"
+  },
+  "kc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 3,
+   "tail": " KEEP: 中国银行股份有限公司陕西省分行西安电子科技大学国际合作项目收费服务系统升级建设项目公开招标公告 | 2027-01-07"
+  },
+  "qlsub": {
+   "status": "ok",
+   "files": 2,
+   "kept": 6,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/subscribe_items_20261229_0549.json"
+  },
+  "l1bank": {
+   "status": "ok",
+   "files": 1,
+   "kept": 9,
+   "tail": " KEEP: 交银金融大厦幕墙安全检查项目招标公告 |  | 交通银行智采平台 | https://bocom-gys.bankcomm.com/espuser/register/noticeDetail"
+  },
+  "ccb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 3,
+   "tail": " KEEP: 江苏省机关事务管理局智慧机关事务一体化平台智慧资产管理平台及智慧财务管理平台优化项目招标公告 | 截止"
+  },
+  "lcy": {
+   "status": "ok",
+   "files": 1,
+   "kept": 1,
+   "tail": " KEEP: 中国工商银行股份有限公司温州分行智能布线/零星布线工程定点供应项目招标公告 | 截止 2027-01-01 | 2026-12-22"
+  },
+  "lecaiyun": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "  乐采云WAF兜底-快查API定向补: error: HTTP Error 403: Forbidden 共0条 keep0"
+  },
+  "sdicc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 26,
+   "tail": " KEEP: 2026-12-15 [结果公告] 2026-2027年度电子签章系统运维服务结果公告"
+  },
+  "sm": {
+   "status": "ok",
+   "files": 1,
+   "kept": 6,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_20261229_0552.json"
+  },
+  "qlsearch": {
+   "status": "ok",
+   "files": 2,
+   "kept": 0,
+   "tail": "qlsearch: 关键词1组 原始20 预筛保留0 -> /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_qlsearch_20261229_0"
+  },
+  "_scope_gate": {
+   "status": "ok",
+   "kept": 16,
+   "blocked": 2
+  },
+  "_biz_gate": {
+   "status": "ok",
+   "kept": 14,
+   "blocked": 2,
+   "sample": [
+    "中国邮政储蓄银行青海省分行部分档案委托寄存保管外包服务采购项",
+    "中国邮政储蓄银行股份有限公司武汉市分行、黄石市分行、自贸区分"
+   ]
+  }
+ },
+ "merged": 60,
+ "pre_dedup": 52,
+ "fresh": 14,
+ "items": [
+  {
+   "title": "北银理财反洗钱名单监控数据库采购项目竞争性磋商公告",
+   "url": "https://www.qianlima.com/bid-661375953.html",
+   "date": "2026-12-28",
+   "deadline": "",
+   "contact": "",
+   "source": "vip_tb",
+   "origin": "vip_tb"
+  },
+  {
+   "title": "中国邮政储蓄银行托管类金融数据库采购项目（第2次招标）招标公告",
+   "url": "https://www.qianlima.com/bid-661332181.html",
+   "date": "2026-12-28",
+   "deadline": "",
+   "contact": "",
+   "source": "vip_tb",
+   "origin": "vip_tb"
+  },
+  {
+   "title": "2027-2029年度中国理财网信息披露服务、文件分发服务及数据信息服务供应商公开征集",
+   "url": "https://www.qianlima.com/bid-661251718.html",
+   "date": "2026-12-28",
+   "deadline": "",
+   "contact": "",
+   "source": "vip_tb",
+   "origin": "vip_tb"
+  },
+  {
+   "title": "渤海银行代客资金交易系统香港分行建设采购项目竞争性采购公告",
+   "url": "https://www.qianlima.com/bid-661328727.html",
+   "date": "2026-12-28",
+   "deadline": "",
+   "contact": "",
+   "source": "vip_tb",
+   "origin": "vip_tb"
+  },
+  {
+   "title": "中国邮政储蓄银行股份有限公司大连分行2027-2029年信用卡银联云闪付权益项目公开招标公告",
+   "url": "https://cg.psbc.com/cms/default/webfile/1ywgg2/20261228/1322266146572861440.html",
+   "date": "2026-12-28",
+   "deadline": "",
+   "contact": "",
+   "source": "中国邮政储蓄银行邮银易采平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "中国邮政储蓄银行股份有限公司甘肃省分行2027-2029年网络安全等级保护测评服务采购项目公开招标公告",
+   "url": "https://cg.psbc.com/cms/default/webfile/1ywgg2/20261228/1322254209302659072.html",
+   "date": "2026-12-28",
+   "deadline": "",
+   "contact": "",
+   "source": "中国邮政储蓄银行邮银易采平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "中国邮政储蓄银行托管类金融数据库采购项目（第2次招标）招标公告",
+   "url": "https://cg.psbc.com/cms/default/webfile/1ywgg2/20261228/1322251265366818816.html",
+   "date": "2026-12-28",
+   "deadline": "",
+   "contact": "",
+   "source": "中国邮政储蓄银行邮银易采平台",
+   "origin": "l1bank"
+  },
+  {
+   "title": "中国工商银行股份有限公司温州分行智能布线/零星布线工程定点供应项目招标公告",
+   "url": "https://www.kuaicha365.com/",
+   "date": "2026-12-22",
+   "deadline": "2027-01-01",
+   "contact": "",
+   "source": "快查",
+   "origin": "lcy"
+  },
+  {
+   "title": "昆山农商银行2027年收单设备采购项目招标公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/28194659.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "华夏银行重庆分行收单服务外包项目结果公示",
+   "url": "https://www.mpaypass.com.cn/news/202612/28194454.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "达州银行联合收单业务采购项目公开招标中标公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/28194154.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "中国农业银行2026年全行实战网络攻防平台项目中标结果公示",
+   "url": "https://www.mpaypass.com.cn/news/202612/28194050.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "西安银行2027-2028年度信息科技通用外包供应商服务采购项目，涉开发和测试类资源池",
+   "url": "https://www.mpaypass.com.cn/news/202612/28192853.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "中国银联2026年支持PQC算法的终端原型开发采购项目采购公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/28185401.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  }
+ ]
+}

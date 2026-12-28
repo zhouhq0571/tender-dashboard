@@ -1,7 +1,7 @@
 {
- "version": "v615",
- "date": "2026年12月28日",
- "timePeriod": "下午",
+ "version": "v616",
+ "date": "2026年12月29日",
+ "timePeriod": "凌晨",
  "total": 62,
  "added": [],
  "removed_count": 21,
@@ -21,7 +21,7 @@
   }
  },
  "stock": {
-  "checked_at": "2026-12-28 14:42:05",
+  "checked_at": "2026-12-29 05:47:42",
   "threshold": 70,
   "normal_range": [
    80,
@@ -29,8 +29,8 @@
   ],
   "severity": "critical",
   "total": 62,
-  "expiring_3d": 33,
-  "projected_3d": 41,
+  "expiring_3d": 23,
+  "projected_3d": 34,
   "pending_candidates": 0,
   "status": "low_stock",
   "need_find_work": true,

@@ -1,5 +1,5 @@
 {
- "version": "v611",
+ "version": "v612",
  "date": "2026年12月28日",
  "timePeriod": "下午",
  "total": 62,
@@ -21,7 +21,7 @@
   }
  },
  "stock": {
-  "checked_at": "2026-12-28 14:16:20",
+  "checked_at": "2026-12-28 14:29:28",
   "threshold": 70,
   "normal_range": [
    80,

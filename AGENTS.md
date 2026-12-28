@@ -70,7 +70,7 @@
 - **门禁/看板页改动必须 Playwright 无头浏览器真实验证**（登录→免密→点选→生成指令四步全过）后才准汇报，curl/hash 只是部署层证据，不等于用户可见终态（11-16 厂商看板白屏事故同教训，CRITICAL_MEMORY 有档）。
 - **上游字段语义不可跨通道混用**：is_fin_inst 是周报宽口径；本看板一切送审/上板以 company_board_scope 为唯一代码真源。
 - **招标单位简称通用规律铁律（2026-12-28 固化）**：`normalize_company` 已含中段法人后缀剥离与品牌前缀映射（工行/中行/邮储银行/人行等）及全国通用词替换（`农村商业联合银行`→`农商联合银行`、`农村商业银行`→`农商银行`），严禁只加单地名精确映射应付个案；任何上板/送审 company 必须过 `normalize_company`，`safe_deploy.sh` 与 `health_check.py` 已另挂不依赖该函数的独立硬检兜底（遇"股份有限公司/有限责任公司/农村商业(联合)银行"直接拒部署）。
-- **省份归属禁默认上海铁律（2026-12-28 固化）**：`geo()` 严禁把未识别机构兜底成上海——查不到省/市地名及 `ORG_HQ`/`ORG_HQ_EXTRA` 显式总部表一律返回 `(None, None)`；`decide_exec` 遇未收录省份暂缓该条上板保留待确认并留 fix 说明；health_check 与 safe_deploy 省份复算遇 None 自动拒过。新增机构上板前必须先核总部/分行真实归属补入显式表。
+- **省份归属工商核查与禁默写铁律（2026-12-28 固化）**：`geo()` 严禁把未识别机构兜底成任何省——优先级：①周老师人工 override（`python3 tools/org_province_resolver.py set "机构名" 省份`，最高优先压过显式表）→②显式总部表（`ORG_HQ`/`ORG_HQ_EXTRA`，含昆仑银行办公总部=北京，防被工商注册地新疆带偏）→③省名/全国地级市表→④registry 已核缓存。仍未命中时 `decide_exec` 自动调 `tools/org_province_resolver.py` 查天眼查（`company_search` 核身 creditCode 防串分行 → 工商基本信息 + 年报 `postalAddress`；**办公/通信地优先于注册地**，两者不一致取办公/通信地，仅注册地可解析则标 `tyc_reg_only` 并写缓存永久复用）。天眼查走会员 agent-gw 额度（不扣私人现金），持久日调用硬保护阀 120 次（低于 150 红线）；单批自动外查上限 8 家。仍查不出省份/非大陆主体/超阀：暂缓该条上板保留待确认，写入 `reports/org_province_ask_user.json` 并写入 artifact `ask_user_province` **直接呈周老师指定**，绝不默写。health_check 与 safe_deploy 省份复算遇 None 自动拒部署。
 - **快查 403 定性铁律（2026-12-28 实证）**：快查 API 网关 openresty 封 `Python-urllib` 默认 UA 返回 `403 Nginx forbidden`，换浏览器/curl UA 立即 200——**非 IP 封禁、非额度耗尽**（12-25~12-28 晨间误报"额度异常"根因）。`kc_bid_fetch.py` 已固定浏览器 UA + 403 熔断停后续组 + 全组失败退出码 2（杜绝 sweep 把全 403 报成 ok/kept=0）。今后遇 403 必须先换 UA 实测+看响应体再下结论，严禁直接写"额度异常"。
 
 ## ③、token 最小化第一原则——脚本化优先（2026-12-03 周老师记大过后固化）

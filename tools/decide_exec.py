@@ -121,6 +121,13 @@ def geo(company):
     """判定顺序：省名 → 城市表（合并全国地级市）→ ORG_HQ（含扩充总部表）子串匹配 → (None, None) 未识别。
     红线（2026-12-28）：严禁默认返回上海；未识别返回 (None, None)，上板暂缓、health_check/safe_deploy 拒过。"""
     c = company or ''
+    try:
+        import org_province_resolver as _opr
+        _mo = _opr.manual_override(c)
+        if _mo in PROVINCE_REGION:
+            return PROVINCE_REGION[_mo], _mo
+    except Exception:
+        pass
     for prov, region in PROVINCE_REGION.items():
         if prov in c:
             return region, prov
@@ -152,6 +159,13 @@ def geo(company):
         if name in c:
             prov = merged_hq[name]
             return PROVINCE_REGION[prov], prov
+    try:
+        import org_province_resolver as _opr2
+        _cp = _opr2.cached_prov(c)
+        if _cp in PROVINCE_REGION:
+            return PROVINCE_REGION[_cp], _cp
+    except Exception:
+        pass
     return None, None
 
 def norm_tags(s):
@@ -294,6 +308,7 @@ def main():
     ps = data['projects']
     max_id = max([p['id'] for p in ps], default=0)
     adopted_ids = []
+    _prov_state = {'q': 0, 'ask': []}
     for d, it in todo:
         src = it
         budget, sink = '-', []
@@ -313,9 +328,20 @@ def main():
         rec = norm_rec(proj, d.get('rec'), src.get('suggestion'))
         region, province = geo(comp)
         if not province:
-            skip.append(d['push_no'])
-            fixes.append(f"push {d['push_no']} 机构省份未在显式总部表/城市表收录，拒绝默写上海，保留待确认暂缓上板: {comp}")
-            continue
+            try:
+                import org_province_resolver as _opr3
+                prov2 = _opr3.resolve(comp, project=proj, allow_query=(_prov_state['q'] < _opr3.MAX_AUTO_PER_BATCH))
+                _prov_state['q'] += 1
+            except Exception as _e:
+                prov2 = None
+                fixes.append(f'省份自动核查异常: {str(_e)[:60]}')
+            if prov2 and prov2 in PROVINCE_REGION:
+                region, province = PROVINCE_REGION[prov2], prov2
+            else:
+                skip.append(d['push_no'])
+                fixes.append(f"push {d['push_no']} 天眼查核查后省份仍不明，已挂'请周老师指定省份'队列并暂缓上板: {comp}")
+                _prov_state['ask'].append({'company': comp, 'project': proj[:40], 'push_no': d['push_no']})
+                continue
         # 查重（2026-12-04 修复：整批中断→单条跳过+说明；"（二次）/（第二次）"为新一轮采购，
         # 与首轮并行保留是既定先例（北京银行掌上银行家先例），不算重复）
         # 2026-12-14 修复：先剥招标单位名前缀再取 core。宁银理财案例——
@@ -442,6 +468,7 @@ def main():
     artifact = {'纳入': adopted_ids, '不纳入': [d['push_no'] for d in decisions if d['decision'] != '纳入' and d['push_no'] not in [w[0]['push_no'] for w in withdraw]],
                 '跳过': skip, '撤回': [w[0]['push_no'] for w in withdraw],
                 'version': version, 'deployed': deployed, 'widget_ok': widget_ok,
+                'ask_user_province': _prov_state['ask'],
                 'stage_ms': {k: v for k, v in STAGE.items() if not k.startswith('_')},
                 '修正说明': '；'.join(fixes) if fixes else '无'}
     print('__ARTIFACT__' + json.dumps(artifact, ensure_ascii=False))

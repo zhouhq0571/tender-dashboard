@@ -88,7 +88,7 @@
 
 ## ⑤、在招库存下限 70 条预警与主动找活铁律（2026-12-28 周老师立规）
 
-1. **下限口径代码化**：唯一常量 `config.BOARD_MIN_STOCK = 70`。判定含两档：当前板上 <70（`low_stock`）立即找活；当前 ≥70 但按"截止满 2 天删除"规则推演 3 天后预计 <70（`forecast_low`）提前找活。
+1. **水位口径代码化**：正常库存区间 **80–120 条**（`config.BOARD_NORMAL_MIN/MAX`），红线警戒 `config.BOARD_MIN_STOCK = 70`。**低于 70 属异常事件（`low_stock`/`forecast_low`，severity=critical）**：必须先排查主采集通道是否失效（如快查 403 类）、到期集中清理洪峰、决策执行卡死等根因，再强力找活，找活送审目标 ≥25 条/日，补回 ≥80 正常区间方解除；70–79（`below_normal`，warn）继续主动找活；≥80 且 3 天预计不破 70 为 `ok` 解除。
 2. **自动挂载**：`tools/stock_guard.py` 的 `compute_stock/attach_to_meta` 已挂进 `tools/sync_loop_meta.py`——每次 `build_decide_page.py` 构建与 `safe_deploy.sh` 部署都会自动刷新 `latest_meta.json` 的 `stock` 字段并写 `reports/stock_alert.json`（零 token）。`stock.need_find_work == True` 即必须执行找活。
-3. **主动找活动作（禁止只报警不动手）**：收到预警（含晨间定时任务每次开场先跑 `python3 tools/stock_guard.py check`）后，执行 `python3 tools/stock_guard.py collect --deploy`——非轮换词补充搜 → `dedup_filter` 去重 → `company_board_scope`/`is_bpo`/业务红线预筛 → 千里马 VIP 详情补全截止/预算/联系方式 → 合格且截止晚于当天的条目自动写入 `pending_candidates.json`（status=待确认，source_channel=stock_guard）→ 重建 decide.html 并 safe_deploy 送周老师裁决。找活补搜期间当日送审 KPI 目标上调至 20 条，库存回到 ≥70 且 forecast 正常方解除。
+3. **主动找活动作（禁止只报警不动手）**：收到预警（含晨间定时任务每次开场先跑 `python3 tools/stock_guard.py check`）后，执行 `python3 tools/stock_guard.py collect --deploy`——非轮换词补充搜 → `dedup_filter` 去重 → `company_board_scope`/`is_bpo`/业务红线预筛 → 千里马 VIP 详情补全截止/预算/联系方式 → 合格且截止晚于当天的条目自动写入 `pending_candidates.json`（status=待确认，source_channel=stock_guard）→ 重建 decide.html 并 safe_deploy 送周老师裁决。找活补搜期间当日送审 KPI 目标：critical 异常期 ≥25 条、偏薄期 ≥20 条；亦可一键跑 `python3 tools/stock_guard.py collect --only-kc --kc-window 14 --deploy` 吃快查宽窗口补源（自带截止/代理联系方式，0 VIP 详情消耗）。库存回到 ≥80 且 forecast 正常方解除。
 4. **承诺口径纪律**：不轻诺"根治"；预警触发、补搜产出、送审条数、库存回升均以脚本输出与 `reports/stock_guard_collect_*.json` 实证为准。

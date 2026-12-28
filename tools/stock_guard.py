@@ -20,7 +20,7 @@ TOOLS = BASE / 'tools'
 sys.path.insert(0, str(BASE))
 sys.path.insert(0, str(TOOLS))
 
-from config import BOARD_MIN_STOCK, company_board_scope, is_bpo  # noqa: E402
+from config import BOARD_MIN_STOCK, BOARD_NORMAL_MIN, BOARD_NORMAL_MAX, company_board_scope, is_bpo  # noqa: E402
 
 PENDING = BASE / 'pending_candidates.json'
 ALERT_JSON = BASE / 'reports' / 'stock_alert.json'
@@ -72,18 +72,24 @@ def compute_stock(projects, pend, today=None, threshold=BOARD_MIN_STOCK):
         else:
             projected += 1
     pending = sum(1 for e in pend if str(e.get('status', '待确认')) in ('待确认', 'None', ''))
+    normal_min = BOARD_NORMAL_MIN
     if total < threshold:
-        status = 'low_stock'
-        msg = f'看板在招 {total} 条 < 下限 {threshold} 条，立即启动主动找活'
+        status, severity = 'low_stock', 'critical'
+        msg = f'异常告警：库存 {total} 条跌破红线 {threshold}（正常区间 {normal_min}-{BOARD_NORMAL_MAX}），须查主采集/清理根因并强力找活'
     elif projected < threshold:
-        status = 'forecast_low'
-        msg = f'当前 {total} 条暂达线，但按到期规则 3 天后预计降至 {projected} 条（<{threshold}），提前找活'
+        status, severity = 'forecast_low', 'critical'
+        msg = f'异常预警：当前 {total} 条但按到期规则 3 天后预计降至 {projected} 条（<{threshold}），提前找活'
+    elif total < normal_min:
+        status, severity = 'below_normal', 'warn'
+        msg = f'库存偏薄：当前 {total} 条低于正常区间下限 {normal_min}（红线 {threshold}），继续主动找活补至 {normal_min}+'
     else:
-        status = 'ok'
-        msg = f'库存正常：当前 {total} 条，3 天后预计 {projected} 条（下限 {threshold}）'
+        status, severity = 'ok', 'ok'
+        msg = f'库存正常：当前 {total} 条（常规区间 {normal_min}-{BOARD_NORMAL_MAX}），3 天后预计 {projected} 条（红线 {threshold}）'
     return {
         'checked_at': datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
         'threshold': threshold,
+        'normal_range': [normal_min, BOARD_NORMAL_MAX],
+        'severity': severity,
         'total': total,
         'expiring_3d': soon_dl,
         'projected_3d': projected,
@@ -186,10 +192,109 @@ def _tags_rec(title):
     return tags, rec
 
 
+
+def _collect_kc_window(win_days, today, today_s, deploy):
+    """快查宽窗口主动找活：kc_bid_fetch(win_days) → dedup_filter → 严闸 → 待确认（0 VIP 详情消耗）。"""
+    t0 = time.time()
+    r = subprocess.run([sys.executable, str(TOOLS / 'kc_bid_fetch.py'), str(win_days)],
+                       capture_output=True, text=True, timeout=180, cwd=str(BASE))
+    files = sorted(glob.glob(str(BASE / 'monitor' / 'new_items_kc_*.json')), key=os.path.getmtime)
+    raw = []
+    if files and os.path.getmtime(files[-1]) >= t0 - 5:
+        raw = json.load(open(files[-1], encoding='utf-8')).get('new_items', [])
+    deduped = []
+    if raw:
+        dr = subprocess.run([sys.executable, str(TOOLS / 'dedup_filter.py')],
+                            input=json.dumps(raw, ensure_ascii=False), capture_output=True, text=True, timeout=120, cwd=str(BASE))
+        if dr.returncode == 0 and dr.stdout.strip():
+            deduped = json.loads(dr.stdout)
+
+    from tools.dedup_filter import norm_title, load_board_titles, is_board_dup
+    bt = load_board_titles()
+    pend = json.loads(PENDING.read_text(encoding='utf-8'))
+    seen_t = {norm_title(e.get('project', '')) for e in pend}
+    max_no = max([e['push_no'] for e in pend if isinstance(e.get('push_no'), int)] or [0])
+    added, checked = [], 0
+    extra_tag = {'数字人民币': '渠道系统', '会话存档': '数据服务', '投资交易': '资产管理',
+                 '应用创新': '信创', '组合管理': '资产管理', '反洗钱': '风控合规'}
+    for x in deduped:
+        checked += 1
+        raw_t = x.get('title', '')
+        m_b = re.search(r'^(.*?)（([^（）]+(?:公司|银行))）$', raw_t)
+        proj = (m_b.group(1) if m_b else raw_t).strip()
+        if proj.startswith('江西省机电设备') and '关于' in proj:
+            proj = proj.split('关于', 1)[1]
+        proj = clean_title(proj)
+        nt = norm_title(proj)
+        if not nt or nt in seen_t or is_board_dup(proj, bt):
+            continue
+        if not title_hard_ok(proj):
+            continue
+        if any(w in proj for w in ('法律顾问', '存储设备', '支付结算', '智慧医院', '调研咨询', '行政岗位', '办公设备外包')):
+            continue
+        d = _dl_date(x.get('deadline', ''))
+        if not d or d < today + timedelta(days=2):
+            continue
+        contact = (x.get('contact') or '').strip()
+        if not contact:
+            continue
+        cm = re.search(r'（([^（）]*(?:公司|银行))）\s*$', raw_t)
+        comp = clean_company(cm.group(1)) if cm else ''
+        if not comp or len(comp) < 4:
+            base = re.sub(r'^.*?关于', '', raw_t)
+            m2 = re.match(r'([\u4e00-\u9fff]{2,20}?(?:银行股份有限公司|农村商业银行|农商银行|银行|理财有限责任公司|信托股份有限公司|信托))', base)
+            comp = m2.group(1) if m2 else ''
+        scope_v, scope_why = company_board_scope(comp)
+        if scope_v == 'block' or not comp or '招标' in comp:
+            continue
+        if ('信托' in comp or '理财' in comp) is False and '反洗钱' in proj:
+            continue
+        seen_t.add(nt)
+        max_no += 1
+        tags, rec = _tags_rec(proj)
+        for kw, tg in extra_tag.items():
+            if kw in proj or (kw == '应用创新' and '信息技术应用创新' in proj):
+                tags = tg
+                break
+        notes = [f'快查{win_days}天宽窗主动找活']
+        if scope_v == 'warn':
+            notes.append('机构范围待裁决：' + scope_why)
+        if '反洗钱' in proj:
+            notes.append('信托/理财主体豁免商业银行反洗钱排除')
+        if d <= today + timedelta(days=3):
+            notes.append('窗口仅剩2-3天请速裁决')
+        e = {'push_no': max_no, 'company': comp[:40], 'project': proj[:90], 'budget': '-',
+             'deadline': x['deadline'][:10], 'tags': tags, 'rec': rec, 'suggestion': rec,
+             'method': _method_of(proj), 'contact': contact[:120], 'url': x['url'],
+             'source': '快查', 'status': '待确认', 'batch': today_s, 'date': today_s,
+             'source_channel': 'stock_guard', 'note': '；'.join(notes), 'board_id': None}
+        pend.append(e)
+        added.append(e)
+    if added:
+        json.dump(pend, open(PENDING, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+    out = {'date': today_s, 'mode': f'kc_window_{win_days}d', 'kc_raw': len(raw), 'dedup_fresh': len(deduped),
+           'checked': checked, 'added_pending': len(added),
+           'candidates': [{'push_no': a['push_no'], 'company': a['company'], 'project': a['project'], 'deadline': a['deadline']} for a in added]}
+    (BASE / 'reports' / f'stock_guard_collect_{today_s}_kc.json').write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding='utf-8')
+    print(json.dumps(out, ensure_ascii=False), flush=True)
+    if deploy:
+        env = dict(os.environ, GIT_SSH_COMMAND='ssh -o BatchMode=yes -o ConnectTimeout=10 -o ServerAliveInterval=5')
+        with open(BASE / 'reports' / f'stock_guard_kc_deploy_{today_s}.log', 'w', encoding='utf-8') as lf:
+            for cmd in ([sys.executable, 'build_decide_page.py'], [sys.executable, 'bump_version.py'], ['bash', 'safe_deploy.sh']):
+                if subprocess.run(cmd, cwd=str(BASE), env=env, stdout=lf, stderr=subprocess.STDOUT).returncode != 0:
+                    print(json.dumps({'deploy_failed': cmd}, ensure_ascii=False), flush=True)
+                    return 1
+        print(json.dumps({'deploy': 'ok'}, ensure_ascii=False), flush=True)
+    return 0
+
 def _cmd_collect(deploy=False, max_details=18, n_words=12):
     today = datetime.now().date()
     today_s = today.isoformat()
     t0 = time.time()
+    if '--only-kc' in sys.argv:
+        kc_w = int(sys.argv[sys.argv.index('--kc-window') + 1]) if '--kc-window' in sys.argv else 14
+        return _collect_kc_window(kc_w, today, today_s, deploy)
+
     # 按日轮换偏移取补充词，避免每天只搜同一组
     off = (today.toordinal() * 7) % len(EXTRA_WORD_POOL)
     kws = [EXTRA_WORD_POOL[(off + i) % len(EXTRA_WORD_POOL)] for i in range(n_words)]

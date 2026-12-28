@@ -1,5 +1,5 @@
 {
- "version": "v606",
+ "version": "v607",
  "date": "2026年12月28日",
  "timePeriod": "上午",
  "total": 57,
@@ -21,14 +21,19 @@
   }
  },
  "stock": {
-  "checked_at": "2026-12-28 10:05:59",
+  "checked_at": "2026-12-28 10:10:44",
   "threshold": 70,
+  "normal_range": [
+   80,
+   120
+  ],
+  "severity": "critical",
   "total": 57,
   "expiring_3d": 33,
   "projected_3d": 36,
   "pending_candidates": 0,
   "status": "low_stock",
   "need_find_work": true,
-  "message": "看板在招 57 条 < 下限 70 条，立即启动主动找活"
+  "message": "异常告警：库存 57 条跌破红线 70（正常区间 80-120），须查主采集/清理根因并强力找活"
  }
 }

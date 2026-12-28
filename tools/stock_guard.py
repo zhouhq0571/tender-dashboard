@@ -37,7 +37,7 @@ STAGE_OR_PUB_DROP = re.compile(
     r'中标|成交结果|结果公示|结果公告|成交公示|采购结果|中选公告|事前公示|采购立项|候选人|终止公告|流标|废标|合同公告|采购意向|'
     r'单一来源|直接采购|续签|采购失败')
 BIZ_REDLINE = re.compile(
-    r'信贷|反洗钱|手机银行|网银|银行卡|资产负债管理|核心系统|核心改造|核心换代|'
+    r'支付|清算|银联|跨行|信贷|反洗钱|手机银行|网银|银行卡|资产负债管理|核心系统|核心改造|核心换代|'
     r'存储采购|服务器采购|纯硬件|交换机|防火墙采购')
 
 
@@ -123,13 +123,15 @@ def clean_title(t):
 def clean_company(c):
     c = re.sub(r'企业信息.*$', '', c or '')
     c = re.sub(r'\s+', '', c).strip(' ：:，,。;；')
+    if c.endswith('...') or c.endswith('…'):
+        c = ''
     return c
 
 
 NON_IT_TITLE = re.compile(
     r'立牌|标识|标牌|展板|印刷|宣传品|礼品|办公用品|家具|物业|保洁|安保|食堂|绿化|'
     r'装修|装饰|培训服务|培训项目|培训供应商|法律服务|律师|审计服务|资产评估|造价咨询|'
-    r'招聘|会务|差旅|车辆|租车|粮油|饮用水|报警|安防监控工程)')
+    r'招聘|会务|差旅|车辆|租车|粮油|饮用水|报警|安防监控工程')
 IT_CORE = re.compile(r'系统|平台|软件|智能|大模型|人工智能|\bAI\b|数据|信创|信息技术|IT|数字化|运维|开发|测试')
 
 
@@ -275,7 +277,7 @@ def _cmd_collect(deploy=False, max_details=18, n_words=12):
                 company = clean_company(info.get('招标单位', ''))
                 if not company or len(company) < 4:
                     cm = re.match(r'([^\s（(]{2,30}?(?:银行股份有限公司|银行有限责任公司|农村商业银行|银行|信托有限责任公司|信托股份有限公司|理财有限责任公司))', it['title'])
-                    company = cm.group(1) if cm else it['title'][:20]
+                    company = cm.group(1) if cm else (re.match(r'[^\s（(]{2,20}银行[^\s（(]{2,12}分行', it['title']).group(0) if re.match(r'[^\s（(]{2,20}银行[^\s（(]{2,12}分行', it['title']) else it['title'][:20])
                 scope_v, scope_why = company_board_scope(company + ' ' + it['title'])
                 if scope_v == 'block':
                     continue

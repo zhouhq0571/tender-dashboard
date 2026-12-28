@@ -69,6 +69,8 @@ def api_call(payload):
         headers={
             "Content-Type": "application/json",
             "open-authorization": f"Bearer {key}",
+            # 2026-12-28 根治：openresty WAF 封 Python-urllib 默认 UA 致 403（曾被误报为额度耗尽）
+            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
         },
         method="POST")
     with urllib.request.urlopen(req, timeout=60) as r:
@@ -155,10 +157,16 @@ def main(window_days=3):
                     "source": "快查",
                 })
         except Exception as e:
-            status = f"error: {str(e)[:80]}"
+            import urllib.error
+            if isinstance(e, urllib.error.HTTPError) and e.code == 403:
+                status = f"http_403_forbidden: WAF网关拒绝（非额度耗尽），已熔断停止后续组: {str(e)[:50]}"
+            else:
+                status = f"error: {str(e)[:80]}"
         result["sources"].append({"name": name, "mode": "api",
                                   "status": status, "total_items": total,
                                   "new_count": kept})
+        if status.startswith("http_403"):
+            break  # 403 熔断：不连打剩余查询组，防加重 WAF 封禁
         time.sleep(1)
     out_path.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding='utf-8')
     print(f"saved {out_path}")
@@ -166,6 +174,10 @@ def main(window_days=3):
         print(f"  {s['name']}: {s['status']} 命中{s['total_items']} keep{s['new_count']}")
     for it in result["new_items"][:15]:
         print(" KEEP:", it['title'][:60], '|', it['deadline'])
+    # 全组失败必须非零退出，防 sweep 误报 "ok kept=0"（12-25~12-28 误报"额度异常"根因）
+    if result["sources"] and all(s["status"] != "ok" for s in result["sources"]):
+        print("ALL_KC_GROUPS_FAILED")
+        sys.exit(2)
 
 
 if __name__ == '__main__':

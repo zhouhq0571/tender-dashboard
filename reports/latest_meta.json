@@ -1,12 +1,12 @@
 {
- "version": "v621",
+ "version": "v622",
  "date": "2026年12月30日",
  "timePeriod": "凌晨",
  "total": 59,
  "added": [],
  "removed_count": 0,
  "removed_note": "无删除(无≤12-27到期项)；10条(截止12-28)标已截止",
- "candidates": 0,
+ "candidates": 1,
  "pending_fill_count": 0,
  "filled_recent": 0,
  "other_note": "库存62 critical(红线70)已跑stock_guard check/collect两轮+快查30词收割，送审10(cron10达标,AGENTS critical 25目标未达)；更正12-25/12-28快查额度异常误报(根因Python-urllib UA被403,已修复)；VIP主动搜索页今日0召回(详情fetch正常)；12-28批次已由用户裁决(纳入17/不纳入6)",
@@ -21,7 +21,7 @@
   }
  },
  "stock": {
-  "checked_at": "2026-12-30 05:47:23",
+  "checked_at": "2026-12-30 05:52:14",
   "threshold": 70,
   "normal_range": [
    80,
@@ -31,7 +31,7 @@
   "total": 59,
   "expiring_3d": 12,
   "projected_3d": 36,
-  "pending_candidates": 0,
+  "pending_candidates": 1,
   "status": "low_stock",
   "need_find_work": true,
   "message": "异常告警：库存 59 条跌破红线 70（正常区间 80-120），须查主采集/清理根因并强力找活"

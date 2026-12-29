@@ -1,0 +1,52 @@
+{
+ "run_at": "2026-12-30 05:52:49",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 6,
+   "new_count": 5
+  }
+ ],
+ "new_items": [
+  {
+   "title": "广西农商联合银行科技应用全流量威胁感知设备采购项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/29201220.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "交通银行软件中心2027-2030年度软件开发供应商入围选型采购项目公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/29200806.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "日照银行综合信贷系统改造第二期项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/29195410.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "长沙银行数字人民币运营机构测试项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/29190315.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "2建行上海分行AI赋能网点厅堂对客服务创新项目采购结果信息公开",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/28093349.html",
+   "source": "移动支付网"
+  }
+ ]
+}

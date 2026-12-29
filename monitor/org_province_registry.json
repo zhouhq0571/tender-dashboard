@@ -1,0 +1,36 @@
+{
+ "中国金谷国际信托有限责任公司": {
+  "province": "北京",
+  "source": "tyc_office",
+  "evidence": {
+   "query": "金谷信托",
+   "reg_name": "中国金谷国际信托有限责任公司",
+   "credit_code": "91110000100013642K",
+   "reg_location": "北京市西城区金融大街33号通泰大厦C座10层",
+   "office_addr": "北京市丰台区金泽路161号院1号楼锐中心40-43层",
+   "reg_prov": "北京",
+   "office_prov": "北京",
+   "chosen_prov": "北京",
+   "source": "tyc_office",
+   "queried_at": "2026-12-29 09:29:58"
+  },
+  "updated_at": "2026-12-29 09:29:58"
+ },
+ "金谷信托": {
+  "province": "北京",
+  "source": "tyc_office",
+  "evidence": {
+   "query": "金谷信托",
+   "reg_name": "中国金谷国际信托有限责任公司",
+   "credit_code": "91110000100013642K",
+   "reg_location": "北京市西城区金融大街33号通泰大厦C座10层",
+   "office_addr": "北京市丰台区金泽路161号院1号楼锐中心40-43层",
+   "reg_prov": "北京",
+   "office_prov": "北京",
+   "chosen_prov": "北京",
+   "source": "tyc_office",
+   "queried_at": "2026-12-29 09:29:58"
+  },
+  "updated_at": "2026-12-29 09:29:58"
+ }
+}

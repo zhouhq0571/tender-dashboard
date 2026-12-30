@@ -1,12 +1,12 @@
 {
- "version": "v625",
+ "version": "v626",
  "date": "2026年12月30日",
  "timePeriod": "傍晚",
- "total": 66,
+ "total": 68,
  "added": [],
  "removed_count": 10,
  "removed_note": "10条过期删除(截止12-28)；另11条(截止12-29)标已截止保留",
- "candidates": 4,
+ "candidates": 0,
  "pending_fill_count": 0,
  "filled_recent": 0,
  "other_note": "库存59 critical；stock_guard collect自动送审1条(齐鲁银行push_no121)并部署v622；合并sweep/快查补收共送11条(cron10达标,AGENTS critical25未达)；快查kc恢复kept21(UA修复)；12-29批次已由用户裁决(纳入7/不纳入3)",
@@ -21,19 +21,19 @@
   }
  },
  "stock": {
-  "checked_at": "2026-12-30 18:12:17",
+  "checked_at": "2026-12-30 18:17:43",
   "threshold": 70,
   "normal_range": [
    80,
    120
   ],
   "severity": "critical",
-  "total": 66,
+  "total": 68,
   "expiring_3d": 12,
-  "projected_3d": 43,
-  "pending_candidates": 4,
+  "projected_3d": 45,
+  "pending_candidates": 0,
   "status": "low_stock",
   "need_find_work": true,
-  "message": "异常告警：库存 66 条跌破红线 70（正常区间 80-120），须查主采集/清理根因并强力找活"
+  "message": "异常告警：库存 68 条跌破红线 70（正常区间 80-120），须查主采集/清理根因并强力找活"
  }
 }

@@ -32,5 +32,39 @@
    "queried_at": "2026-12-29 09:29:58"
   },
   "updated_at": "2026-12-29 09:29:58"
+ },
+ "华能贵诚信托有限公司": {
+  "province": "贵州",
+  "source": "tyc_office",
+  "evidence": {
+   "query": "华能贵诚信托",
+   "reg_name": "华能贵诚信托有限公司",
+   "credit_code": "91520000214413134U",
+   "reg_location": "贵州省贵阳市观山湖区长岭北路55号贵州金融城1期商务区10号楼23.24层",
+   "office_addr": "贵州省贵阳市观山湖区长岭北路55号贵州金融城一期商务区10号楼23、24层",
+   "reg_prov": "贵州",
+   "office_prov": "贵州",
+   "chosen_prov": "贵州",
+   "source": "tyc_office",
+   "queried_at": "2026-12-30 09:27:11"
+  },
+  "updated_at": "2026-12-30 09:27:11"
+ },
+ "华能贵诚信托": {
+  "province": "贵州",
+  "source": "tyc_office",
+  "evidence": {
+   "query": "华能贵诚信托",
+   "reg_name": "华能贵诚信托有限公司",
+   "credit_code": "91520000214413134U",
+   "reg_location": "贵州省贵阳市观山湖区长岭北路55号贵州金融城1期商务区10号楼23.24层",
+   "office_addr": "贵州省贵阳市观山湖区长岭北路55号贵州金融城一期商务区10号楼23、24层",
+   "reg_prov": "贵州",
+   "office_prov": "贵州",
+   "chosen_prov": "贵州",
+   "source": "tyc_office",
+   "queried_at": "2026-12-30 09:27:11"
+  },
+  "updated_at": "2026-12-30 09:27:11"
  }
 }

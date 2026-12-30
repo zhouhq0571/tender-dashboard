@@ -1,0 +1,64 @@
+{
+ "run_at": "2026-12-31 05:52:26",
+ "sources": [
+  {
+   "name": "中招联合招标采购平台",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 0,
+   "new_count": 0,
+   "note": "首次运行，仅建立指纹基线，不输出新增"
+  },
+  {
+   "name": "移动支付网",
+   "mode": "fetch",
+   "status": "ok",
+   "total_items": 9,
+   "new_count": 7
+  }
+ ],
+ "new_items": [
+  {
+   "title": "徽商银行数字人民币反欺诈平台采购项目招标公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/30193804.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "国家开发银行数字人民币运营平台建设项目成交结果公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/30193632.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "广发银行南京分行信用卡支付立减项目中选结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/30193404.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "中国银行甘肃省分行特约商户收单专业化服务商户巡检外包项目竞争性磋商公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/30193113.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "邮储银行江苏省分行2027-2029年全省收单业务外包服务集中采购项目中标候选人公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/30192745.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "四川银行巴中分行2027年联合收单商户拓展服务采购项目成交结果公示",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/30192516.html",
+   "source": "移动支付网"
+  },
+  {
+   "title": "浦发银行宁波分行收单维护外包项目采购供应商征集公告",
+   "date": "",
+   "url": "https://www.mpaypass.com.cn/news/202612/30191937.html",
+   "source": "移动支付网"
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "run_at": "20261231_0548",
+ "window": 3,
+ "channels": {
+  "vip_tb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 1,
+   "tail": "OK 1/40 -> subscribe_items_tabbit_20261231_0549.json"
+  },
+  "kc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 16,
+   "tail": " KEEP: 中国金谷国际信托有限责任公司主机安全管理平台授权扩容及平台软件升级服务项目招标公告 | 2027-01-07"
+  },
+  "qlsub": {
+   "status": "ok",
+   "files": 2,
+   "kept": 1,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/subscribe_items_20261231_0549.json"
+  },
+  "l1bank": {
+   "status": "ok",
+   "files": 1,
+   "kept": 3,
+   "tail": " KEEP: 交通银行软件中心2027-2030年度软件开发供应商入围选型采购项目公告 |  | 交通银行智采平台 | https://bocom-gys.bankcomm.com/espuser/register/noticeDetail"
+  },
+  "ccb": {
+   "status": "ok",
+   "files": 1,
+   "kept": 2,
+   "tail": " KEEP: 中国建设银行江苏省分行2027-2028年住房资金归集（支取）辅助服务外包采购项目招标公告 | 截止"
+  },
+  "lcy": {
+   "status": "ok",
+   "files": 1,
+   "kept": 1,
+   "tail": " KEEP: 绍兴银行2027年1月-2028年12月数据专线(第三方)框架租赁服务采购项目征集公告（绍兴银行股份有限公司） | 截止 2027-01-08 | 2026-12-25"
+  },
+  "lecaiyun": {
+   "status": "ok",
+   "files": 1,
+   "kept": 0,
+   "tail": "  乐采云WAF兜底-快查API定向补: error: HTTP Error 403: Forbidden 共0条 keep0"
+  },
+  "sdicc": {
+   "status": "ok",
+   "files": 1,
+   "kept": 25,
+   "tail": " KEEP: 2026-12-17 [结果公告] 投资研究管理系统2027年度维护服务结果公告"
+  },
+  "sm": {
+   "status": "ok",
+   "files": 1,
+   "kept": 7,
+   "tail": "明细: /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_20261231_0552.json"
+  },
+  "qlsearch": {
+   "status": "ok",
+   "files": 2,
+   "kept": 55,
+   "tail": "qlsearch: 关键词1组 原始20 预筛保留1 -> /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_qlsearch_20261231_0"
+  },
+  "_scope_gate": {
+   "status": "ok",
+   "kept": 17,
+   "blocked": 0
+  },
+  "_biz_gate": {
+   "status": "ok",
+   "kept": 16,
+   "blocked": 1,
+   "sample": [
+    "中国光大银行北京分行2027-2030年度托管驻场服务供应商"
+   ]
+  }
+ },
+ "merged": 111,
+ "pre_dedup": 108,
+ "fresh": 16,
+ "items": [
+  {
+   "title": "柳州银行2026年数据专线传输服务采购项目（项目编号FC(ZB7)2026132G）的澄清公告（一）",
+   "url": "https://www.qianlima.com/bid-662165013.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "vip_tb",
+   "origin": "vip_tb"
+  },
+  {
+   "title": "中国建设银行江苏省分行2027-2028年住房资金归集(支取)辅助服务外包采购项目招标公告（中国建设银行股份有限公司江苏省分行）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_d1adb38ac5a94f36808abd4283063847&type=AllBeacon",
+   "date": "2026-12-30",
+   "deadline": "2027-01-06",
+   "contact": "代理 江苏省招标中心有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "中国建设银行股份有限公司云南省分行业务辅助服务外包项目招标公告",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_cebe7076c8e822ec51e4eefa63c247ea&type=AllBeacon",
+   "date": "2026-12-30",
+   "deadline": "2027-01-07",
+   "contact": "代理 云南禹信招标代理有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "云会议软件许可采购项目竞争性磋商公告（华夏银行股份有限公司）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_a6bb6e3f6d31469362c7ea28446fd7af&type=AllBeacon",
+   "date": "2026-12-30",
+   "deadline": "2027-01-07",
+   "contact": "代理 公诚管理咨询有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "交通银行江苏省分行2027-2029年场景金融系列产品系统供应商入围项目(包件二)招标公告（交通银行股份有限公司江苏省分行）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_284361597afecd6ad47d07881c590989&type=AllBeacon",
+   "date": "2026-12-30",
+   "deadline": "2027-01-07",
+   "contact": "代理 江苏省招标中心有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "富滇银行2026年中间业务平台机构类业务升级建设项目招标公告（富滇银行股份有限公司）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_7899f50be0fd3863713bc67ac90b8b53&type=AllBeacon",
+   "date": "2026-12-30",
+   "deadline": "2027-01-08",
+   "contact": "代理 云南晨晟招标咨询有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "兴业信托运营管理部2027年运营事务外包项目招标公告（兴业国际信托有限公司）",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_1a662152b9654e879b8c8367a9f64783&type=AllBeacon",
+   "date": "2026-12-30",
+   "deadline": "2027-01-07",
+   "contact": "代理 上海同济工程项目管理咨询有限公司",
+   "source": "快查",
+   "origin": "kc"
+  },
+  {
+   "title": "绍兴银行2027年1月-2028年12月数据专线(第三方)框架租赁服务采购项目征集公告（绍兴银行股份有限公司）",
+   "url": "https://www.kuaicha365.com/",
+   "date": "2026-12-25",
+   "deadline": "2027-01-08",
+   "contact": "",
+   "source": "快查",
+   "origin": "lcy"
+  },
+  {
+   "title": "徽商银行数字人民币反欺诈平台采购项目招标公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/30193804.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "国家开发银行数字人民币运营平台建设项目成交结果公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/30193632.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "广发银行南京分行信用卡支付立减项目中选结果公示",
+   "url": "https://www.mpaypass.com.cn/news/202612/30193404.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "中国银行甘肃省分行特约商户收单专业化服务商户巡检外包项目竞争性磋商公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/30193113.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "邮储银行江苏省分行2027-2029年全省收单业务外包服务集中采购项目中标候选人公示",
+   "url": "https://www.mpaypass.com.cn/news/202612/30192745.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "四川银行巴中分行2027年联合收单商户拓展服务采购项目成交结果公示",
+   "url": "https://www.mpaypass.com.cn/news/202612/30192516.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "浦发银行宁波分行收单维护外包项目采购供应商征集公告",
+   "url": "https://www.mpaypass.com.cn/news/202612/30191937.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "移动支付网",
+   "origin": "sm"
+  },
+  {
+   "title": "洪宽一路桥重建工程项目（施工）-开标记录( 理财子智能风控支付估值TA渠道 在正文中 )",
+   "url": "https://www.qianlima.com/bid-662183499.html",
+   "date": "",
+   "deadline": "",
+   "contact": "",
+   "source": "qlsearch",
+   "origin": "qlsearch"
+  }
+ ]
+}

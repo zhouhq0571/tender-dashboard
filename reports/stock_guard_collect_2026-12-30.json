@@ -14,18 +14,11 @@
   "开放银行",
   "中间业务"
  ],
- "ql_tail": "qlsearch: 关键词12组 原始230 预筛保留35 -> /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_qlsearch_20261230_0548.json\n",
- "ql_kept": 35,
- "dedup_fresh": 10,
+ "ql_tail": "qlsearch: 关键词12组 原始230 预筛保留30 -> /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_qlsearch_20261230_1808.json\n",
+ "ql_kept": 30,
+ "dedup_fresh": 7,
  "prefilter_pool": 3,
  "detail_checked": 3,
- "added_pending": 1,
- "candidates": [
-  {
-   "push_no": 121,
-   "company": "齐鲁银行",
-   "project": "齐鲁银行2026年堡垒机国密信创改造项目竞争性磋商公告",
-   "deadline": "2027-01-12"
-  }
- ]
+ "added_pending": 0,
+ "candidates": []
 }

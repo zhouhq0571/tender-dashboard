@@ -1,0 +1,339 @@
+{
+ "run_at": "20261231_0548",
+ "keywords": [
+  "统一报送",
+  "客户信息",
+  "远程银行",
+  "开放银行",
+  "中间业务",
+  "财富管理",
+  "资产托管",
+  "估值核算",
+  "投顾",
+  "票据",
+  "司库",
+  "理财销售"
+ ],
+ "summary": {
+  "统一报送": {
+   "count": 20,
+   "kept": 0
+  },
+  "客户信息": {
+   "count": 20,
+   "kept": 1
+  },
+  "远程银行": {
+   "count": 20,
+   "kept": 2
+  },
+  "开放银行": {
+   "count": 10,
+   "kept": 4
+  },
+  "中间业务": {
+   "count": 20,
+   "kept": 8
+  },
+  "财富管理": {
+   "count": 20,
+   "kept": 12
+  },
+  "资产托管": {
+   "count": 20,
+   "kept": 4
+  },
+  "估值核算": {
+   "count": 20,
+   "kept": 9
+  },
+  "投顾": {
+   "count": 20,
+   "kept": 2
+  },
+  "票据": {
+   "count": 20,
+   "kept": 0
+  },
+  "司库": {
+   "count": 20,
+   "kept": 0
+  },
+  "理财销售": {
+   "count": 20,
+   "kept": 12
+  }
+ },
+ "new_items": [
+  {
+   "title": "中国建设银行股份有限公司云南省分行业务辅助服务外包项目招标公告( 客户信息 在正文中 )",
+   "url": "https://www.qianlima.com/bid-662131141.html",
+   "keyword": "客户信息"
+  },
+  {
+   "title": "唐山银行股份有限公司2026年上半年度远程银行系统开发框架服务项目（二次）谈判结果公",
+   "url": "https://www.qianlima.com/bid-660842098.html",
+   "keyword": "远程银行"
+  },
+  {
+   "title": "四川天府银行AI远程银行线上营销驻场外包服务采购项目-包件1",
+   "url": "https://www.qianlima.com/bid-660609550.html",
+   "keyword": "远程银行"
+  },
+  {
+   "title": "南京银行股份有限公司外联开放平台现场维护服务项目招标公告( 开放银行 在正文或附件中 )",
+   "url": "https://www.qianlima.com/bid-655333443.html",
+   "keyword": "开放银行"
+  },
+  {
+   "title": "南京银行股份有限公司外联开放平台现场维护服务项目招标公告( 开放银行 在正文或附件中 )",
+   "url": "https://www.qianlima.com/bid-647725497.html",
+   "keyword": "开放银行"
+  },
+  {
+   "title": "兴业银行兰州分行关于采购金融支付结算终端项目供应商征集公告（第二次征集）( 开放银行 在正文或附件中 )",
+   "url": "https://www.qianlima.com/bid-639971822.html",
+   "keyword": "开放银行"
+  },
+  {
+   "title": "兴业银行兰州分行关于采购金融支付结算终端项目供应商征集公告( 开放银行 在正文或附件中 )",
+   "url": "https://www.qianlima.com/bid-636384233.html",
+   "keyword": "开放银行"
+  },
+  {
+   "title": "富滇银行2026年中间业务平台机构类业务升级建设项目招标公告",
+   "url": "https://www.qianlima.com/bid-662091407.html",
+   "keyword": "中间业务"
+  },
+  {
+   "title": "中国邮政储蓄银行股份有限公司深圳分行中间业务平台2026年新增功能项目单一来源采购前",
+   "url": "https://www.qianlima.com/bid-661974205.html",
+   "keyword": "中间业务"
+  },
+  {
+   "title": "上海浦东发展银行西安分行贷后管理平台系统、中间业务系统维保外包项目采购供应商征集公告",
+   "url": "https://www.qianlima.com/bid-660264604.html",
+   "keyword": "中间业务"
+  },
+  {
+   "title": "金华银行中间业务平台、数币、微信等系统2026-2027年项目(单一来源采购)成交结",
+   "url": "https://www.qianlima.com/bid-660223784.html",
+   "keyword": "中间业务"
+  },
+  {
+   "title": "青海省农商银行（农信社）系统2027年电票、电子函证、大额存单和中间业务平台维保及现",
+   "url": "https://www.qianlima.com/bid-660070571.html",
+   "keyword": "中间业务"
+  },
+  {
+   "title": "南京银行股份有限公司日常功能测试框架现场维护服务项目招标公告( 中间业务 在正文或附件中 )",
+   "url": "https://www.qianlima.com/bid-659828195.html",
+   "keyword": "中间业务"
+  },
+  {
+   "title": "柳州银行2026年中间业务平台3.0系统采购（重） （项目编号HC(ZB7)2026",
+   "url": "https://www.qianlima.com/bid-658912477.html",
+   "keyword": "中间业务"
+  },
+  {
+   "title": "上海浦东发展银行西安分行贷后管理平台系统、中间业务系统维保外包项目采购供应商征集公告",
+   "url": "https://www.qianlima.com/bid-656622452.html",
+   "keyword": "中间业务"
+  },
+  {
+   "title": "昆仑银行2026年积分权益平台优化项目-银联无卡前置( 财富管理 在正文中 )",
+   "url": "https://www.qianlima.com/bid-662044331.html",
+   "keyword": "财富管理"
+  },
+  {
+   "title": "昆仑银行2026年积分权益平台优化项目-积分权益平台( 财富管理 在正文中 )",
+   "url": "https://www.qianlima.com/bid-662042177.html",
+   "keyword": "财富管理"
+  },
+  {
+   "title": "【谈判采购】财富管理中心服务信托客户增值服务/1601-PS202612211054",
+   "url": "https://www.qianlima.com/bid-661473421.html",
+   "keyword": "财富管理"
+  },
+  {
+   "title": "徽商银行财富管理服务信托系统升级改造项目交流公告",
+   "url": "https://www.qianlima.com/bid-661037270.html",
+   "keyword": "财富管理"
+  },
+  {
+   "title": "宁波银行财富管理部翻页立牌采购项目（重发）招标公告",
+   "url": "https://www.qianlima.com/bid-660800426.html",
+   "keyword": "财富管理"
+  },
+  {
+   "title": "交通银行股份有限公司云南省分行2027年机场百事特绿色通道增值服务项目单一来源采购公( 财富管理 在正文中 )",
+   "url": "https://www.qianlima.com/bid-660878235.html",
+   "keyword": "财富管理"
+  },
+  {
+   "title": "广州银行培训服务供应商入围采购项目招标公告( 财富管理 在正文中 )",
+   "url": "https://www.qianlima.com/bid-660601523.html",
+   "keyword": "财富管理"
+  },
+  {
+   "title": "中国邮政储蓄银行个人财富管理系统2026年新增功能工程（第2批）应用软件技术开发项目",
+   "url": "https://www.qianlima.com/bid-660255103.html",
+   "keyword": "财富管理"
+  },
+  {
+   "title": "长安银行股份有限公司综合代销业务系统（原财富管理平台）信创改造及功能升级项目招标公告",
+   "url": "https://www.qianlima.com/bid-660247557.html",
+   "keyword": "财富管理"
+  },
+  {
+   "title": "华润深国投信托有限公司2027年财富管理服务信托业务法律服务项目谈判采购公告",
+   "url": "https://www.qianlima.com/bid-660142380.html",
+   "keyword": "财富管理"
+  },
+  {
+   "title": "中信百信银行股份有限公司 “消金母子协同联合运营”项目供应商征集公告（二次）( 财富管理 在正文或附件中 )",
+   "url": "https://www.qianlima.com/bid-660058491.html",
+   "keyword": "财富管理"
+  },
+  {
+   "title": "嘉兴银行综合财富管理平台二期开发项目成交公示及成交通知书",
+   "url": "https://www.qianlima.com/bid-659762708.html",
+   "keyword": "财富管理"
+  },
+  {
+   "title": "贵阳数金资产托管登记中心有限公司49%股权（国务院国资委监测编号G32026GZ10",
+   "url": "https://www.qianlima.com/bid-661966158.html",
+   "keyword": "资产托管"
+  },
+  {
+   "title": "成都南光机器有限公司2.942%（出资额185.317万元） 股权转让( 资产托管 在正文或附件中 )",
+   "url": "https://www.qianlima.com/bid-661944858.html",
+   "keyword": "资产托管"
+  },
+  {
+   "title": "重庆农村商业银行赢时胜新一代资产托管系统2027年驻场营运及技术支持服务采购项目采购",
+   "url": "https://www.qianlima.com/bid-661729229.html",
+   "keyword": "资产托管"
+  },
+  {
+   "title": "徽商银行关于托管业务管理系统2.0采购项目招标公告( 资产托管 在正文或附件中 )",
+   "url": "https://www.qianlima.com/bid-661698510.html",
+   "keyword": "资产托管"
+  },
+  {
+   "title": "兴业信托资产管理体系2026年升级项目第一批次采购招标公告( 估值核算 在正文中 )",
+   "url": "https://www.qianlima.com/bid-660527067.html",
+   "keyword": "估值核算"
+  },
+  {
+   "title": "资产估值核算系统对接中银理财事前公示",
+   "url": "https://www.qianlima.com/bid-660058928.html",
+   "keyword": "估值核算"
+  },
+  {
+   "title": "招标公告-广银理财2027年估值核算系统国产化建设采购项目",
+   "url": "https://www.qianlima.com/bid-659270753.html",
+   "keyword": "估值核算"
+  },
+  {
+   "title": "包头正信创研股权投资合伙企业（有限合伙）托管银行项目询比采购公告( 估值核算 在正文中 )",
+   "url": "https://www.qianlima.com/bid-659306274.html",
+   "keyword": "估值核算"
+  },
+  {
+   "title": "中邮理财2026年信息化工程建设费用二次调整项目外包资源池采购项目单一来源采购前公示( 估值核算 在正文中 )",
+   "url": "https://www.qianlima.com/bid-658820704.html",
+   "keyword": "估值核算"
+  },
+  {
+   "title": "青岛银行2027年度中债估值数据服务项目直接采购公告( 估值核算 在正文或附件中 )",
+   "url": "https://www.qianlima.com/bid-658078491.html",
+   "keyword": "估值核算"
+  },
+  {
+   "title": "平安银行深圳分行资产托管部2027年人力外包项目寻源征集( 估值核算 在正文或附件中 )",
+   "url": "https://www.qianlima.com/bid-657092265.html",
+   "keyword": "估值核算"
+  },
+  {
+   "title": "桂林银行采购理财估值核算系统四期项目（2027年）（GYJC2026156）采购结果",
+   "url": "https://www.qianlima.com/bid-656251365.html",
+   "keyword": "估值核算"
+  },
+  {
+   "title": "恒丰银行资金运营中心2027年资产托管业务支持外包服务（运营类）项目竞争性磋商公告（( 估值核算 在正文中 )",
+   "url": "https://www.qianlima.com/bid-656495861.html",
+   "keyword": "估值核算"
+  },
+  {
+   "title": "乌鲁木齐银行投资顾问业务备选机构入围项目招标公告( 投顾 在正文中 )",
+   "url": "https://www.qianlima.com/bid-660162905.html",
+   "keyword": "投顾"
+  },
+  {
+   "title": "光大证券股份有限公司企业微信基础能力系统+展业服务+第二批次+信创_2026_优化项( 投顾 在正文或附件中 )",
+   "url": "https://www.qianlima.com/bid-659407552.html",
+   "keyword": "投顾"
+  },
+  {
+   "title": "兴业基金直销系统大版本升级及信创改造项目-兴业基金直销系统大版本升级及信创改造项目采( 理财销售 在正文或附件中 )",
+   "url": "https://www.qianlima.com/bid-661938174.html",
+   "keyword": "理财销售"
+  },
+  {
+   "title": "北京银行2026年零售基础与渠道系统数据库升级项目_理财销售系统（二次）采购失败公告",
+   "url": "https://www.qianlima.com/bid-659457555.html",
+   "keyword": "理财销售"
+  },
+  {
+   "title": "北京银行理财销售系统对接两家理财子公司以及养老理财业务测试（第二次）采购失败公告",
+   "url": "https://www.qianlima.com/bid-659115223.html",
+   "keyword": "理财销售"
+  },
+  {
+   "title": "采购立项公告（理财销售系统信创改造项目）",
+   "url": "https://www.qianlima.com/bid-659407598.html",
+   "keyword": "理财销售"
+  },
+  {
+   "title": "北京银行机构代销私募优化-理财销售系统封闭式及双录改造中选公告",
+   "url": "https://www.qianlima.com/bid-658933348.html",
+   "keyword": "理财销售"
+  },
+  {
+   "title": "北京银行2026年零售基础与渠道系统数据库升级项目_理财销售系统（二次）竞争性磋商公",
+   "url": "https://www.qianlima.com/bid-657661012.html",
+   "keyword": "理财销售"
+  },
+  {
+   "title": "北京银行2026年零售基础与渠道系统数据库升级项目_理财销售系统 采购失败公告",
+   "url": "https://www.qianlima.com/bid-657660720.html",
+   "keyword": "理财销售"
+  },
+  {
+   "title": "北京银行机构代销私募优化-理财销售系统封闭式及双录改造（二次） 采购失败公告",
+   "url": "https://www.qianlima.com/bid-657239769.html",
+   "keyword": "理财销售"
+  },
+  {
+   "title": "拟采用单一来源采购方式的公示-汉口银行理财销售系统信创优化改造开发服务和测试服务项目",
+   "url": "https://www.qianlima.com/bid-657197025.html",
+   "keyword": "理财销售"
+  },
+  {
+   "title": "北京银行理财销售系统对接两家理财子公司以及养老理财业务测试（第二次）竞争性磋商公告",
+   "url": "https://www.qianlima.com/bid-656896108.html",
+   "keyword": "理财销售"
+  },
+  {
+   "title": "北京银行理财销售系统对接两家理财子公司以及养老理财业务测试采购失败公告",
+   "url": "https://www.qianlima.com/bid-656881601.html",
+   "keyword": "理财销售"
+  },
+  {
+   "title": "北京银行2026年零售基础与渠道系统数据库升级项目_理财销售系统竞争性磋商公告",
+   "url": "https://www.qianlima.com/bid-656180964.html",
+   "keyword": "理财销售"
+  }
+ ]
+}

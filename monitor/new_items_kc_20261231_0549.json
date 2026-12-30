@@ -1,0 +1,191 @@
+{
+ "run_at": "20261231_0549",
+ "sources": [
+  {
+   "name": "快查-数据×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 4
+  },
+  {
+   "name": "快查-大模型×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 1
+  },
+  {
+   "name": "快查-信创×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 1
+  },
+  {
+   "name": "快查-智能体×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-财富×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-托管×银行",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 50,
+   "new_count": 0
+  },
+  {
+   "name": "快查-×理财有限责任公司",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 5,
+   "new_count": 4
+  },
+  {
+   "name": "快查-×信托公司",
+   "mode": "api",
+   "status": "ok",
+   "total_items": 21,
+   "new_count": 6
+  }
+ ],
+ "new_items": [
+  {
+   "title": "中国建设银行江苏省分行2027-2028年住房资金归集(支取)辅助服务外包采购项目招标公告（中国建设银行股份有限公司江苏省分行）",
+   "date": "2026-12-30",
+   "deadline": "2027-01-06",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_d1adb38ac5a94f36808abd4283063847&type=AllBeacon",
+   "contact": "代理 江苏省招标中心有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "中国光大银行北京分行2027-2030年度托管驻场服务供应商选型入围项目招标公告（中国光大银行股份有限公司北京分行）",
+   "date": "2026-12-30",
+   "deadline": "2027-01-19",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_56e924826779465c4c64d351f085ef33&type=AllBeacon",
+   "contact": "代理 江苏省招标中心有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "中国建设银行股份有限公司云南省分行业务辅助服务外包项目招标公告",
+   "date": "2026-12-30",
+   "deadline": "2027-01-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_cebe7076c8e822ec51e4eefa63c247ea&type=AllBeacon",
+   "contact": "代理 云南禹信招标代理有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "云会议软件许可采购项目竞争性磋商公告（华夏银行股份有限公司）",
+   "date": "2026-12-30",
+   "deadline": "2027-01-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_a6bb6e3f6d31469362c7ea28446fd7af&type=AllBeacon",
+   "contact": "代理 公诚管理咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "交通银行江苏省分行2027-2029年场景金融系列产品系统供应商入围项目(包件二)招标公告（交通银行股份有限公司江苏省分行）",
+   "date": "2026-12-30",
+   "deadline": "2027-01-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_284361597afecd6ad47d07881c590989&type=AllBeacon",
+   "contact": "代理 江苏省招标中心有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "富滇银行2026年中间业务平台机构类业务升级建设项目招标公告（富滇银行股份有限公司）",
+   "date": "2026-12-30",
+   "deadline": "2027-01-08",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_7899f50be0fd3863713bc67ac90b8b53&type=AllBeacon",
+   "contact": "代理 云南晨晟招标咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "北银理财反洗钱名单监控数据库采购项目竞争性磋商公告（北银理财有限责任公司）",
+   "date": "2026-12-28",
+   "deadline": "2027-01-04",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_4e3ed9583b87f6ae47de131206bfa424&type=AllBeacon",
+   "contact": "代理 中化商务有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "北银理财2026年官网国产化改造及功能优化项目(第二次)竞争性磋商公告（北银理财有限责任公司）",
+   "date": "2026-12-28",
+   "deadline": "2027-01-04",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_8f1cabbacecc4672a8628d4372efba65&type=AllBeacon",
+   "contact": "代理 中技国际招标有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "2027-2029年度中国理财网信息披露服务、文件分发服务及数据信息服务供应商公开征集（建信理财有限责任公司）",
+   "date": "2026-12-28",
+   "deadline": "2027-01-04",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_52dfc3ceda114575ae30f70d5d1b10b4&type=AllBeacon",
+   "contact": "",
+   "source": "快查"
+  },
+  {
+   "title": "宁银理财有限责任公司财务管理系统信创改造及功能升级项目供应商二次征集公告",
+   "date": "2026-12-28",
+   "deadline": "2027-01-06",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_69056f418130429aa89b43420f594aa8&type=AllBeacon",
+   "contact": "",
+   "source": "快查"
+  },
+  {
+   "title": "兴业信托运营管理部2027年运营事务外包项目招标公告（兴业国际信托有限公司）",
+   "date": "2026-12-30",
+   "deadline": "2027-01-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_jincaiwang_1a662152b9654e879b8c8367a9f64783&type=AllBeacon",
+   "contact": "代理 上海同济工程项目管理咨询有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "征集项目:软件成分分析(SCA)平台采购项目（中信信托有限责任公司）",
+   "date": "2026-12-30",
+   "deadline": "2027-01-25",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_ebuyc_ftfh_57cd616a460f4dcdfc790c423092f8f9&type=AllBeacon",
+   "contact": "",
+   "source": "快查"
+  },
+  {
+   "title": "[华能资本公司华能贵诚信托有限公司2027-2030年信息化技术外包服务项目招标]招标公告",
+   "date": "2026-12-30",
+   "deadline": "2027-01-05",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_cf53470231270b2ecaad1660828d6d99&type=AllBeacon",
+   "contact": "代理 中国华能集团有限公司北京睿采数动科技分公司",
+   "source": "快查"
+  },
+  {
+   "title": "陕西省国际信托股份有限公司同城数据中心信创升级和双活改造项目招标公告",
+   "date": "2026-12-30",
+   "deadline": "2027-01-04",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_29dfb86bd2a870a07b6591059eab3225&type=AllBeacon",
+   "contact": "代理 陕西正衡工程项目管理有限公司",
+   "source": "快查"
+  },
+  {
+   "title": "中国金谷国际信托有限责任公司主机安全管理平台授权扩容及平台软件升级服务项目招标公告",
+   "date": "2026-12-29",
+   "deadline": "2027-01-07",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_dlztb_07py_a1c4a1bc8ec918b2c74ef61b5b4fc994&type=AllBeacon",
+   "contact": "代理 中国电力招标采购网",
+   "source": "快查"
+  },
+  {
+   "title": "长安国际信托股份有限公司差旅平台项目(二次)竞争性磋商公告",
+   "date": "2026-12-28",
+   "deadline": "2027-01-06",
+   "url": "https://www.kuaicha365.com/outer/tender-bid/project-process?urlId=ccgp_zhongguozbfwpt_code_682790ab242d1a399cb6017b56e7a912&type=AllBeacon",
+   "contact": "代理 陕西恒业建设集团有限公司",
+   "source": "快查"
+  }
+ ]
+}

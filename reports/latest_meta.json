@@ -4,14 +4,14 @@
  "timePeriod": "凌晨",
  "total": 57,
  "added": [],
- "removed_count": 10,
- "removed_note": "10条过期删除(截止12-28)；另11条(截止12-29)标已截止保留",
+ "removed_count": 11,
+ "removed_note": "11条过期删除(截止≤12-29)；另7条(截止12-30)标已截止保留",
  "candidates": 10,
  "pending_fill_count": 0,
  "filled_recent": 0,
- "other_note": "库存59 critical；stock_guard collect自动送审1条(齐鲁银行push_no121)并部署v622；合并sweep/快查补收共送11条(cron10达标,AGENTS critical25未达)；快查kc恢复kept21(UA修复)；12-29批次已由用户裁决(纳入7/不纳入3)",
+ "other_note": "库存57 critical；stock_guard collect自动送审徽商托管系统2.0(push_no137)并部署；合并送10条(cron10达标,AGENTS critical25未达)；kc稳定(kept16)；12-30批次已由用户裁决(纳入9/不纳入6)；1-1元旦假日将按规则跳过",
  "channel_stats": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "added_total": 0,
   "by_channel": {
    "search": 0,
@@ -21,7 +21,7 @@
   }
  },
  "stock": {
-  "checked_at": "2026-12-31 05:55:06",
+  "checked_at": "2026-12-31 05:56:19",
   "threshold": 70,
   "normal_range": [
    80,

@@ -1,0 +1,2 @@
+{"date": "2026-12-30", "keywords": ["智能投顾", "资管系统", "信创改造", "知识库", "智能运营", "风险预警", "监管数据", "统一报送", "客户信息", "远程银行", "开放银行", "中间业务"], "ql_tail": "qlsearch: 关键词12组 原始230 预筛保留30 -> /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_qlsearch_20261230_1808.json\n", "ql_kept": 30, "dedup_fresh": 7, "prefilter_pool": 3, "detail_checked": 3, "added_pending": 0, "candidates": []}
+{"deploy": "ok"}

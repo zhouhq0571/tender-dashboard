@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-31",
+ "keywords": [
+  "统一报送",
+  "客户信息",
+  "远程银行",
+  "开放银行",
+  "中间业务",
+  "财富管理",
+  "资产托管",
+  "估值核算",
+  "投顾",
+  "票据",
+  "司库",
+  "理财销售"
+ ],
+ "ql_tail": "qlsearch: 关键词12组 原始230 预筛保留54 -> /Users/zhouhq/Documents/kimi/workspace/bidding-daily/monitor/new_items_qlsearch_20261231_0548.json\n",
+ "ql_kept": 54,
+ "dedup_fresh": 9,
+ "prefilter_pool": 2,
+ "detail_checked": 2,
+ "added_pending": 1,
+ "candidates": [
+  {
+   "push_no": 137,
+   "company": "徽商银行",
+   "project": "徽商银行关于托管业务管理系统2.0采购项目招标公告",
+   "deadline": "2027-01-20"
+  }
+ ]
+}

@@ -1,8 +1,8 @@
 {
- "version": "v626",
- "date": "2026年12月30日",
- "timePeriod": "傍晚",
- "total": 68,
+ "version": "v627",
+ "date": "2026年12月31日",
+ "timePeriod": "凌晨",
+ "total": 57,
  "added": [],
  "removed_count": 10,
  "removed_note": "10条过期删除(截止12-28)；另11条(截止12-29)标已截止保留",
@@ -21,19 +21,19 @@
   }
  },
  "stock": {
-  "checked_at": "2026-12-30 18:17:43",
+  "checked_at": "2026-12-31 05:47:37",
   "threshold": 70,
   "normal_range": [
    80,
    120
   ],
   "severity": "critical",
-  "total": 68,
-  "expiring_3d": 12,
+  "total": 57,
+  "expiring_3d": 5,
   "projected_3d": 45,
   "pending_candidates": 0,
   "status": "low_stock",
   "need_find_work": true,
-  "message": "异常告警：库存 68 条跌破红线 70（正常区间 80-120），须查主采集/清理根因并强力找活"
+  "message": "异常告警：库存 57 条跌破红线 70（正常区间 80-120），须查主采集/清理根因并强力找活"
  }
 }

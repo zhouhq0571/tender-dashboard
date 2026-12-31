@@ -209,6 +209,10 @@ BPO_LABOR_WORDS = ('外包', '驻场', '人力外包', '劳务', '派遣', '人�
 def is_bpo(title):
     """纯业务 BPO 外包判别（config 单源，sweep 管线/jsonl_board_filter/health_check 三处消费）。"""
     s = (title or '')
+    # 2026-12-31 误伤豁免（周老师裁决纳入触发）：托管驻场（资产托管业务运营支持）且不含客服/坐席/大堂等
+    # 纯劳务 BPO 业务词时，不等同于通用劳务驻场一刀切。普通客服/劳务驻场外包仍严格判 BPO。
+    if '托管驻场' in s and not any(w in s for w in BPO_OPS_WORDS):
+        return False
     if '综合客服外包' in s:
         return True
     # 驻场运维/服务（无建设动词）= 人力外包形态，直接判 BPO

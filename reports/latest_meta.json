@@ -1,12 +1,12 @@
 {
- "version": "v631",
+ "version": "v632",
  "date": "2026年12月31日",
- "timePeriod": "上午",
+ "timePeriod": "下午",
  "total": 62,
  "added": [],
  "removed_count": 11,
  "removed_note": "11条过期删除(截止≤12-29)；另7条(截止12-30)标已截止保留",
- "candidates": 0,
+ "candidates": 8,
  "pending_fill_count": 0,
  "filled_recent": 0,
  "other_note": "库存57 critical；stock_guard collect自动送审徽商托管系统2.0(push_no137)并部署；合并送10条(cron10达标,AGENTS critical25未达)；kc稳定(kept16)；12-30批次已由用户裁决(纳入9/不纳入6)；1-1元旦假日将按规则跳过",
@@ -21,7 +21,7 @@
   }
  },
  "stock": {
-  "checked_at": "2026-12-31 09:49:32",
+  "checked_at": "2026-12-31 15:54:31",
   "threshold": 70,
   "normal_range": [
    80,
@@ -31,7 +31,7 @@
   "total": 62,
   "expiring_3d": 5,
   "projected_3d": 50,
-  "pending_candidates": 0,
+  "pending_candidates": 8,
   "status": "low_stock",
   "need_find_work": true,
   "message": "异常告警：库存 62 条跌破红线 70（正常区间 80-120），须查主采集/清理根因并强力找活"
